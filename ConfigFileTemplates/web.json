@@ -1,0 +1,8 @@
+{
+	"serverHomePage": "server-homepage",
+	"enableWikis": false,
+	"enableCalendar": false,
+	"enableBlogs": false,
+	"enableWebmail": false,
+	"websites": []
+}

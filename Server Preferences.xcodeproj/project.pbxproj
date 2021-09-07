@@ -3,21 +3,101 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 51;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		7E1EA84739CB694F99370D2D /* Pods_Server_Preferences.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A53FC0B0AA25747F25F2BECA /* Pods_Server_Preferences.framework */; };
+		A89CD0B626E5642400894E7E /* UsersViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0B426E5642400894E7E /* UsersViewController.m */; };
+		A89CD0B726E5642400894E7E /* UsersViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0B526E5642400894E7E /* UsersViewController.xib */; };
+		A89CD0BB26E5642F00894E7E /* GroupsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0B926E5642F00894E7E /* GroupsViewController.m */; };
+		A89CD0BC26E5642F00894E7E /* GroupsViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0BA26E5642F00894E7E /* GroupsViewController.xib */; };
+		A89CD0C026E5643A00894E7E /* FileSharingViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0BE26E5643A00894E7E /* FileSharingViewController.m */; };
+		A89CD0C126E5643A00894E7E /* FileSharingViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0BF26E5643A00894E7E /* FileSharingViewController.xib */; };
+		A89CD0C526E5644400894E7E /* AddressBookViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0C326E5644400894E7E /* AddressBookViewController.m */; };
+		A89CD0C626E5644400894E7E /* AddressBookViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0C426E5644400894E7E /* AddressBookViewController.xib */; };
+		A89CD0CA26E5644E00894E7E /* CalendarViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0C826E5644E00894E7E /* CalendarViewController.m */; };
+		A89CD0CB26E5644E00894E7E /* CalendarViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0C926E5644E00894E7E /* CalendarViewController.xib */; };
+		A89CD0CF26E5645600894E7E /* ChatViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0CD26E5645600894E7E /* ChatViewController.m */; };
+		A89CD0D026E5645600894E7E /* ChatViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0CE26E5645600894E7E /* ChatViewController.xib */; };
+		A89CD0D426E5645E00894E7E /* MailViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0D226E5645E00894E7E /* MailViewController.m */; };
+		A89CD0D526E5645E00894E7E /* MailViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0D326E5645E00894E7E /* MailViewController.xib */; };
+		A89CD0D926E5646700894E7E /* WebViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0D726E5646700894E7E /* WebViewController.m */; };
+		A89CD0DA26E5646700894E7E /* WebViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0D826E5646700894E7E /* WebViewController.xib */; };
+		A89CD0DE26E5647000894E7E /* VpnViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0DC26E5647000894E7E /* VpnViewController.m */; };
+		A89CD0DF26E5647000894E7E /* VpnViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0DD26E5647000894E7E /* VpnViewController.xib */; };
+		A89CD0E326E5647A00894E7E /* InformationViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0E126E5647A00894E7E /* InformationViewController.m */; };
+		A89CD0E426E5647A00894E7E /* InformationViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0E226E5647A00894E7E /* InformationViewController.xib */; };
+		A89CD0E826E5648200894E7E /* LogsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0E626E5648200894E7E /* LogsViewController.m */; };
+		A89CD0E926E5648200894E7E /* LogsViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0E726E5648200894E7E /* LogsViewController.xib */; };
+		A89CD0ED26E5648E00894E7E /* SecurityViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0EB26E5648E00894E7E /* SecurityViewController.m */; };
+		A89CD0EE26E5648E00894E7E /* SecurityViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0EC26E5648E00894E7E /* SecurityViewController.xib */; };
+		A89CD0F326E564BD00894E7E /* LauncherViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0F126E564BD00894E7E /* LauncherViewController.m */; };
+		A89CD0F426E564BD00894E7E /* LauncherViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0F226E564BD00894E7E /* LauncherViewController.xib */; };
+		A89CD0F826E5917600894E7E /* WebSiteModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0F726E5917600894E7E /* WebSiteModel.m */; };
+		A89CD0FB26E5937C00894E7E /* WebViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0FA26E5937C00894E7E /* WebViewModel.m */; };
+		A89CD0FE26E594C900894E7E /* WebActions.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0FD26E594C900894E7E /* WebActions.m */; };
+		A89CD10126E6D4B900894E7E /* CombinedServerSettingsModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD10026E6D4B900894E7E /* CombinedServerSettingsModel.m */; };
 		A8D3D15A26E4809B00E52E39 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A8D3D15926E4809B00E52E39 /* AppDelegate.m */; };
 		A8D3D15D26E4809B00E52E39 /* Document.m in Sources */ = {isa = PBXBuildFile; fileRef = A8D3D15C26E4809B00E52E39 /* Document.m */; };
 		A8D3D16026E4809B00E52E39 /* Document.xib in Resources */ = {isa = PBXBuildFile; fileRef = A8D3D15E26E4809B00E52E39 /* Document.xib */; };
 		A8D3D16226E4809C00E52E39 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A8D3D16126E4809C00E52E39 /* Assets.xcassets */; };
 		A8D3D16526E4809C00E52E39 /* MainMenu.xib in Resources */ = {isa = PBXBuildFile; fileRef = A8D3D16326E4809C00E52E39 /* MainMenu.xib */; };
 		A8D3D16826E4809C00E52E39 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = A8D3D16726E4809C00E52E39 /* main.m */; };
+		A8D3D18C26E480F400E52E39 /* PTSFlippedView.m in Sources */ = {isa = PBXBuildFile; fileRef = A8D3D18B26E480F400E52E39 /* PTSFlippedView.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		94C85D1DF2685D6074B4DEE2 /* Pods-Server Preferences.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Server Preferences.release.xcconfig"; path = "Target Support Files/Pods-Server Preferences/Pods-Server Preferences.release.xcconfig"; sourceTree = "<group>"; };
+		A53FC0B0AA25747F25F2BECA /* Pods_Server_Preferences.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Server_Preferences.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A89CD0B326E5642400894E7E /* UsersViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UsersViewController.h; sourceTree = "<group>"; };
+		A89CD0B426E5642400894E7E /* UsersViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = UsersViewController.m; sourceTree = "<group>"; };
+		A89CD0B526E5642400894E7E /* UsersViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = UsersViewController.xib; sourceTree = "<group>"; };
+		A89CD0B826E5642F00894E7E /* GroupsViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GroupsViewController.h; sourceTree = "<group>"; };
+		A89CD0B926E5642F00894E7E /* GroupsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = GroupsViewController.m; sourceTree = "<group>"; };
+		A89CD0BA26E5642F00894E7E /* GroupsViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = GroupsViewController.xib; sourceTree = "<group>"; };
+		A89CD0BD26E5643A00894E7E /* FileSharingViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FileSharingViewController.h; sourceTree = "<group>"; };
+		A89CD0BE26E5643A00894E7E /* FileSharingViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FileSharingViewController.m; sourceTree = "<group>"; };
+		A89CD0BF26E5643A00894E7E /* FileSharingViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = FileSharingViewController.xib; sourceTree = "<group>"; };
+		A89CD0C226E5644400894E7E /* AddressBookViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AddressBookViewController.h; sourceTree = "<group>"; };
+		A89CD0C326E5644400894E7E /* AddressBookViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AddressBookViewController.m; sourceTree = "<group>"; };
+		A89CD0C426E5644400894E7E /* AddressBookViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = AddressBookViewController.xib; sourceTree = "<group>"; };
+		A89CD0C726E5644E00894E7E /* CalendarViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CalendarViewController.h; sourceTree = "<group>"; };
+		A89CD0C826E5644E00894E7E /* CalendarViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CalendarViewController.m; sourceTree = "<group>"; };
+		A89CD0C926E5644E00894E7E /* CalendarViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CalendarViewController.xib; sourceTree = "<group>"; };
+		A89CD0CC26E5645600894E7E /* ChatViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ChatViewController.h; sourceTree = "<group>"; };
+		A89CD0CD26E5645600894E7E /* ChatViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ChatViewController.m; sourceTree = "<group>"; };
+		A89CD0CE26E5645600894E7E /* ChatViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = ChatViewController.xib; sourceTree = "<group>"; };
+		A89CD0D126E5645E00894E7E /* MailViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MailViewController.h; sourceTree = "<group>"; };
+		A89CD0D226E5645E00894E7E /* MailViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MailViewController.m; sourceTree = "<group>"; };
+		A89CD0D326E5645E00894E7E /* MailViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MailViewController.xib; sourceTree = "<group>"; };
+		A89CD0D626E5646700894E7E /* WebViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WebViewController.h; sourceTree = "<group>"; };
+		A89CD0D726E5646700894E7E /* WebViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WebViewController.m; sourceTree = "<group>"; };
+		A89CD0D826E5646700894E7E /* WebViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = WebViewController.xib; sourceTree = "<group>"; };
+		A89CD0DB26E5647000894E7E /* VpnViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = VpnViewController.h; sourceTree = "<group>"; };
+		A89CD0DC26E5647000894E7E /* VpnViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = VpnViewController.m; sourceTree = "<group>"; };
+		A89CD0DD26E5647000894E7E /* VpnViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = VpnViewController.xib; sourceTree = "<group>"; };
+		A89CD0E026E5647A00894E7E /* InformationViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = InformationViewController.h; sourceTree = "<group>"; };
+		A89CD0E126E5647A00894E7E /* InformationViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = InformationViewController.m; sourceTree = "<group>"; };
+		A89CD0E226E5647A00894E7E /* InformationViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = InformationViewController.xib; sourceTree = "<group>"; };
+		A89CD0E526E5648200894E7E /* LogsViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LogsViewController.h; sourceTree = "<group>"; };
+		A89CD0E626E5648200894E7E /* LogsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LogsViewController.m; sourceTree = "<group>"; };
+		A89CD0E726E5648200894E7E /* LogsViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LogsViewController.xib; sourceTree = "<group>"; };
+		A89CD0EA26E5648E00894E7E /* SecurityViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SecurityViewController.h; sourceTree = "<group>"; };
+		A89CD0EB26E5648E00894E7E /* SecurityViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SecurityViewController.m; sourceTree = "<group>"; };
+		A89CD0EC26E5648E00894E7E /* SecurityViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = SecurityViewController.xib; sourceTree = "<group>"; };
+		A89CD0F026E564BD00894E7E /* LauncherViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LauncherViewController.h; sourceTree = "<group>"; };
+		A89CD0F126E564BD00894E7E /* LauncherViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LauncherViewController.m; sourceTree = "<group>"; };
+		A89CD0F226E564BD00894E7E /* LauncherViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = LauncherViewController.xib; sourceTree = "<group>"; };
+		A89CD0F626E5917600894E7E /* WebSiteModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WebSiteModel.h; sourceTree = "<group>"; };
+		A89CD0F726E5917600894E7E /* WebSiteModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WebSiteModel.m; sourceTree = "<group>"; };
+		A89CD0F926E5937C00894E7E /* WebViewModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WebViewModel.h; sourceTree = "<group>"; };
+		A89CD0FA26E5937C00894E7E /* WebViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WebViewModel.m; sourceTree = "<group>"; };
+		A89CD0FC26E594C900894E7E /* WebActions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WebActions.h; sourceTree = "<group>"; };
+		A89CD0FD26E594C900894E7E /* WebActions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WebActions.m; sourceTree = "<group>"; };
+		A89CD0FF26E6D4B900894E7E /* CombinedServerSettingsModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CombinedServerSettingsModel.h; sourceTree = "<group>"; };
+		A89CD10026E6D4B900894E7E /* CombinedServerSettingsModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CombinedServerSettingsModel.m; sourceTree = "<group>"; };
 		A8D3D15526E4809B00E52E39 /* Server Preferences.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Server Preferences.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		A8D3D15826E4809B00E52E39 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		A8D3D15926E4809B00E52E39 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
 		A8D3D15B26E4809B00E52E39 /* Document.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Document.h; sourceTree = "<group>"; };
 		A8D3D15C26E4809B00E52E39 /* Document.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Document.m; sourceTree = "<group>"; };
@@ -27,6 +107,10 @@
 		A8D3D16626E4809C00E52E39 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A8D3D16726E4809C00E52E39 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		A8D3D16926E4809C00E52E39 /* Server_Preferences.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Server_Preferences.entitlements; sourceTree = "<group>"; };
+		A8D3D16F26E480E000E52E39 /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = "../../../Desktop/Server Preferences/AppDelegate.h"; sourceTree = "<group>"; };
+		A8D3D18B26E480F400E52E39 /* PTSFlippedView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PTSFlippedView.m; sourceTree = "<group>"; };
+		A8D3D18D26E4817200E52E39 /* PTSFlippedView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PTSFlippedView.h; sourceTree = "<group>"; };
+		EA841535A189ABCB8ED9ED2A /* Pods-Server Preferences.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Server Preferences.debug.xcconfig"; path = "Target Support Files/Pods-Server Preferences/Pods-Server Preferences.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -34,17 +118,181 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7E1EA84739CB694F99370D2D /* Pods_Server_Preferences.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1254270417DF5D6ECEAE5275 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				EA841535A189ABCB8ED9ED2A /* Pods-Server Preferences.debug.xcconfig */,
+				94C85D1DF2685D6074B4DEE2 /* Pods-Server Preferences.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		4D2107699D45451F7D7CC62C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A53FC0B0AA25747F25F2BECA /* Pods_Server_Preferences.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A89CD0A726E5639B00894E7E /* Users */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0B326E5642400894E7E /* UsersViewController.h */,
+				A89CD0B426E5642400894E7E /* UsersViewController.m */,
+				A89CD0B526E5642400894E7E /* UsersViewController.xib */,
+			);
+			path = Users;
+			sourceTree = "<group>";
+		};
+		A89CD0A826E563B800894E7E /* Groups */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0B826E5642F00894E7E /* GroupsViewController.h */,
+				A89CD0B926E5642F00894E7E /* GroupsViewController.m */,
+				A89CD0BA26E5642F00894E7E /* GroupsViewController.xib */,
+			);
+			path = Groups;
+			sourceTree = "<group>";
+		};
+		A89CD0A926E563C400894E7E /* FileSharing */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0BD26E5643A00894E7E /* FileSharingViewController.h */,
+				A89CD0BE26E5643A00894E7E /* FileSharingViewController.m */,
+				A89CD0BF26E5643A00894E7E /* FileSharingViewController.xib */,
+			);
+			path = FileSharing;
+			sourceTree = "<group>";
+		};
+		A89CD0AA26E563C900894E7E /* AddressBook */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0C226E5644400894E7E /* AddressBookViewController.h */,
+				A89CD0C326E5644400894E7E /* AddressBookViewController.m */,
+				A89CD0C426E5644400894E7E /* AddressBookViewController.xib */,
+			);
+			path = AddressBook;
+			sourceTree = "<group>";
+		};
+		A89CD0AB26E563E000894E7E /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0C726E5644E00894E7E /* CalendarViewController.h */,
+				A89CD0C826E5644E00894E7E /* CalendarViewController.m */,
+				A89CD0C926E5644E00894E7E /* CalendarViewController.xib */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
+		A89CD0AC26E563E700894E7E /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0CC26E5645600894E7E /* ChatViewController.h */,
+				A89CD0CD26E5645600894E7E /* ChatViewController.m */,
+				A89CD0CE26E5645600894E7E /* ChatViewController.xib */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		A89CD0AD26E563EC00894E7E /* Mail */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0D126E5645E00894E7E /* MailViewController.h */,
+				A89CD0D226E5645E00894E7E /* MailViewController.m */,
+				A89CD0D326E5645E00894E7E /* MailViewController.xib */,
+			);
+			path = Mail;
+			sourceTree = "<group>";
+		};
+		A89CD0AE26E563F100894E7E /* Web */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0F526E5915700894E7E /* Models */,
+				A89CD0D626E5646700894E7E /* WebViewController.h */,
+				A89CD0D726E5646700894E7E /* WebViewController.m */,
+				A89CD0D826E5646700894E7E /* WebViewController.xib */,
+				A89CD0FC26E594C900894E7E /* WebActions.h */,
+				A89CD0FD26E594C900894E7E /* WebActions.m */,
+			);
+			path = Web;
+			sourceTree = "<group>";
+		};
+		A89CD0AF26E563F600894E7E /* Vpn */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0DB26E5647000894E7E /* VpnViewController.h */,
+				A89CD0DC26E5647000894E7E /* VpnViewController.m */,
+				A89CD0DD26E5647000894E7E /* VpnViewController.xib */,
+			);
+			path = Vpn;
+			sourceTree = "<group>";
+		};
+		A89CD0B026E5640000894E7E /* Information */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0E026E5647A00894E7E /* InformationViewController.h */,
+				A89CD0E126E5647A00894E7E /* InformationViewController.m */,
+				A89CD0E226E5647A00894E7E /* InformationViewController.xib */,
+			);
+			path = Information;
+			sourceTree = "<group>";
+		};
+		A89CD0B126E5640800894E7E /* Logs */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0E526E5648200894E7E /* LogsViewController.h */,
+				A89CD0E626E5648200894E7E /* LogsViewController.m */,
+				A89CD0E726E5648200894E7E /* LogsViewController.xib */,
+			);
+			path = Logs;
+			sourceTree = "<group>";
+		};
+		A89CD0B226E5640E00894E7E /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0EA26E5648E00894E7E /* SecurityViewController.h */,
+				A89CD0EB26E5648E00894E7E /* SecurityViewController.m */,
+				A89CD0EC26E5648E00894E7E /* SecurityViewController.xib */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		A89CD0EF26E564B000894E7E /* Launcher */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0F026E564BD00894E7E /* LauncherViewController.h */,
+				A89CD0F126E564BD00894E7E /* LauncherViewController.m */,
+				A89CD0F226E564BD00894E7E /* LauncherViewController.xib */,
+			);
+			path = Launcher;
+			sourceTree = "<group>";
+		};
+		A89CD0F526E5915700894E7E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD0F626E5917600894E7E /* WebSiteModel.h */,
+				A89CD0F726E5917600894E7E /* WebSiteModel.m */,
+				A89CD0F926E5937C00894E7E /* WebViewModel.h */,
+				A89CD0FA26E5937C00894E7E /* WebViewModel.m */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
 		A8D3D14C26E4809B00E52E39 = {
 			isa = PBXGroup;
 			children = (
 				A8D3D15726E4809B00E52E39 /* Server Preferences */,
 				A8D3D15626E4809B00E52E39 /* Products */,
+				1254270417DF5D6ECEAE5275 /* Pods */,
+				4D2107699D45451F7D7CC62C /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -59,7 +307,22 @@
 		A8D3D15726E4809B00E52E39 /* Server Preferences */ = {
 			isa = PBXGroup;
 			children = (
-				A8D3D15826E4809B00E52E39 /* AppDelegate.h */,
+				A89CD0EF26E564B000894E7E /* Launcher */,
+				A89CD0B226E5640E00894E7E /* Security */,
+				A89CD0B126E5640800894E7E /* Logs */,
+				A89CD0B026E5640000894E7E /* Information */,
+				A89CD0AF26E563F600894E7E /* Vpn */,
+				A89CD0AE26E563F100894E7E /* Web */,
+				A89CD0AD26E563EC00894E7E /* Mail */,
+				A89CD0AC26E563E700894E7E /* Chat */,
+				A89CD0AB26E563E000894E7E /* Calendar */,
+				A89CD0AA26E563C900894E7E /* AddressBook */,
+				A89CD0A926E563C400894E7E /* FileSharing */,
+				A89CD0A826E563B800894E7E /* Groups */,
+				A89CD0A726E5639B00894E7E /* Users */,
+				A8D3D18D26E4817200E52E39 /* PTSFlippedView.h */,
+				A8D3D18B26E480F400E52E39 /* PTSFlippedView.m */,
+				A8D3D16F26E480E000E52E39 /* AppDelegate.h */,
 				A8D3D15926E4809B00E52E39 /* AppDelegate.m */,
 				A8D3D15B26E4809B00E52E39 /* Document.h */,
 				A8D3D15C26E4809B00E52E39 /* Document.m */,
@@ -69,6 +332,8 @@
 				A8D3D16626E4809C00E52E39 /* Info.plist */,
 				A8D3D16726E4809C00E52E39 /* main.m */,
 				A8D3D16926E4809C00E52E39 /* Server_Preferences.entitlements */,
+				A89CD0FF26E6D4B900894E7E /* CombinedServerSettingsModel.h */,
+				A89CD10026E6D4B900894E7E /* CombinedServerSettingsModel.m */,
 			);
 			path = "Server Preferences";
 			sourceTree = "<group>";
@@ -80,9 +345,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = A8D3D16C26E4809C00E52E39 /* Build configuration list for PBXNativeTarget "Server Preferences" */;
 			buildPhases = (
+				B8F7139FC1C0C35B7079B02A /* [CP] Check Pods Manifest.lock */,
 				A8D3D15126E4809B00E52E39 /* Sources */,
 				A8D3D15226E4809B00E52E39 /* Frameworks */,
 				A8D3D15326E4809B00E52E39 /* Resources */,
+				76B7BF2C2F07B8920EF65ED0 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -130,6 +397,19 @@
 			buildActionMask = 2147483647;
 			files = (
 				A8D3D16226E4809C00E52E39 /* Assets.xcassets in Resources */,
+				A89CD0D526E5645E00894E7E /* MailViewController.xib in Resources */,
+				A89CD0C626E5644400894E7E /* AddressBookViewController.xib in Resources */,
+				A89CD0E426E5647A00894E7E /* InformationViewController.xib in Resources */,
+				A89CD0EE26E5648E00894E7E /* SecurityViewController.xib in Resources */,
+				A89CD0D026E5645600894E7E /* ChatViewController.xib in Resources */,
+				A89CD0B726E5642400894E7E /* UsersViewController.xib in Resources */,
+				A89CD0BC26E5642F00894E7E /* GroupsViewController.xib in Resources */,
+				A89CD0CB26E5644E00894E7E /* CalendarViewController.xib in Resources */,
+				A89CD0C126E5643A00894E7E /* FileSharingViewController.xib in Resources */,
+				A89CD0E926E5648200894E7E /* LogsViewController.xib in Resources */,
+				A89CD0DA26E5646700894E7E /* WebViewController.xib in Resources */,
+				A89CD0F426E564BD00894E7E /* LauncherViewController.xib in Resources */,
+				A89CD0DF26E5647000894E7E /* VpnViewController.xib in Resources */,
 				A8D3D16026E4809B00E52E39 /* Document.xib in Resources */,
 				A8D3D16526E4809C00E52E39 /* MainMenu.xib in Resources */,
 			);
@@ -137,13 +417,73 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		76B7BF2C2F07B8920EF65ED0 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Server Preferences/Pods-Server Preferences-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Server Preferences/Pods-Server Preferences-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Server Preferences/Pods-Server Preferences-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		B8F7139FC1C0C35B7079B02A /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Server Preferences-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		A8D3D15126E4809B00E52E39 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A89CD0F326E564BD00894E7E /* LauncherViewController.m in Sources */,
 				A8D3D15D26E4809B00E52E39 /* Document.m in Sources */,
+				A89CD0D426E5645E00894E7E /* MailViewController.m in Sources */,
+				A89CD0CA26E5644E00894E7E /* CalendarViewController.m in Sources */,
+				A89CD0CF26E5645600894E7E /* ChatViewController.m in Sources */,
+				A89CD0FB26E5937C00894E7E /* WebViewModel.m in Sources */,
+				A89CD0B626E5642400894E7E /* UsersViewController.m in Sources */,
+				A89CD0E326E5647A00894E7E /* InformationViewController.m in Sources */,
+				A8D3D18C26E480F400E52E39 /* PTSFlippedView.m in Sources */,
+				A89CD0DE26E5647000894E7E /* VpnViewController.m in Sources */,
 				A8D3D16826E4809C00E52E39 /* main.m in Sources */,
+				A89CD0D926E5646700894E7E /* WebViewController.m in Sources */,
+				A89CD10126E6D4B900894E7E /* CombinedServerSettingsModel.m in Sources */,
+				A89CD0ED26E5648E00894E7E /* SecurityViewController.m in Sources */,
+				A89CD0BB26E5642F00894E7E /* GroupsViewController.m in Sources */,
+				A89CD0F826E5917600894E7E /* WebSiteModel.m in Sources */,
+				A89CD0E826E5648200894E7E /* LogsViewController.m in Sources */,
+				A89CD0C026E5643A00894E7E /* FileSharingViewController.m in Sources */,
+				A89CD0C526E5644400894E7E /* AddressBookViewController.m in Sources */,
+				A89CD0FE26E594C900894E7E /* WebActions.m in Sources */,
 				A8D3D15A26E4809B00E52E39 /* AppDelegate.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -283,6 +623,7 @@
 		};
 		A8D3D16D26E4809C00E52E39 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = EA841535A189ABCB8ED9ED2A /* Pods-Server Preferences.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -303,6 +644,7 @@
 		};
 		A8D3D16E26E4809C00E52E39 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 94C85D1DF2685D6074B4DEE2 /* Pods-Server Preferences.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
