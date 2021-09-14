@@ -26,5 +26,8 @@
 - (void)swapToInformationView;
 - (void)swapToLogsView;
 - (void)swapToSecurityView;
+- (void)swapToDatabaseView;
+
+- (IBAction)applyConfigurationForCurrentModule:(id)sender;
 
 @end

@@ -3,44 +3,69 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 51;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0181691D07E45D9F8C1968EF135E74CB /* NMSFTP.h in Headers */ = {isa = PBXBuildFile; fileRef = 1616160053FD514728BFC54C9375B45A /* NMSFTP.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		073CFB76082B953D3795CC07952DDE61 /* socket_helper.h in Headers */ = {isa = PBXBuildFile; fileRef = 02ACC7722B6F0519B01DCCACC8599A58 /* socket_helper.h */; settings = {ATTRIBUTES = (Private, ); }; };
+		009AC946E602EB421344B07336BD1B8C /* BFTaskCompletionSource.m in Sources */ = {isa = PBXBuildFile; fileRef = E8276F25A415F029932C18624BAF58DD /* BFTaskCompletionSource.m */; };
+		0181691D07E45D9F8C1968EF135E74CB /* NMSFTP.h in Headers */ = {isa = PBXBuildFile; fileRef = E44EECF4A2C06028645D642E4E9C6256 /* NMSFTP.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		073CFB76082B953D3795CC07952DDE61 /* socket_helper.h in Headers */ = {isa = PBXBuildFile; fileRef = A10F30EBC7C858F1AED58EC8CC728F9C /* socket_helper.h */; settings = {ATTRIBUTES = (Private, ); }; };
 		11D12901820CEB9254888A307CE9AE6A /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 91129EC6AF2AB1F2A7AEC54319D12F62 /* Cocoa.framework */; };
-		2058462A3E0D790AC11D25F992D4C145 /* NMSSHLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = BC86E3B19E0360E6B21B9198FCF65544 /* NMSSHLogger.m */; };
+		1ED818556FA3AAAC9CB5A7593B59C6E0 /* Bolts-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 818D2AA448ECB9C751DD4FB123EDEF9A /* Bolts-dummy.m */; };
+		2058462A3E0D790AC11D25F992D4C145 /* NMSSHLogger.m in Sources */ = {isa = PBXBuildFile; fileRef = 9D729E400E848920443E001A061480F2 /* NMSSHLogger.m */; };
 		25E5B8587BA00A2414DD2446D8C3B5CE /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22C6B2D25BEF4D6FB1C1A9F4FCEC8DB5 /* CFNetwork.framework */; };
-		2B9FD7BC42A40C21D64248227A6AA7B1 /* socket_helper.m in Sources */ = {isa = PBXBuildFile; fileRef = A1FA1D1097E1520D1D629096049811ED /* socket_helper.m */; };
-		2CB52E5D3E4183AB9D48174F1C095681 /* NMSSHHostConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = E9E2F6486EFA64BF55B4F1D824393C1E /* NMSSHHostConfig.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		2DD6F39EA600DED14E556ABDF76E245A /* libssh2.h in Headers */ = {isa = PBXBuildFile; fileRef = 6BA6EB2671563AA8620DD7D6687909F7 /* libssh2.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		33B389470405ABC1DC4C1093BBA67963 /* Pods-Server Preferences-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = DC0319B248A89799F2288E53F63662CA /* Pods-Server Preferences-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		492F746A1EFCDB6237C05AB2E139E942 /* libssh2_publickey.h in Headers */ = {isa = PBXBuildFile; fileRef = 42737E57AC564FD364615BCA428E3666 /* libssh2_publickey.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		53920C4740557C9CDBB86DCD8B636DFE /* NMSSHSession.m in Sources */ = {isa = PBXBuildFile; fileRef = D4D51F4F83E7DD9A490296A99FAE454E /* NMSSHSession.m */; };
-		58C646483FC1B13D4246B962B4A879FA /* NMSFTPFile.h in Headers */ = {isa = PBXBuildFile; fileRef = F76EC19F6CB42072925F69AF55F9B312 /* NMSFTPFile.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		59F75506CB0CDB88CEC4776A25828455 /* NMSFTP.m in Sources */ = {isa = PBXBuildFile; fileRef = 2678A78C71045EC34CB1637749DE3F24 /* NMSFTP.m */; };
-		6405E41F3E8F3D0064A6F97B12E7227D /* NMSSH.h in Headers */ = {isa = PBXBuildFile; fileRef = F85774F5708DCD5604B4EA5D32949237 /* NMSSH.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		67F29D596C6F5445F7218678C5AE8686 /* NMSSHChannel.h in Headers */ = {isa = PBXBuildFile; fileRef = D4E5F141E4A0B375BB7C88E6E1FEAB3E /* NMSSHChannel.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		6DD2FAF9F827E1622301807A590EA7EB /* Pods-Server Preferences-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 2614301C67B1B6C75833986B62958F62 /* Pods-Server Preferences-dummy.m */; };
-		70C8188A6E7D4A5B003BDE24A2038481 /* NMSSHSessionDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 95FA2A2A726E2D5EAFCCE7144E11970A /* NMSSHSessionDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		77B7EBE3D18D2271B1A46476D94E1242 /* NMSSHHostConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = D0C556C2FFCDBC2125E8C7CBB38F2D93 /* NMSSHHostConfig.m */; };
-		7953C7F80A6BA79393E8633127CE3B0C /* NMSSHChannelDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = F7AB2A8E3F2677B5FE70F711E1221647 /* NMSSHChannelDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		88773847978B750D546D9E347493B7B8 /* NMSFTPFile.m in Sources */ = {isa = PBXBuildFile; fileRef = 6EF26B06382F331CBBE6DABD2F86FED7 /* NMSFTPFile.m */; };
-		8CB0C49F53BDB385E8AA88F81E429C2B /* NMSSH+Protected.h in Headers */ = {isa = PBXBuildFile; fileRef = 3B25967813FF26916F5CD80D85438452 /* NMSSH+Protected.h */; settings = {ATTRIBUTES = (Private, ); }; };
-		93950A9711D32C61F1BC789B5195B056 /* NMSSH-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F20EBE1FA01CF8576860A7F39F75AD49 /* NMSSH-dummy.m */; };
-		AE7AC2DD90764AE76BC5B6A2F3D0D6D3 /* NMSSH-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F3281A6394EFD41460FE98E1046E3C4C /* NMSSH-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		B6F9D1D907B051370A797396E14DA849 /* libssh2_sftp.h in Headers */ = {isa = PBXBuildFile; fileRef = 4C004D64E3F976D246038CF95A587E2E /* libssh2_sftp.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		B8D3045CD0701E25B6F30606ADBFCEC1 /* NMSSHSession.h in Headers */ = {isa = PBXBuildFile; fileRef = 22FED41F628C0D8B5339DDBA332465D1 /* NMSSHSession.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		C8BCC2DB703B996A6ABEBCD52039F7A6 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 91129EC6AF2AB1F2A7AEC54319D12F62 /* Cocoa.framework */; };
-		CD4011EF56CEE78B7480F90B6DAED281 /* NMSSHChannel.m in Sources */ = {isa = PBXBuildFile; fileRef = E76CA0F257A729F24A325BCEE2547109 /* NMSSHChannel.m */; };
-		DC7819723C7B7967112D1A94D2C51AF7 /* NMSSHConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = 893C6DA5CF2F34FB55AE1EF011CECA1B /* NMSSHConfig.m */; };
-		DF354168D9BFDB072FB4C7AD81E9792D /* NMSSHLogger.h in Headers */ = {isa = PBXBuildFile; fileRef = 1CE20C426DD639A13A46132380390301 /* NMSSHLogger.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		E526B229781C70BFAAE57E6CBBCB5A30 /* NMSSHConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 70B68AB39C1D026528AB6B6CD5DEBFA5 /* NMSSHConfig.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2B9FD7BC42A40C21D64248227A6AA7B1 /* socket_helper.m in Sources */ = {isa = PBXBuildFile; fileRef = 4C71A9248CE1036AF26D05AADE616F0E /* socket_helper.m */; };
+		2CB52E5D3E4183AB9D48174F1C095681 /* NMSSHHostConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 9DA36BBD7E028FD11F2CB008793FEE18 /* NMSSHHostConfig.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2DD6F39EA600DED14E556ABDF76E245A /* libssh2.h in Headers */ = {isa = PBXBuildFile; fileRef = CB697905791CE1255283F962DE0D5582 /* libssh2.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		436CE220ADF9E1F9659BADA399AFA0BD /* BFTaskCompletionSource.h in Headers */ = {isa = PBXBuildFile; fileRef = 24DEFFED0F33A12FA996D7DA64CE199D /* BFTaskCompletionSource.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		492F746A1EFCDB6237C05AB2E139E942 /* libssh2_publickey.h in Headers */ = {isa = PBXBuildFile; fileRef = 23BC6BAA2CB6FAF423C2BD5FE5973980 /* libssh2_publickey.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4A40A8D31116AF369C010DBF231FCC7D /* BFTask.m in Sources */ = {isa = PBXBuildFile; fileRef = F058DC34167B9F5C29E6A713058904D5 /* BFTask.m */; };
+		53920C4740557C9CDBB86DCD8B636DFE /* NMSSHSession.m in Sources */ = {isa = PBXBuildFile; fileRef = 4A67ABB78D64AEDD02CBAFA40FC4F16B /* NMSSHSession.m */; };
+		58C646483FC1B13D4246B962B4A879FA /* NMSFTPFile.h in Headers */ = {isa = PBXBuildFile; fileRef = 40F2179777229156427C95D1CA845E5D /* NMSFTPFile.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		59F75506CB0CDB88CEC4776A25828455 /* NMSFTP.m in Sources */ = {isa = PBXBuildFile; fileRef = 5FE7BEBC5CA6198106DA2F267B145D73 /* NMSFTP.m */; };
+		6405E41F3E8F3D0064A6F97B12E7227D /* NMSSH.h in Headers */ = {isa = PBXBuildFile; fileRef = 7F394D017D3B822DC16755F828AA8B6E /* NMSSH.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		67F29D596C6F5445F7218678C5AE8686 /* NMSSHChannel.h in Headers */ = {isa = PBXBuildFile; fileRef = 847C1AEE243283FFFFFBE3CB02E7E93F /* NMSSHChannel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6A90F607E25C257602B9195FD256813E /* BFCancellationTokenRegistration.m in Sources */ = {isa = PBXBuildFile; fileRef = B10A5B243F446B265DD573B31402A99D /* BFCancellationTokenRegistration.m */; };
+		6FFABC021A8BB5ACD1CC59C492933997 /* BFCancellationToken.h in Headers */ = {isa = PBXBuildFile; fileRef = CA6743BBE78BDC5D8DE8D1C30C83723F /* BFCancellationToken.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		70C8188A6E7D4A5B003BDE24A2038481 /* NMSSHSessionDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = DA2A8D662CE58C9EFB53DEC8A31AE68C /* NMSSHSessionDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7574F4E2002C0E3BF9E7C0B312EFAF00 /* BFCancellationToken.m in Sources */ = {isa = PBXBuildFile; fileRef = 182DB672501334E0C0E6425E767C3FD3 /* BFCancellationToken.m */; };
+		77B7EBE3D18D2271B1A46476D94E1242 /* NMSSHHostConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = 6BF83C8EFD728F50F926B55F09EE5226 /* NMSSHHostConfig.m */; };
+		7953C7F80A6BA79393E8633127CE3B0C /* NMSSHChannelDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 7CAC699B9DCB2B2E735B0F5F82B81F1E /* NMSSHChannelDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		88773847978B750D546D9E347493B7B8 /* NMSFTPFile.m in Sources */ = {isa = PBXBuildFile; fileRef = 8FFE44F59C0A2D8408F1BF7355470BDF /* NMSFTPFile.m */; };
+		895A1841C13D5DF038F4D552659E1A45 /* Bolts.h in Headers */ = {isa = PBXBuildFile; fileRef = B897BFA8CD0B2744177FA01ADE641A0F /* Bolts.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8CB0C49F53BDB385E8AA88F81E429C2B /* NMSSH+Protected.h in Headers */ = {isa = PBXBuildFile; fileRef = 6B1DB340CD0D5CC2F60F95A94CB7CEBF /* NMSSH+Protected.h */; settings = {ATTRIBUTES = (Private, ); }; };
+		910F0D0200EA24CC3E66A49C30F5D3C7 /* BFTask.h in Headers */ = {isa = PBXBuildFile; fileRef = 43D61B3F7D592BEE697586B9E79B3710 /* BFTask.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		93950A9711D32C61F1BC789B5195B056 /* NMSSH-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 135FAF4DCC4C84A98232F35390B048A7 /* NMSSH-dummy.m */; };
+		9DE906B391896391A94F832F7E3BB7CD /* BFCancellationTokenRegistration.h in Headers */ = {isa = PBXBuildFile; fileRef = 94104F25C13CFB865572FEA09673532C /* BFCancellationTokenRegistration.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9EFBC83A96B5539DC69AB936E375286E /* BFCancellationTokenSource.h in Headers */ = {isa = PBXBuildFile; fileRef = 048392027395DEF71A0E00D9399F2D5D /* BFCancellationTokenSource.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A2AD71C216A3BFF6EA582F20E2ED3565 /* Pods-Server Preferences-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = DC0319B248A89799F2288E53F63662CA /* Pods-Server Preferences-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AB3FFF0971F6B6B16361B53F5ECDDD83 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 91129EC6AF2AB1F2A7AEC54319D12F62 /* Cocoa.framework */; };
+		AE7AC2DD90764AE76BC5B6A2F3D0D6D3 /* NMSSH-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = ADD114D2F716078C90723D4394EF1973 /* NMSSH-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B40E18F1D06E7C7C2DAA6B8E7052E68D /* BFExecutor.m in Sources */ = {isa = PBXBuildFile; fileRef = 973EA39AB2F9C1CE843D1195F9E0171B /* BFExecutor.m */; };
+		B45F74A8738861257024A53CAFCE1C3E /* BFCancellationTokenSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 740137E7CA092FD37E9B36C278FB1F33 /* BFCancellationTokenSource.m */; };
+		B6F9D1D907B051370A797396E14DA849 /* libssh2_sftp.h in Headers */ = {isa = PBXBuildFile; fileRef = 1CF932C8FB606695A85538049037D8EF /* libssh2_sftp.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B8D3045CD0701E25B6F30606ADBFCEC1 /* NMSSHSession.h in Headers */ = {isa = PBXBuildFile; fileRef = 48FF904067AA9B6A4DFE88727BE8898F /* NMSSHSession.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C416FA4B4A1C144F7CA07EA2AF4AF694 /* BFExecutor.h in Headers */ = {isa = PBXBuildFile; fileRef = 2B2B7F4AC059F5D255A23F7563AC4C0C /* BFExecutor.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CD4011EF56CEE78B7480F90B6DAED281 /* NMSSHChannel.m in Sources */ = {isa = PBXBuildFile; fileRef = A6D4BEB14AE90F09DC1D52B4D05740FF /* NMSSHChannel.m */; };
+		D544D59003607F429BB4866D95DCDC6A /* BFGeneric.h in Headers */ = {isa = PBXBuildFile; fileRef = A2B38888589C5656CB7CDACAE61D2452 /* BFGeneric.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DC7819723C7B7967112D1A94D2C51AF7 /* NMSSHConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = 7F31293373B934540BD63556CB9C26F3 /* NMSSHConfig.m */; };
+		DE0204CB4929DE91493545F763374792 /* Pods-Server Preferences-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 2614301C67B1B6C75833986B62958F62 /* Pods-Server Preferences-dummy.m */; };
+		DF354168D9BFDB072FB4C7AD81E9792D /* NMSSHLogger.h in Headers */ = {isa = PBXBuildFile; fileRef = 0BAB32231CC796863C6AB7A15C3C4DF6 /* NMSSHLogger.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DF5E032C1D2DB9EFEBBC600D2D18E187 /* Bolts-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 7B0369BE81A6E86C15467C220AB0D9BA /* Bolts-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E526B229781C70BFAAE57E6CBBCB5A30 /* NMSSHConfig.h in Headers */ = {isa = PBXBuildFile; fileRef = 64371A70F9CF8E25D562DF7188F14BF3 /* NMSSHConfig.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F324F437E0AC1B96BEF18D53DD5901FA /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 91129EC6AF2AB1F2A7AEC54319D12F62 /* Cocoa.framework */; };
+		F75895C96D083D61B249DA1076F5C676 /* Bolts.m in Sources */ = {isa = PBXBuildFile; fileRef = ED7F45A35319470EEB070EE3BDD7AAAA /* Bolts.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		6946D3A660B3B6B5DDCB51590D949C94 /* PBXContainerItemProxy */ = {
+		5275D2652B042AF0C6B189EADB50BF89 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 42465A188431886AB035275F049824D3;
+			remoteInfo = Bolts;
+		};
+		69ADD698E06EC486985C2E7721A571FA /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
@@ -50,64 +75,79 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		02ACC7722B6F0519B01DCCACC8599A58 /* socket_helper.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = socket_helper.h; path = NMSSH/Config/socket_helper.h; sourceTree = "<group>"; };
+		0451483C94C5664E07B2C7FF163BC0A0 /* Bolts.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = Bolts.modulemap; sourceTree = "<group>"; };
+		048392027395DEF71A0E00D9399F2D5D /* BFCancellationTokenSource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BFCancellationTokenSource.h; path = Bolts/Common/BFCancellationTokenSource.h; sourceTree = "<group>"; };
+		0BAB32231CC796863C6AB7A15C3C4DF6 /* NMSSHLogger.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHLogger.h; path = NMSSH/Config/NMSSHLogger.h; sourceTree = "<group>"; };
+		0D63BDE5BDD60A5D66C661F88E52D9F4 /* NMSSH.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = NMSSH.debug.xcconfig; sourceTree = "<group>"; };
 		0F974F5B18DB31182B00EDF593A853EF /* Pods-Server Preferences.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-Server Preferences.modulemap"; sourceTree = "<group>"; };
-		1616160053FD514728BFC54C9375B45A /* NMSFTP.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSFTP.h; path = NMSSH/NMSFTP.h; sourceTree = "<group>"; };
-		1CE20C426DD639A13A46132380390301 /* NMSSHLogger.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHLogger.h; path = NMSSH/Config/NMSSHLogger.h; sourceTree = "<group>"; };
+		135FAF4DCC4C84A98232F35390B048A7 /* NMSSH-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "NMSSH-dummy.m"; sourceTree = "<group>"; };
+		182DB672501334E0C0E6425E767C3FD3 /* BFCancellationToken.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BFCancellationToken.m; path = Bolts/Common/BFCancellationToken.m; sourceTree = "<group>"; };
+		1CF932C8FB606695A85538049037D8EF /* libssh2_sftp.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = libssh2_sftp.h; path = "NMSSH-OSX/Libraries/include/libssh2/libssh2_sftp.h"; sourceTree = "<group>"; };
+		1FB2C3009A2E4AB63960B5918D087C69 /* NMSSH.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = NMSSH.modulemap; sourceTree = "<group>"; };
 		22C6B2D25BEF4D6FB1C1A9F4FCEC8DB5 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/CFNetwork.framework; sourceTree = DEVELOPER_DIR; };
-		22FED41F628C0D8B5339DDBA332465D1 /* NMSSHSession.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHSession.h; path = NMSSH/NMSSHSession.h; sourceTree = "<group>"; };
+		23BC6BAA2CB6FAF423C2BD5FE5973980 /* libssh2_publickey.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = libssh2_publickey.h; path = "NMSSH-OSX/Libraries/include/libssh2/libssh2_publickey.h"; sourceTree = "<group>"; };
+		24DEFFED0F33A12FA996D7DA64CE199D /* BFTaskCompletionSource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BFTaskCompletionSource.h; path = Bolts/Common/BFTaskCompletionSource.h; sourceTree = "<group>"; };
 		2614301C67B1B6C75833986B62958F62 /* Pods-Server Preferences-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-Server Preferences-dummy.m"; sourceTree = "<group>"; };
-		2678A78C71045EC34CB1637749DE3F24 /* NMSFTP.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSFTP.m; path = NMSSH/NMSFTP.m; sourceTree = "<group>"; };
 		2AA2E2AB88F5059C6E5FA143B0209A49 /* Pods-Server Preferences.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Server Preferences.debug.xcconfig"; sourceTree = "<group>"; };
 		2AE88775DB865BCA6AA86A47AF04F7EB /* Pods-Server Preferences-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Server Preferences-Info.plist"; sourceTree = "<group>"; };
-		3B25967813FF26916F5CD80D85438452 /* NMSSH+Protected.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NMSSH+Protected.h"; path = "NMSSH/Config/NMSSH+Protected.h"; sourceTree = "<group>"; };
-		42737E57AC564FD364615BCA428E3666 /* libssh2_publickey.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = libssh2_publickey.h; path = "NMSSH-OSX/Libraries/include/libssh2/libssh2_publickey.h"; sourceTree = "<group>"; };
-		42EF3EDD505D53B074094B200E69B5B8 /* NMSSH.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = NMSSH.modulemap; sourceTree = "<group>"; };
-		44234256E2CCE02923C7BED3C4A0B071 /* libcrypto.a */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = archive.ar; name = libcrypto.a; path = "NMSSH-OSX/Libraries/lib/libcrypto.a"; sourceTree = "<group>"; };
-		4C004D64E3F976D246038CF95A587E2E /* libssh2_sftp.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = libssh2_sftp.h; path = "NMSSH-OSX/Libraries/include/libssh2/libssh2_sftp.h"; sourceTree = "<group>"; };
+		2B2B7F4AC059F5D255A23F7563AC4C0C /* BFExecutor.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BFExecutor.h; path = Bolts/Common/BFExecutor.h; sourceTree = "<group>"; };
+		31D8B7D25EF037527E8E973B2BB4DE40 /* NMSSH.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = NMSSH.release.xcconfig; sourceTree = "<group>"; };
+		404486B4B800735992512DD4EBB29C55 /* libcrypto.a */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = archive.ar; name = libcrypto.a; path = "NMSSH-OSX/Libraries/lib/libcrypto.a"; sourceTree = "<group>"; };
+		40F2179777229156427C95D1CA845E5D /* NMSFTPFile.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSFTPFile.h; path = NMSSH/NMSFTPFile.h; sourceTree = "<group>"; };
+		43D61B3F7D592BEE697586B9E79B3710 /* BFTask.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BFTask.h; path = Bolts/Common/BFTask.h; sourceTree = "<group>"; };
+		48FF904067AA9B6A4DFE88727BE8898F /* NMSSHSession.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHSession.h; path = NMSSH/NMSSHSession.h; sourceTree = "<group>"; };
+		4A67ABB78D64AEDD02CBAFA40FC4F16B /* NMSSHSession.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSSHSession.m; path = NMSSH/NMSSHSession.m; sourceTree = "<group>"; };
+		4C71A9248CE1036AF26D05AADE616F0E /* socket_helper.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = socket_helper.m; path = NMSSH/Config/socket_helper.m; sourceTree = "<group>"; };
 		525DE161AD7A5797A9D9EEAD36F8D754 /* Pods-Server Preferences.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Server Preferences.release.xcconfig"; sourceTree = "<group>"; };
-		529576D496DFDE81D7F3C7278E634F1A /* NMSSH-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "NMSSH-Info.plist"; sourceTree = "<group>"; };
-		685AB40F3C7FFAE76DAE120E562790EA /* NMSSH.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = NMSSH.release.xcconfig; sourceTree = "<group>"; };
-		6BA6EB2671563AA8620DD7D6687909F7 /* libssh2.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = libssh2.h; path = "NMSSH-OSX/Libraries/include/libssh2/libssh2.h"; sourceTree = "<group>"; };
+		5D448A702F3894B29E98BE52F5320782 /* NMSSH-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "NMSSH-prefix.pch"; sourceTree = "<group>"; };
+		5FE7BEBC5CA6198106DA2F267B145D73 /* NMSFTP.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSFTP.m; path = NMSSH/NMSFTP.m; sourceTree = "<group>"; };
+		64371A70F9CF8E25D562DF7188F14BF3 /* NMSSHConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHConfig.h; path = NMSSH/NMSSHConfig.h; sourceTree = "<group>"; };
+		6573E880F91C3C5CA0A9C641034F40F9 /* libssh2.a */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = archive.ar; name = libssh2.a; path = "NMSSH-OSX/Libraries/lib/libssh2.a"; sourceTree = "<group>"; };
+		6B1DB340CD0D5CC2F60F95A94CB7CEBF /* NMSSH+Protected.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NMSSH+Protected.h"; path = "NMSSH/Config/NMSSH+Protected.h"; sourceTree = "<group>"; };
+		6BF83C8EFD728F50F926B55F09EE5226 /* NMSSHHostConfig.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSSHHostConfig.m; path = NMSSH/NMSSHHostConfig.m; sourceTree = "<group>"; };
 		6EEC77F51858349E93EF74E23C115C64 /* NMSSH */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = NMSSH; path = NMSSH.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		6EF26B06382F331CBBE6DABD2F86FED7 /* NMSFTPFile.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSFTPFile.m; path = NMSSH/NMSFTPFile.m; sourceTree = "<group>"; };
-		70B68AB39C1D026528AB6B6CD5DEBFA5 /* NMSSHConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHConfig.h; path = NMSSH/NMSSHConfig.h; sourceTree = "<group>"; };
+		7296A9F12693ABD921ED388E63DE738B /* NMSSH-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "NMSSH-Info.plist"; sourceTree = "<group>"; };
+		740137E7CA092FD37E9B36C278FB1F33 /* BFCancellationTokenSource.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BFCancellationTokenSource.m; path = Bolts/Common/BFCancellationTokenSource.m; sourceTree = "<group>"; };
 		76B0EA616D96822B3D577262EC571D7B /* Pods-Server Preferences-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Server Preferences-acknowledgements.plist"; sourceTree = "<group>"; };
-		81F345534669D932342774ADE6273596 /* libssl.a */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = archive.ar; name = libssl.a; path = "NMSSH-OSX/Libraries/lib/libssl.a"; sourceTree = "<group>"; };
-		893C6DA5CF2F34FB55AE1EF011CECA1B /* NMSSHConfig.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSSHConfig.m; path = NMSSH/NMSSHConfig.m; sourceTree = "<group>"; };
+		7B0369BE81A6E86C15467C220AB0D9BA /* Bolts-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Bolts-umbrella.h"; sourceTree = "<group>"; };
+		7CAC699B9DCB2B2E735B0F5F82B81F1E /* NMSSHChannelDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHChannelDelegate.h; path = NMSSH/Protocols/NMSSHChannelDelegate.h; sourceTree = "<group>"; };
+		7F31293373B934540BD63556CB9C26F3 /* NMSSHConfig.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSSHConfig.m; path = NMSSH/NMSSHConfig.m; sourceTree = "<group>"; };
+		7F394D017D3B822DC16755F828AA8B6E /* NMSSH.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSH.h; path = NMSSH/NMSSH.h; sourceTree = "<group>"; };
+		7FCD11505ABCC01143563B6E2375DBB9 /* Bolts-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Bolts-prefix.pch"; sourceTree = "<group>"; };
+		818D2AA448ECB9C751DD4FB123EDEF9A /* Bolts-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Bolts-dummy.m"; sourceTree = "<group>"; };
+		847C1AEE243283FFFFFBE3CB02E7E93F /* NMSSHChannel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHChannel.h; path = NMSSH/NMSSHChannel.h; sourceTree = "<group>"; };
+		8F6FFF675A9D605126E1E8AEEFAFA686 /* Bolts.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Bolts.release.xcconfig; sourceTree = "<group>"; };
+		8FFE44F59C0A2D8408F1BF7355470BDF /* NMSFTPFile.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSFTPFile.m; path = NMSSH/NMSFTPFile.m; sourceTree = "<group>"; };
 		91129EC6AF2AB1F2A7AEC54319D12F62 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.15.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
-		95FA2A2A726E2D5EAFCCE7144E11970A /* NMSSHSessionDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHSessionDelegate.h; path = NMSSH/Protocols/NMSSHSessionDelegate.h; sourceTree = "<group>"; };
+		94104F25C13CFB865572FEA09673532C /* BFCancellationTokenRegistration.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BFCancellationTokenRegistration.h; path = Bolts/Common/BFCancellationTokenRegistration.h; sourceTree = "<group>"; };
+		973EA39AB2F9C1CE843D1195F9E0171B /* BFExecutor.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BFExecutor.m; path = Bolts/Common/BFExecutor.m; sourceTree = "<group>"; };
+		9D729E400E848920443E001A061480F2 /* NMSSHLogger.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSSHLogger.m; path = NMSSH/Config/NMSSHLogger.m; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		A1FA1D1097E1520D1D629096049811ED /* socket_helper.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = socket_helper.m; path = NMSSH/Config/socket_helper.m; sourceTree = "<group>"; };
+		9DA36BBD7E028FD11F2CB008793FEE18 /* NMSSHHostConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHHostConfig.h; path = NMSSH/NMSSHHostConfig.h; sourceTree = "<group>"; };
+		A10F30EBC7C858F1AED58EC8CC728F9C /* socket_helper.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = socket_helper.h; path = NMSSH/Config/socket_helper.h; sourceTree = "<group>"; };
+		A1C76422CC839325EC3A42A0D0DD09C7 /* Bolts-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Bolts-Info.plist"; sourceTree = "<group>"; };
+		A2B38888589C5656CB7CDACAE61D2452 /* BFGeneric.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BFGeneric.h; path = Bolts/Common/BFGeneric.h; sourceTree = "<group>"; };
+		A3B8659CF40629875E400867556FB1E2 /* Bolts.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Bolts.debug.xcconfig; sourceTree = "<group>"; };
+		A6D4BEB14AE90F09DC1D52B4D05740FF /* NMSSHChannel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSSHChannel.m; path = NMSSH/NMSSHChannel.m; sourceTree = "<group>"; };
+		ADD114D2F716078C90723D4394EF1973 /* NMSSH-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "NMSSH-umbrella.h"; sourceTree = "<group>"; };
+		B10A5B243F446B265DD573B31402A99D /* BFCancellationTokenRegistration.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BFCancellationTokenRegistration.m; path = Bolts/Common/BFCancellationTokenRegistration.m; sourceTree = "<group>"; };
 		B7D5BE9A8AB8D2C6125974D98C75E69A /* Pods-Server Preferences-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-Server Preferences-frameworks.sh"; sourceTree = "<group>"; };
-		BC86E3B19E0360E6B21B9198FCF65544 /* NMSSHLogger.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSSHLogger.m; path = NMSSH/Config/NMSSHLogger.m; sourceTree = "<group>"; };
-		BE387A96C48DD0C5AD3502F3AF0C15DD /* NMSSH.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = NMSSH.debug.xcconfig; sourceTree = "<group>"; };
+		B897BFA8CD0B2744177FA01ADE641A0F /* Bolts.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = Bolts.h; path = Bolts/Common/Bolts.h; sourceTree = "<group>"; };
+		CA6743BBE78BDC5D8DE8D1C30C83723F /* BFCancellationToken.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BFCancellationToken.h; path = Bolts/Common/BFCancellationToken.h; sourceTree = "<group>"; };
+		CB697905791CE1255283F962DE0D5582 /* libssh2.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = libssh2.h; path = "NMSSH-OSX/Libraries/include/libssh2/libssh2.h"; sourceTree = "<group>"; };
 		CFECF2B6B17C982F587F8A88C4F49D00 /* Pods-Server Preferences */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-Server Preferences"; path = Pods_Server_Preferences.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		D0C556C2FFCDBC2125E8C7CBB38F2D93 /* NMSSHHostConfig.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSSHHostConfig.m; path = NMSSH/NMSSHHostConfig.m; sourceTree = "<group>"; };
-		D4D51F4F83E7DD9A490296A99FAE454E /* NMSSHSession.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSSHSession.m; path = NMSSH/NMSSHSession.m; sourceTree = "<group>"; };
-		D4E5F141E4A0B375BB7C88E6E1FEAB3E /* NMSSHChannel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHChannel.h; path = NMSSH/NMSSHChannel.h; sourceTree = "<group>"; };
+		DA2A8D662CE58C9EFB53DEC8A31AE68C /* NMSSHSessionDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHSessionDelegate.h; path = NMSSH/Protocols/NMSSHSessionDelegate.h; sourceTree = "<group>"; };
 		DC0319B248A89799F2288E53F63662CA /* Pods-Server Preferences-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-Server Preferences-umbrella.h"; sourceTree = "<group>"; };
-		E76CA0F257A729F24A325BCEE2547109 /* NMSSHChannel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = NMSSHChannel.m; path = NMSSH/NMSSHChannel.m; sourceTree = "<group>"; };
-		E9E2F6486EFA64BF55B4F1D824393C1E /* NMSSHHostConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHHostConfig.h; path = NMSSH/NMSSHHostConfig.h; sourceTree = "<group>"; };
-		F20EBE1FA01CF8576860A7F39F75AD49 /* NMSSH-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "NMSSH-dummy.m"; sourceTree = "<group>"; };
-		F3281A6394EFD41460FE98E1046E3C4C /* NMSSH-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "NMSSH-umbrella.h"; sourceTree = "<group>"; };
-		F76EC19F6CB42072925F69AF55F9B312 /* NMSFTPFile.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSFTPFile.h; path = NMSSH/NMSFTPFile.h; sourceTree = "<group>"; };
-		F7AB2A8E3F2677B5FE70F711E1221647 /* NMSSHChannelDelegate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSHChannelDelegate.h; path = NMSSH/Protocols/NMSSHChannelDelegate.h; sourceTree = "<group>"; };
-		F85774F5708DCD5604B4EA5D32949237 /* NMSSH.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSSH.h; path = NMSSH/NMSSH.h; sourceTree = "<group>"; };
-		F978452ECB3D16DB502FA0D253F72A2B /* NMSSH-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "NMSSH-prefix.pch"; sourceTree = "<group>"; };
+		E44EECF4A2C06028645D642E4E9C6256 /* NMSFTP.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NMSFTP.h; path = NMSSH/NMSFTP.h; sourceTree = "<group>"; };
+		E8276F25A415F029932C18624BAF58DD /* BFTaskCompletionSource.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BFTaskCompletionSource.m; path = Bolts/Common/BFTaskCompletionSource.m; sourceTree = "<group>"; };
+		ED7F45A35319470EEB070EE3BDD7AAAA /* Bolts.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = Bolts.m; path = Bolts/Common/Bolts.m; sourceTree = "<group>"; };
+		F058DC34167B9F5C29E6A713058904D5 /* BFTask.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BFTask.m; path = Bolts/Common/BFTask.m; sourceTree = "<group>"; };
+		F63D923BF4D39BDC679B7A095BF38E95 /* libssl.a */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = archive.ar; name = libssl.a; path = "NMSSH-OSX/Libraries/lib/libssl.a"; sourceTree = "<group>"; };
+		F84B331B5D6AAF1548DD1BB004AE5C2A /* Bolts */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Bolts; path = Bolts.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		FD1A82A02F135A00D8D4668771683997 /* Pods-Server Preferences-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-Server Preferences-acknowledgements.markdown"; sourceTree = "<group>"; };
-		FF762CEF09D75D76DD7F05025CE39234 /* libssh2.a */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = archive.ar; name = libssh2.a; path = "NMSSH-OSX/Libraries/lib/libssh2.a"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		5D7CC8EFF4B4FF7E4126554B4B1A347A /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				C8BCC2DB703B996A6ABEBCD52039F7A6 /* Cocoa.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		DC444C950271DA6DFD20755EBAAF5F0B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -117,82 +157,85 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F2B04EFBF9B906360F1A9A57B9B613CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F324F437E0AC1B96BEF18D53DD5901FA /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6C4C2AE5101EBAB2D538C629BFB51E7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB3FFF0971F6B6B16361B53F5ECDDD83 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		147706B381816BCFCCF690438A5615A6 /* Products */ = {
+		519838B3808A35577B3F87EFFC930E7C /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				6EEC77F51858349E93EF74E23C115C64 /* NMSSH */,
-				CFECF2B6B17C982F587F8A88C4F49D00 /* Pods-Server Preferences */,
+				0451483C94C5664E07B2C7FF163BC0A0 /* Bolts.modulemap */,
+				818D2AA448ECB9C751DD4FB123EDEF9A /* Bolts-dummy.m */,
+				A1C76422CC839325EC3A42A0D0DD09C7 /* Bolts-Info.plist */,
+				7FCD11505ABCC01143563B6E2375DBB9 /* Bolts-prefix.pch */,
+				7B0369BE81A6E86C15467C220AB0D9BA /* Bolts-umbrella.h */,
+				A3B8659CF40629875E400867556FB1E2 /* Bolts.debug.xcconfig */,
+				8F6FFF675A9D605126E1E8AEEFAFA686 /* Bolts.release.xcconfig */,
 			);
-			name = Products;
+			name = "Support Files";
+			path = "../Target Support Files/Bolts";
 			sourceTree = "<group>";
 		};
-		1FD350AB54191CA754AF1B50E1C4090E /* Pods */ = {
+		5706B7BA757B1C90F8398B6F0D5D5A4E /* Bolts */ = {
 			isa = PBXGroup;
 			children = (
-				9713A056C389404CC4258EDD3958D77C /* NMSSH */,
+				519838B3808A35577B3F87EFFC930E7C /* Support Files */,
+				636593F293179D0DD6364FF00D070D8F /* Tasks */,
 			);
-			name = Pods;
+			name = Bolts;
+			path = Bolts;
 			sourceTree = "<group>";
 		};
-		3A65E246F90DAE64D5BC50E362AE338B /* Frameworks */ = {
+		5C21AE0963E0BDC55A82A9C29918E6A5 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				44234256E2CCE02923C7BED3C4A0B071 /* libcrypto.a */,
-				FF762CEF09D75D76DD7F05025CE39234 /* libssh2.a */,
-				81F345534669D932342774ADE6273596 /* libssl.a */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		636555EFA97241FB9D762D14B6A1A7B2 /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				42EF3EDD505D53B074094B200E69B5B8 /* NMSSH.modulemap */,
-				F20EBE1FA01CF8576860A7F39F75AD49 /* NMSSH-dummy.m */,
-				529576D496DFDE81D7F3C7278E634F1A /* NMSSH-Info.plist */,
-				F978452ECB3D16DB502FA0D253F72A2B /* NMSSH-prefix.pch */,
-				F3281A6394EFD41460FE98E1046E3C4C /* NMSSH-umbrella.h */,
-				BE387A96C48DD0C5AD3502F3AF0C15DD /* NMSSH.debug.xcconfig */,
-				685AB40F3C7FFAE76DAE120E562790EA /* NMSSH.release.xcconfig */,
+				1FB2C3009A2E4AB63960B5918D087C69 /* NMSSH.modulemap */,
+				135FAF4DCC4C84A98232F35390B048A7 /* NMSSH-dummy.m */,
+				7296A9F12693ABD921ED388E63DE738B /* NMSSH-Info.plist */,
+				5D448A702F3894B29E98BE52F5320782 /* NMSSH-prefix.pch */,
+				ADD114D2F716078C90723D4394EF1973 /* NMSSH-umbrella.h */,
+				0D63BDE5BDD60A5D66C661F88E52D9F4 /* NMSSH.debug.xcconfig */,
+				31D8B7D25EF037527E8E973B2BB4DE40 /* NMSSH.release.xcconfig */,
 			);
 			name = "Support Files";
 			path = "../Target Support Files/NMSSH";
 			sourceTree = "<group>";
 		};
-		9713A056C389404CC4258EDD3958D77C /* NMSSH */ = {
+		636593F293179D0DD6364FF00D070D8F /* Tasks */ = {
 			isa = PBXGroup;
 			children = (
-				6BA6EB2671563AA8620DD7D6687909F7 /* libssh2.h */,
-				42737E57AC564FD364615BCA428E3666 /* libssh2_publickey.h */,
-				4C004D64E3F976D246038CF95A587E2E /* libssh2_sftp.h */,
-				1616160053FD514728BFC54C9375B45A /* NMSFTP.h */,
-				2678A78C71045EC34CB1637749DE3F24 /* NMSFTP.m */,
-				F76EC19F6CB42072925F69AF55F9B312 /* NMSFTPFile.h */,
-				6EF26B06382F331CBBE6DABD2F86FED7 /* NMSFTPFile.m */,
-				F85774F5708DCD5604B4EA5D32949237 /* NMSSH.h */,
-				3B25967813FF26916F5CD80D85438452 /* NMSSH+Protected.h */,
-				D4E5F141E4A0B375BB7C88E6E1FEAB3E /* NMSSHChannel.h */,
-				E76CA0F257A729F24A325BCEE2547109 /* NMSSHChannel.m */,
-				F7AB2A8E3F2677B5FE70F711E1221647 /* NMSSHChannelDelegate.h */,
-				70B68AB39C1D026528AB6B6CD5DEBFA5 /* NMSSHConfig.h */,
-				893C6DA5CF2F34FB55AE1EF011CECA1B /* NMSSHConfig.m */,
-				E9E2F6486EFA64BF55B4F1D824393C1E /* NMSSHHostConfig.h */,
-				D0C556C2FFCDBC2125E8C7CBB38F2D93 /* NMSSHHostConfig.m */,
-				1CE20C426DD639A13A46132380390301 /* NMSSHLogger.h */,
-				BC86E3B19E0360E6B21B9198FCF65544 /* NMSSHLogger.m */,
-				22FED41F628C0D8B5339DDBA332465D1 /* NMSSHSession.h */,
-				D4D51F4F83E7DD9A490296A99FAE454E /* NMSSHSession.m */,
-				95FA2A2A726E2D5EAFCCE7144E11970A /* NMSSHSessionDelegate.h */,
-				02ACC7722B6F0519B01DCCACC8599A58 /* socket_helper.h */,
-				A1FA1D1097E1520D1D629096049811ED /* socket_helper.m */,
-				3A65E246F90DAE64D5BC50E362AE338B /* Frameworks */,
-				636555EFA97241FB9D762D14B6A1A7B2 /* Support Files */,
+				CA6743BBE78BDC5D8DE8D1C30C83723F /* BFCancellationToken.h */,
+				182DB672501334E0C0E6425E767C3FD3 /* BFCancellationToken.m */,
+				94104F25C13CFB865572FEA09673532C /* BFCancellationTokenRegistration.h */,
+				B10A5B243F446B265DD573B31402A99D /* BFCancellationTokenRegistration.m */,
+				048392027395DEF71A0E00D9399F2D5D /* BFCancellationTokenSource.h */,
+				740137E7CA092FD37E9B36C278FB1F33 /* BFCancellationTokenSource.m */,
+				2B2B7F4AC059F5D255A23F7563AC4C0C /* BFExecutor.h */,
+				973EA39AB2F9C1CE843D1195F9E0171B /* BFExecutor.m */,
+				A2B38888589C5656CB7CDACAE61D2452 /* BFGeneric.h */,
+				43D61B3F7D592BEE697586B9E79B3710 /* BFTask.h */,
+				F058DC34167B9F5C29E6A713058904D5 /* BFTask.m */,
+				24DEFFED0F33A12FA996D7DA64CE199D /* BFTaskCompletionSource.h */,
+				E8276F25A415F029932C18624BAF58DD /* BFTaskCompletionSource.m */,
+				B897BFA8CD0B2744177FA01ADE641A0F /* Bolts.h */,
+				ED7F45A35319470EEB070EE3BDD7AAAA /* Bolts.m */,
 			);
-			name = NMSSH;
-			path = NMSSH;
+			name = Tasks;
 			sourceTree = "<group>";
 		};
 		A9137EB5FDD9BFBF062899FB62225835 /* OS X */ = {
@@ -204,6 +247,16 @@
 			name = "OS X";
 			sourceTree = "<group>";
 		};
+		ABB1BA6996C6B2A3562EF55CD04DB590 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				404486B4B800735992512DD4EBB29C55 /* libcrypto.a */,
+				6573E880F91C3C5CA0A9C641034F40F9 /* libssh2.a */,
+				F63D923BF4D39BDC679B7A095BF38E95 /* libssl.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		C080C886C9E2F80D52E3E86A62E5B711 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
@@ -212,15 +265,34 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		C6A2E53D851EC3E95208AB342CF3F45D /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				5706B7BA757B1C90F8398B6F0D5D5A4E /* Bolts */,
+				E26635F8B6A72B8BFC23A906E3BC5A43 /* NMSSH */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
 		CF1408CF629C7361332E53B88F7BD30C = {
 			isa = PBXGroup;
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
 				C080C886C9E2F80D52E3E86A62E5B711 /* Frameworks */,
-				1FD350AB54191CA754AF1B50E1C4090E /* Pods */,
-				147706B381816BCFCCF690438A5615A6 /* Products */,
+				C6A2E53D851EC3E95208AB342CF3F45D /* Pods */,
+				D960FE349FAD41A6BEA450DE28FFF255 /* Products */,
 				DA1785C901F73EB1411ADB10F76082C6 /* Targets Support Files */,
 			);
+			sourceTree = "<group>";
+		};
+		D960FE349FAD41A6BEA450DE28FFF255 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F84B331B5D6AAF1548DD1BB004AE5C2A /* Bolts */,
+				6EEC77F51858349E93EF74E23C115C64 /* NMSSH */,
+				CFECF2B6B17C982F587F8A88C4F49D00 /* Pods-Server Preferences */,
+			);
+			name = Products;
 			sourceTree = "<group>";
 		};
 		DA1785C901F73EB1411ADB10F76082C6 /* Targets Support Files */ = {
@@ -229,6 +301,39 @@
 				E610425BBEB4BDB654538304D91390AB /* Pods-Server Preferences */,
 			);
 			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		E26635F8B6A72B8BFC23A906E3BC5A43 /* NMSSH */ = {
+			isa = PBXGroup;
+			children = (
+				CB697905791CE1255283F962DE0D5582 /* libssh2.h */,
+				23BC6BAA2CB6FAF423C2BD5FE5973980 /* libssh2_publickey.h */,
+				1CF932C8FB606695A85538049037D8EF /* libssh2_sftp.h */,
+				E44EECF4A2C06028645D642E4E9C6256 /* NMSFTP.h */,
+				5FE7BEBC5CA6198106DA2F267B145D73 /* NMSFTP.m */,
+				40F2179777229156427C95D1CA845E5D /* NMSFTPFile.h */,
+				8FFE44F59C0A2D8408F1BF7355470BDF /* NMSFTPFile.m */,
+				7F394D017D3B822DC16755F828AA8B6E /* NMSSH.h */,
+				6B1DB340CD0D5CC2F60F95A94CB7CEBF /* NMSSH+Protected.h */,
+				847C1AEE243283FFFFFBE3CB02E7E93F /* NMSSHChannel.h */,
+				A6D4BEB14AE90F09DC1D52B4D05740FF /* NMSSHChannel.m */,
+				7CAC699B9DCB2B2E735B0F5F82B81F1E /* NMSSHChannelDelegate.h */,
+				64371A70F9CF8E25D562DF7188F14BF3 /* NMSSHConfig.h */,
+				7F31293373B934540BD63556CB9C26F3 /* NMSSHConfig.m */,
+				9DA36BBD7E028FD11F2CB008793FEE18 /* NMSSHHostConfig.h */,
+				6BF83C8EFD728F50F926B55F09EE5226 /* NMSSHHostConfig.m */,
+				0BAB32231CC796863C6AB7A15C3C4DF6 /* NMSSHLogger.h */,
+				9D729E400E848920443E001A061480F2 /* NMSSHLogger.m */,
+				48FF904067AA9B6A4DFE88727BE8898F /* NMSSHSession.h */,
+				4A67ABB78D64AEDD02CBAFA40FC4F16B /* NMSSHSession.m */,
+				DA2A8D662CE58C9EFB53DEC8A31AE68C /* NMSSHSessionDelegate.h */,
+				A10F30EBC7C858F1AED58EC8CC728F9C /* socket_helper.h */,
+				4C71A9248CE1036AF26D05AADE616F0E /* socket_helper.m */,
+				ABB1BA6996C6B2A3562EF55CD04DB590 /* Frameworks */,
+				5C21AE0963E0BDC55A82A9C29918E6A5 /* Support Files */,
+			);
+			name = NMSSH;
+			path = NMSSH;
 			sourceTree = "<group>";
 		};
 		E610425BBEB4BDB654538304D91390AB /* Pods-Server Preferences */ = {
@@ -274,30 +379,65 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		44D67813B96CA246E62BF10A8FA69050 /* Headers */ = {
+		20DF1847E8277251940C0AB084DB2478 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				33B389470405ABC1DC4C1093BBA67963 /* Pods-Server Preferences-umbrella.h in Headers */,
+				A2AD71C216A3BFF6EA582F20E2ED3565 /* Pods-Server Preferences-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96E8B2FD8FEF16D220C4F3973DF9F2B6 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6FFABC021A8BB5ACD1CC59C492933997 /* BFCancellationToken.h in Headers */,
+				9DE906B391896391A94F832F7E3BB7CD /* BFCancellationTokenRegistration.h in Headers */,
+				9EFBC83A96B5539DC69AB936E375286E /* BFCancellationTokenSource.h in Headers */,
+				C416FA4B4A1C144F7CA07EA2AF4AF694 /* BFExecutor.h in Headers */,
+				D544D59003607F429BB4866D95DCDC6A /* BFGeneric.h in Headers */,
+				910F0D0200EA24CC3E66A49C30F5D3C7 /* BFTask.h in Headers */,
+				436CE220ADF9E1F9659BADA399AFA0BD /* BFTaskCompletionSource.h in Headers */,
+				895A1841C13D5DF038F4D552659E1A45 /* Bolts.h in Headers */,
+				DF5E032C1D2DB9EFEBBC600D2D18E187 /* Bolts-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		6AAA5D6AAA854DB00B7B5E851F22A573 /* Pods-Server Preferences */ = {
+		42465A188431886AB035275F049824D3 /* Bolts */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 4C80BCD0934AF32773D3274B0AEE72AD /* Build configuration list for PBXNativeTarget "Pods-Server Preferences" */;
+			buildConfigurationList = E8033FD3DEEE5A5A3BC693C0BF1E5238 /* Build configuration list for PBXNativeTarget "Bolts" */;
 			buildPhases = (
-				44D67813B96CA246E62BF10A8FA69050 /* Headers */,
-				10CA07DEAF5B8CC988A7390D1B1F33D9 /* Sources */,
-				5D7CC8EFF4B4FF7E4126554B4B1A347A /* Frameworks */,
-				C5F9B4DD56166C42E9451E1BA37EEFB2 /* Resources */,
+				96E8B2FD8FEF16D220C4F3973DF9F2B6 /* Headers */,
+				7E2BB679864E021B5E8210C0B58C8828 /* Sources */,
+				F6C4C2AE5101EBAB2D538C629BFB51E7 /* Frameworks */,
+				2F2385FFD288535D48455B251F8F579A /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				3688564918F2AD974CFE04CCE7CDAB9C /* PBXTargetDependency */,
+			);
+			name = Bolts;
+			productName = Bolts;
+			productReference = F84B331B5D6AAF1548DD1BB004AE5C2A /* Bolts */;
+			productType = "com.apple.product-type.framework";
+		};
+		6AAA5D6AAA854DB00B7B5E851F22A573 /* Pods-Server Preferences */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2303460D2E27625D6D3601FDB4938FB9 /* Build configuration list for PBXNativeTarget "Pods-Server Preferences" */;
+			buildPhases = (
+				20DF1847E8277251940C0AB084DB2478 /* Headers */,
+				D359CE15E2396F3CFD2E777C2D25A280 /* Sources */,
+				F2B04EFBF9B906360F1A9A57B9B613CD /* Frameworks */,
+				1C2DA54E08CF3614AADB2AB2ABD040C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				94A15004AD5A9CB8FA35B3EFB1DBA4C1 /* PBXTargetDependency */,
+				FC6EF09F9B3E44E6B7ACA2E282963A92 /* PBXTargetDependency */,
 			);
 			name = "Pods-Server Preferences";
 			productName = Pods_Server_Preferences;
@@ -332,7 +472,7 @@
 				LastUpgradeCheck = 1240;
 			};
 			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
-			compatibilityVersion = "Xcode 9.3";
+			compatibilityVersion = "Xcode 10.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -340,10 +480,11 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
-			productRefGroup = 147706B381816BCFCCF690438A5615A6 /* Products */;
+			productRefGroup = D960FE349FAD41A6BEA450DE28FFF255 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
+				42465A188431886AB035275F049824D3 /* Bolts */,
 				E36E3194AA9B06BC5873E083ED10B917 /* NMSSH */,
 				6AAA5D6AAA854DB00B7B5E851F22A573 /* Pods-Server Preferences */,
 			);
@@ -351,14 +492,21 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		A852519AE9603C2EAB299B875F37F69A /* Resources */ = {
+		1C2DA54E08CF3614AADB2AB2ABD040C4 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C5F9B4DD56166C42E9451E1BA37EEFB2 /* Resources */ = {
+		2F2385FFD288535D48455B251F8F579A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A852519AE9603C2EAB299B875F37F69A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -368,11 +516,18 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		10CA07DEAF5B8CC988A7390D1B1F33D9 /* Sources */ = {
+		7E2BB679864E021B5E8210C0B58C8828 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6DD2FAF9F827E1622301807A590EA7EB /* Pods-Server Preferences-dummy.m in Sources */,
+				7574F4E2002C0E3BF9E7C0B312EFAF00 /* BFCancellationToken.m in Sources */,
+				6A90F607E25C257602B9195FD256813E /* BFCancellationTokenRegistration.m in Sources */,
+				B45F74A8738861257024A53CAFCE1C3E /* BFCancellationTokenSource.m in Sources */,
+				B40E18F1D06E7C7C2DAA6B8E7052E68D /* BFExecutor.m in Sources */,
+				4A40A8D31116AF369C010DBF231FCC7D /* BFTask.m in Sources */,
+				009AC946E602EB421344B07336BD1B8C /* BFTaskCompletionSource.m in Sources */,
+				F75895C96D083D61B249DA1076F5C676 /* Bolts.m in Sources */,
+				1ED818556FA3AAAC9CB5A7593B59C6E0 /* Bolts-dummy.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -392,14 +547,28 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D359CE15E2396F3CFD2E777C2D25A280 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE0204CB4929DE91493545F763374792 /* Pods-Server Preferences-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		3688564918F2AD974CFE04CCE7CDAB9C /* PBXTargetDependency */ = {
+		94A15004AD5A9CB8FA35B3EFB1DBA4C1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Bolts;
+			target = 42465A188431886AB035275F049824D3 /* Bolts */;
+			targetProxy = 5275D2652B042AF0C6B189EADB50BF89 /* PBXContainerItemProxy */;
+		};
+		FC6EF09F9B3E44E6B7ACA2E282963A92 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = NMSSH;
 			target = E36E3194AA9B06BC5873E083ED10B917 /* NMSSH */;
-			targetProxy = 6946D3A660B3B6B5DDCB51590D949C94 /* PBXContainerItemProxy */;
+			targetProxy = 69ADD698E06EC486985C2E7721A571FA /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -472,7 +641,7 @@
 		};
 		16C37967DE4B96FD3CF9A41AC73224A0 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 685AB40F3C7FFAE76DAE120E562790EA /* NMSSH.release.xcconfig */;
+			baseConfigurationReference = 31D8B7D25EF037527E8E973B2BB4DE40 /* NMSSH.release.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
@@ -504,9 +673,43 @@
 			};
 			name = Release;
 		};
-		6B6C726BE9508D8216134DEC0558504B /* Debug */ = {
+		414B5F5044A8B3EFC0FF0B82D8C44FB5 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 2AA2E2AB88F5059C6E5FA143B0209A49 /* Pods-Server Preferences.debug.xcconfig */;
+			baseConfigurationReference = A3B8659CF40629875E400867556FB1E2 /* Bolts.debug.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/Bolts/Bolts-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/Bolts/Bolts-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.8;
+				MODULEMAP_FILE = "Target Support Files/Bolts/Bolts.modulemap";
+				PRODUCT_MODULE_NAME = Bolts;
+				PRODUCT_NAME = Bolts;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		5BE1F5D8129A6DC55CE7914B795B4598 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 525DE161AD7A5797A9D9EEAD36F8D754 /* Pods-Server Preferences.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
@@ -539,11 +742,11 @@
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
-			name = Debug;
+			name = Release;
 		};
 		7424EC95993DA134F3F44BE02BC6BF06 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = BE387A96C48DD0C5AD3502F3AF0C15DD /* NMSSH.debug.xcconfig */;
+			baseConfigurationReference = 0D63BDE5BDD60A5D66C661F88E52D9F4 /* NMSSH.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
@@ -637,9 +840,43 @@
 			};
 			name = Release;
 		};
-		FD772C5D35FEEE07CCBC16B3C5FD06F6 /* Release */ = {
+		E882270708F5E9660F430E2595B2D177 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 525DE161AD7A5797A9D9EEAD36F8D754 /* Pods-Server Preferences.release.xcconfig */;
+			baseConfigurationReference = 8F6FFF675A9D605126E1E8AEEFAFA686 /* Bolts.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/Bolts/Bolts-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/Bolts/Bolts-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.8;
+				MODULEMAP_FILE = "Target Support Files/Bolts/Bolts.modulemap";
+				PRODUCT_MODULE_NAME = Bolts;
+				PRODUCT_NAME = Bolts;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		E89533AF9B1A1EF47CBF2CCFC09A57E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2AA2E2AB88F5059C6E5FA143B0209A49 /* Pods-Server Preferences.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
@@ -672,11 +909,20 @@
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
-			name = Release;
+			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		2303460D2E27625D6D3601FDB4938FB9 /* Build configuration list for PBXNativeTarget "Pods-Server Preferences" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E89533AF9B1A1EF47CBF2CCFC09A57E6 /* Debug */,
+				5BE1F5D8129A6DC55CE7914B795B4598 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -686,20 +932,20 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		4C80BCD0934AF32773D3274B0AEE72AD /* Build configuration list for PBXNativeTarget "Pods-Server Preferences" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				6B6C726BE9508D8216134DEC0558504B /* Debug */,
-				FD772C5D35FEEE07CCBC16B3C5FD06F6 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		544D1B582A4FDB87D8D56A7E09F83D02 /* Build configuration list for PBXNativeTarget "NMSSH" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				7424EC95993DA134F3F44BE02BC6BF06 /* Debug */,
 				16C37967DE4B96FD3CF9A41AC73224A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E8033FD3DEEE5A5A3BC693C0BF1E5238 /* Build configuration list for PBXNativeTarget "Bolts" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				414B5F5044A8B3EFC0FF0B82D8C44FB5 /* Debug */,
+				E882270708F5E9660F430E2595B2D177 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

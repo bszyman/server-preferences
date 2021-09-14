@@ -79,4 +79,9 @@
     [self.document swapToSecurityView];
 }
 
+- (IBAction)swapToDatabaseModule:(id)sender
+{
+    [self.document swapToDatabaseView];
+}
+
 @end

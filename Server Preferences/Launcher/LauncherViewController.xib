@@ -37,7 +37,7 @@
                     </connections>
                 </button>
                 <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="St3-iL-KAf">
-                    <rect key="frame" x="15" y="138" width="76" height="61"/>
+                    <rect key="frame" x="259" y="138" width="76" height="61"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <buttonCell key="cell" type="square" title="File Sharing" bezelStyle="shadowlessSquare" image="PlaceholderModuleIcon" imagePosition="above" alignment="center" imageScaling="proportionallyDown" inset="2" id="bR8-Yx-DVI">
                         <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -48,7 +48,7 @@
                     </connections>
                 </button>
                 <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="jWS-cX-WUd">
-                    <rect key="frame" x="12" y="26" width="76" height="61"/>
+                    <rect key="frame" x="13" y="26" width="72" height="61"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <buttonCell key="cell" type="square" title="Information" bezelStyle="shadowlessSquare" image="PlaceholderModuleIcon" imagePosition="above" alignment="center" imageScaling="proportionallyDown" inset="2" id="oC7-ZE-dfn">
                         <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -59,7 +59,7 @@
                     </connections>
                 </button>
                 <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ZMv-Yo-Lsm">
-                    <rect key="frame" x="197" y="138" width="72" height="61"/>
+                    <rect key="frame" x="20" y="138" width="72" height="61"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <buttonCell key="cell" type="square" title="Calendar" bezelStyle="shadowlessSquare" image="PlaceholderModuleIcon" imagePosition="above" alignment="center" imageScaling="proportionallyDown" inset="2" id="cR2-ce-cuz">
                         <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -70,7 +70,7 @@
                     </connections>
                 </button>
                 <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ns8-hN-OrG">
-                    <rect key="frame" x="279" y="138" width="72" height="61"/>
+                    <rect key="frame" x="95" y="138" width="72" height="61"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <buttonCell key="cell" type="square" title="Chat" bezelStyle="shadowlessSquare" image="PlaceholderModuleIcon" imagePosition="above" alignment="center" imageScaling="proportionallyDown" inset="2" id="Lk9-TC-8aW">
                         <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -80,19 +80,8 @@
                         <action selector="swapToChatModule:" target="-2" id="bCK-FD-oWc"/>
                     </connections>
                 </button>
-                <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="W7A-eP-SB0">
-                    <rect key="frame" x="350" y="138" width="72" height="61"/>
-                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                    <buttonCell key="cell" type="square" title="Mail" bezelStyle="shadowlessSquare" image="PlaceholderModuleIcon" imagePosition="above" alignment="center" imageScaling="proportionallyDown" inset="2" id="a81-Zd-YYr">
-                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                        <font key="font" metaFont="system"/>
-                    </buttonCell>
-                    <connections>
-                        <action selector="swapToMailModule:" target="-2" id="nCn-05-4nr"/>
-                    </connections>
-                </button>
                 <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="scr-9b-GaB">
-                    <rect key="frame" x="432" y="138" width="72" height="61"/>
+                    <rect key="frame" x="345" y="138" width="72" height="61"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <buttonCell key="cell" type="square" title="Web" bezelStyle="shadowlessSquare" image="PlaceholderModuleIcon" imagePosition="above" alignment="center" imageScaling="proportionallyDown" inset="2" id="50N-Vd-Lhl">
                         <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -100,17 +89,6 @@
                     </buttonCell>
                     <connections>
                         <action selector="swapToWebModule:" target="-2" id="Eov-2F-sjY"/>
-                    </connections>
-                </button>
-                <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Hbs-nP-FZL">
-                    <rect key="frame" x="503" y="138" width="72" height="61"/>
-                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                    <buttonCell key="cell" type="square" title="VPN" bezelStyle="shadowlessSquare" image="PlaceholderModuleIcon" imagePosition="above" alignment="center" imageScaling="proportionallyDown" inset="2" id="qMf-lf-sIW">
-                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                        <font key="font" metaFont="system"/>
-                    </buttonCell>
-                    <connections>
-                        <action selector="swapToVpnModule:" target="-2" id="Tou-4e-ymB"/>
                     </connections>
                 </button>
                 <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Jw4-Lx-wav">
@@ -151,7 +129,7 @@
                     </textFieldCell>
                 </textField>
                 <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="04D-lb-qPc">
-                    <rect key="frame" x="188" y="26" width="76" height="61"/>
+                    <rect key="frame" x="166" y="26" width="72" height="61"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <buttonCell key="cell" type="square" title="Security" bezelStyle="shadowlessSquare" image="PlaceholderModuleIcon" imagePosition="above" alignment="center" imageScaling="proportionallyDown" inset="2" id="7eR-wq-54A">
                         <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -161,19 +139,8 @@
                         <action selector="swapToSecurityModule:" target="-2" id="hol-fM-rXD"/>
                     </connections>
                 </button>
-                <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="cGQ-er-kHt">
-                    <rect key="frame" x="99" y="138" width="88" height="61"/>
-                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                    <buttonCell key="cell" type="square" title="Address Book" bezelStyle="shadowlessSquare" image="PlaceholderModuleIcon" imagePosition="above" alignment="center" imageScaling="proportionallyDown" inset="2" id="Akg-nK-bTe">
-                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                        <font key="font" metaFont="system"/>
-                    </buttonCell>
-                    <connections>
-                        <action selector="swapToAddressBookModule:" target="-2" id="MVq-bi-yfd"/>
-                    </connections>
-                </button>
                 <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="oFm-Ik-8vg">
-                    <rect key="frame" x="99" y="26" width="76" height="61"/>
+                    <rect key="frame" x="95" y="26" width="72" height="61"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <buttonCell key="cell" type="square" title="Logs" bezelStyle="shadowlessSquare" image="PlaceholderModuleIcon" imagePosition="above" alignment="center" imageScaling="proportionallyDown" inset="2" id="VRL-lW-aQV">
                         <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -181,6 +148,28 @@
                     </buttonCell>
                     <connections>
                         <action selector="swapToLogsModule:" target="-2" id="WsZ-rP-XGr"/>
+                    </connections>
+                </button>
+                <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="W9y-Pf-hug">
+                    <rect key="frame" x="177" y="138" width="72" height="61"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="square" title="Databases" bezelStyle="shadowlessSquare" image="PlaceholderModuleIcon" imagePosition="above" alignment="center" imageScaling="proportionallyDown" inset="2" id="VLK-Lt-gx0">
+                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="swapToDatabaseModule:" target="-2" id="l2k-Zh-vPM"/>
+                    </connections>
+                </button>
+                <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="SYr-wD-eNJ">
+                    <rect key="frame" x="246" y="26" width="102" height="61"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <buttonCell key="cell" type="square" title="Certificates" bezelStyle="shadowlessSquare" image="PlaceholderModuleIcon" imagePosition="above" alignment="center" imageScaling="proportionallyDown" inset="2" id="7Nl-Lv-Fp7">
+                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                        <font key="font" metaFont="system"/>
+                    </buttonCell>
+                    <connections>
+                        <action selector="swapToSecurityModule:" target="-2" id="c0v-8p-t67"/>
                     </connections>
                 </button>
             </subviews>

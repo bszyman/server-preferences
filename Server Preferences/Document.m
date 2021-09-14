@@ -20,8 +20,11 @@
 #import "Users/UsersViewController.h"
 #import "Vpn/VpnViewController.h"
 #import "Web/WebViewController.h"
+#import "Databases/DatabasesViewController.h"
 
 @interface Document ()
+
+@property (strong) NSViewController *activeViewController;
 
 @property (strong) AddressBookViewController *addressBookViewController;
 @property (strong) CalendarViewController *calendarViewController;
@@ -36,6 +39,7 @@
 @property (strong) UsersViewController *usersViewController;
 @property (strong) VpnViewController *vpnViewController;
 @property (strong) WebViewController *webViewController;
+@property (strong) DatabasesViewController *databaseViewController;
 
 @end
 
@@ -51,7 +55,7 @@
     if (self) {
         // Add your subclass-specific initialization here.
         self.combinedConfiguration = [[CombinedServerSettingsModel alloc] init];
-        [self swapToHomeView];  
+        [self swapToHomeView];
     }
     return self;
 }
@@ -186,6 +190,8 @@
         self.launcherViewController.document = self;
     }
     
+    [self setActiveViewController: self.launcherViewController];
+    
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.launcherViewController.view.frame];
     [[[[self documentWindow] window] contentView] addSubview:self.launcherViewController.view];
@@ -196,6 +202,8 @@
     if (self.usersViewController == nil) {
         self.usersViewController = [[UsersViewController alloc] initWithNibName:@"UsersViewController" bundle:NSBundle.mainBundle];
     }
+    
+    [self setActiveViewController: self.usersViewController];
     
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.usersViewController.view.frame];
@@ -208,6 +216,8 @@
         self.groupsViewController = [[GroupsViewController alloc] initWithNibName:@"GroupsViewController" bundle:NSBundle.mainBundle];
     }
     
+    [self setActiveViewController: self.groupsViewController];
+    
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.groupsViewController.view.frame];
     [[[[self documentWindow] window] contentView] addSubview:self.groupsViewController.view];
@@ -218,6 +228,8 @@
     if (self.fileSharingViewController == nil) {
         self.fileSharingViewController = [[FileSharingViewController alloc] initWithNibName:@"FileSharingViewController" bundle:NSBundle.mainBundle];
     }
+    
+    [self setActiveViewController: self.fileSharingViewController];
     
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.fileSharingViewController.view.frame];
@@ -230,6 +242,8 @@
         self.addressBookViewController = [[AddressBookViewController alloc] initWithNibName:@"AddressBookViewController" bundle:NSBundle.mainBundle];
     }
     
+    [self setActiveViewController: self.addressBookViewController];
+    
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.addressBookViewController.view.frame];
     [[[[self documentWindow] window] contentView] addSubview:self.addressBookViewController.view];
@@ -240,6 +254,8 @@
     if (self.calendarViewController == nil) {
         self.calendarViewController = [[CalendarViewController alloc] initWithNibName:@"CalendarViewController" bundle:NSBundle.mainBundle];
     }
+    
+    [self setActiveViewController: self.calendarViewController];
     
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.calendarViewController.view.frame];
@@ -252,6 +268,8 @@
         self.chatViewController = [[ChatViewController alloc] initWithNibName:@"ChatViewController" bundle:NSBundle.mainBundle];
     }
     
+    [self setActiveViewController: self.chatViewController];
+    
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.chatViewController.view.frame];
     [[[[self documentWindow] window] contentView] addSubview:self.chatViewController.view];
@@ -262,6 +280,8 @@
     if (self.mailViewController == nil) {
         self.mailViewController = [[MailViewController alloc] initWithNibName:@"MailViewController" bundle:NSBundle.mainBundle];
     }
+    
+    [self setActiveViewController: self.mailViewController];
     
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.mailViewController.view.frame];
@@ -277,6 +297,8 @@
                                   document:self];
     }
     
+    [self setActiveViewController: self.webViewController];
+    
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.webViewController.view.frame];
     [[[[self documentWindow] window] contentView] addSubview:self.webViewController.view];
@@ -287,6 +309,8 @@
     if (self.vpnViewController == nil) {
         self.vpnViewController = [[VpnViewController alloc] initWithNibName:@"VpnViewController" bundle:NSBundle.mainBundle];
     }
+    
+    [self setActiveViewController: self.vpnViewController];
     
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.vpnViewController.view.frame];
@@ -299,6 +323,8 @@
         self.informationViewController = [[InformationViewController alloc] initWithNibName:@"InformationViewController" bundle:NSBundle.mainBundle];
     }
     
+    [self setActiveViewController: self.informationViewController];
+    
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.informationViewController.view.frame];
     [[[[self documentWindow] window] contentView] addSubview:self.informationViewController.view];
@@ -309,6 +335,8 @@
     if (self.logsViewController == nil) {
         self.logsViewController = [[LogsViewController alloc] initWithNibName:@"LogsViewController" bundle:NSBundle.mainBundle];
     }
+    
+    [self setActiveViewController: self.logsViewController];
     
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.logsViewController.view.frame];
@@ -321,9 +349,32 @@
         self.securityViewController = [[SecurityViewController alloc] initWithNibName:@"SecurityViewController" bundle:NSBundle.mainBundle];
     }
     
+    [self setActiveViewController: self.securityViewController];
+    
     [self clearAllSubviews];
     [self resizeMainWindowToFrame:self.securityViewController.view.frame];
     [[[[self documentWindow] window] contentView] addSubview:self.securityViewController.view];
+}
+
+- (void)swapToDatabaseView
+{
+    if (self.databaseViewController == nil) {
+        self.databaseViewController = [[DatabasesViewController alloc] initWithNibName:@"DatabasesViewController"
+                                                                                bundle:NSBundle.mainBundle
+                                                                              document:self];
+    }
+    
+    [self setActiveViewController: self.databaseViewController];
+    
+    [self clearAllSubviews];
+    [self resizeMainWindowToFrame:self.databaseViewController.view.frame];
+    [[[[self documentWindow] window] contentView] addSubview:self.databaseViewController.view];
+}
+
+- (IBAction)applyConfigurationForCurrentModule:(id)sender
+{
+    [[NSNotificationCenter defaultCenter] postNotificationName:@"configure"
+                                                        object:self.activeViewController];
 }
 
 @end

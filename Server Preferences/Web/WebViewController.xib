@@ -10,18 +10,20 @@
                 <outlet property="addWebsiteAdvancedWindow" destination="0zE-ai-zBF" id="viM-kh-T4M"/>
                 <outlet property="addWebsiteWindow" destination="WRm-wW-4MT" id="3u3-vY-cyC"/>
                 <outlet property="confirmDeleteWindow" destination="Oqw-4E-B0G" id="eq0-EZ-Bk2"/>
+                <outlet property="editWebsiteWindow" destination="ILV-1S-jmT" id="hsb-Q4-v1F"/>
                 <outlet property="unknownIpAddressWindow" destination="g9W-mJ-gQg" id="5eu-JK-gZ6"/>
                 <outlet property="view" destination="Hz6-mo-xeY" id="wok-lu-cdx"/>
+                <outlet property="websites" destination="3VM-QA-XqO" id="Ko3-cz-Dhp"/>
             </connections>
         </customObject>
         <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
         <customObject id="-3" userLabel="Application" customClass="NSObject"/>
         <customView id="Hz6-mo-xeY">
-            <rect key="frame" x="0.0" y="0.0" width="600" height="345"/>
+            <rect key="frame" x="0.0" y="0.0" width="600" height="305"/>
             <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
             <subviews>
                 <tabView fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="GV9-kl-efo">
-                    <rect key="frame" x="213" y="50" width="374" height="281"/>
+                    <rect key="frame" x="213" y="10" width="374" height="281"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <font key="font" metaFont="system"/>
                     <tabViewItems>
@@ -88,7 +90,7 @@
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="o8x-bM-k9x">
                                         <rect key="frame" x="140" y="106" width="94" height="18"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                                        <buttonCell key="cell" type="check" title="Calendar" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="Tr7-n7-jb6">
+                                        <buttonCell key="cell" type="check" title="Calendar" bezelStyle="regularSquare" imagePosition="left" enabled="NO" state="on" inset="2" id="Tr7-n7-jb6">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
@@ -110,7 +112,7 @@
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="hcL-C7-hrW">
                                         <rect key="frame" x="140" y="62" width="86" height="18"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                                        <buttonCell key="cell" type="check" title="Webmail" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="rs0-gV-srE">
+                                        <buttonCell key="cell" type="check" title="Webmail" bezelStyle="regularSquare" imagePosition="left" enabled="NO" state="on" inset="2" id="rs0-gV-srE">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
@@ -150,10 +152,37 @@
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
                                     </button>
+                                    <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="6fw-zh-ZS7">
+                                        <rect key="frame" x="140" y="38" width="119" height="18"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                        <buttonCell key="cell" type="check" title="Public Dropbox" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="zie-bH-t82">
+                                            <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                            <font key="font" metaFont="system"/>
+                                        </buttonCell>
+                                        <connections>
+                                            <binding destination="-2" name="value" keyPath="self.document.combinedConfiguration.web.enableWebmail" id="yNs-hS-lx4"/>
+                                        </connections>
+                                    </button>
                                     <button fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Ld6-xP-Knn">
                                         <rect key="frame" x="207" y="129" width="19" height="19"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <buttonCell key="cell" type="square" bezelStyle="shadowlessSquare" image="NSFollowLinkFreestandingTemplate" imagePosition="only" alignment="center" imageScaling="proportionallyUpOrDown" inset="2" id="N6M-kl-Ha4">
+                                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                            <font key="font" metaFont="system"/>
+                                        </buttonCell>
+                                    </button>
+                                    <button horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="boh-hY-LBM">
+                                        <rect key="frame" x="322" y="5" width="25" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                        <buttonCell key="cell" type="help" bezelStyle="helpButton" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="kpw-4E-Ekd">
+                                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                            <font key="font" metaFont="system"/>
+                                        </buttonCell>
+                                    </button>
+                                    <button fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="69w-YX-dOA">
+                                        <rect key="frame" x="262" y="37" width="19" height="19"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                        <buttonCell key="cell" type="square" bezelStyle="shadowlessSquare" image="NSFollowLinkFreestandingTemplate" imagePosition="only" alignment="center" imageScaling="proportionallyUpOrDown" inset="2" id="nVQ-Iz-KG4">
                                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
@@ -173,7 +202,7 @@
                                             <rect key="frame" x="1" y="1" width="343" height="181"/>
                                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                             <subviews>
-                                                <tableView verticalHuggingPriority="750" allowsExpansionToolTips="YES" columnAutoresizingStyle="lastColumnOnly" alternatingRowBackgroundColors="YES" columnSelection="YES" columnResizing="NO" multipleSelection="NO" autosaveColumns="NO" rowHeight="45" rowSizeStyle="automatic" viewBased="YES" id="htU-rF-FMg">
+                                                <tableView verticalHuggingPriority="750" allowsExpansionToolTips="YES" columnAutoresizingStyle="lastColumnOnly" alternatingRowBackgroundColors="YES" columnReordering="NO" columnSelection="YES" columnResizing="NO" multipleSelection="NO" autosaveColumns="NO" rowHeight="45" rowSizeStyle="automatic" viewBased="YES" id="htU-rF-FMg">
                                                     <rect key="frame" x="0.0" y="0.0" width="343" height="181"/>
                                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                     <size key="intercellSpacing" width="17" height="0.0"/>
@@ -197,13 +226,39 @@
                                                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                                     <subviews>
                                                                         <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="5Db-ji-6Y4">
-                                                                            <rect key="frame" x="0.0" y="15" width="326" height="16"/>
+                                                                            <rect key="frame" x="21" y="20" width="305" height="16"/>
                                                                             <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
                                                                             <textFieldCell key="cell" lineBreakMode="truncatingTail" sendsActionOnEndEditing="YES" title="Table View Cell" id="Rzu-So-wxo">
                                                                                 <font key="font" usesAppearanceFont="YES"/>
                                                                                 <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                                                                                 <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                                                             </textFieldCell>
+                                                                            <connections>
+                                                                                <binding destination="Cw0-ET-DD2" name="value" keyPath="objectValue.domainName" id="nyF-rp-h1h"/>
+                                                                            </connections>
+                                                                        </textField>
+                                                                        <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="LXm-SL-A1B">
+                                                                            <rect key="frame" x="-1" y="14" width="18" height="18"/>
+                                                                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                                                            <buttonCell key="cell" type="check" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="nHu-LA-CAD">
+                                                                                <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                                <font key="font" metaFont="system"/>
+                                                                            </buttonCell>
+                                                                            <connections>
+                                                                                <binding destination="Cw0-ET-DD2" name="value" keyPath="objectValue.enabled" id="j5e-Cx-Ht1"/>
+                                                                            </connections>
+                                                                        </button>
+                                                                        <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Lfy-Xe-ZUR">
+                                                                            <rect key="frame" x="21" y="5" width="305" height="14"/>
+                                                                            <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                                                                            <textFieldCell key="cell" controlSize="small" lineBreakMode="truncatingTail" sendsActionOnEndEditing="YES" title="Table View Cell" id="lMa-Uu-P0N">
+                                                                                <font key="font" metaFont="smallSystem"/>
+                                                                                <color key="textColor" name="secondaryLabelColor" catalog="System" colorSpace="catalog"/>
+                                                                                <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                                                            </textFieldCell>
+                                                                            <connections>
+                                                                                <binding destination="Cw0-ET-DD2" name="value" keyPath="objectValue.siteFilesPath" id="lWJ-Qw-MEn"/>
+                                                                            </connections>
                                                                         </textField>
                                                                     </subviews>
                                                                     <connections>
@@ -213,6 +268,10 @@
                                                             </prototypeCellViews>
                                                         </tableColumn>
                                                     </tableColumns>
+                                                    <connections>
+                                                        <binding destination="3VM-QA-XqO" name="content" keyPath="arrangedObjects" id="gLj-St-f2t"/>
+                                                        <binding destination="3VM-QA-XqO" name="selectionIndexes" keyPath="selectionIndexes" previousBinding="gLj-St-f2t" id="lMd-lq-Dit"/>
+                                                    </connections>
                                                 </tableView>
                                             </subviews>
                                         </clipView>
@@ -226,7 +285,7 @@
                                         </scroller>
                                     </scrollView>
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="YsB-ak-fKI">
-                                        <rect key="frame" x="5" y="16" width="20" height="20"/>
+                                        <rect key="frame" x="5" y="10" width="20" height="20"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <buttonCell key="cell" type="smallSquare" bezelStyle="smallSquare" image="NSAddTemplate" imagePosition="overlaps" alignment="center" lineBreakMode="truncatingTail" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="yFc-qB-Whw">
                                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -236,19 +295,8 @@
                                             <action selector="showAddWebsiteWindow:" target="-2" id="WKX-tB-LvH"/>
                                         </connections>
                                     </button>
-                                    <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="zCP-aB-Uhj">
-                                        <rect key="frame" x="30" y="16" width="20" height="20"/>
-                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                                        <buttonCell key="cell" type="smallSquare" bezelStyle="smallSquare" image="NSRemoveTemplate" imagePosition="overlaps" alignment="center" lineBreakMode="truncatingTail" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="o67-R7-yYn">
-                                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                                            <font key="font" metaFont="system"/>
-                                        </buttonCell>
-                                        <connections>
-                                            <action selector="showWebsiteDeletionConfirmationWindow:" target="-2" id="dtK-9J-IGn"/>
-                                        </connections>
-                                    </button>
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="W2d-wa-oK2">
-                                        <rect key="frame" x="55" y="16" width="20" height="20"/>
+                                        <rect key="frame" x="61" y="10" width="20" height="20"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <buttonCell key="cell" type="smallSquare" bezelStyle="smallSquare" image="pencil" catalog="system" imagePosition="overlaps" alignment="center" lineBreakMode="truncatingTail" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="t4z-RS-byK">
                                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -256,6 +304,27 @@
                                         </buttonCell>
                                         <connections>
                                             <action selector="showWebsiteEditingWindow:" target="-2" id="oAo-HN-nZI"/>
+                                            <binding destination="3VM-QA-XqO" name="enabled" keyPath="selectedObjects.@count" id="6S9-hL-T2h"/>
+                                        </connections>
+                                    </button>
+                                    <button horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="qf4-B2-ng2">
+                                        <rect key="frame" x="322" y="5" width="25" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                        <buttonCell key="cell" type="help" bezelStyle="helpButton" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="rgA-uq-1Zr">
+                                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                            <font key="font" metaFont="system"/>
+                                        </buttonCell>
+                                    </button>
+                                    <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="zCP-aB-Uhj">
+                                        <rect key="frame" x="33" y="10" width="20" height="20"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                        <buttonCell key="cell" type="smallSquare" bezelStyle="smallSquare" image="NSRemoveTemplate" imagePosition="overlaps" alignment="center" lineBreakMode="truncatingTail" state="on" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="o67-R7-yYn">
+                                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                            <font key="font" metaFont="system"/>
+                                        </buttonCell>
+                                        <connections>
+                                            <action selector="showWebsiteDeletionConfirmationWindow:" target="-2" id="dtK-9J-IGn"/>
+                                            <binding destination="3VM-QA-XqO" name="enabled" keyPath="selectedObjects.@count" id="r7D-6H-b9M"/>
                                         </connections>
                                     </button>
                                 </subviews>
@@ -264,7 +333,7 @@
                     </tabViewItems>
                 </tabView>
                 <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Vgj-ZK-ilh">
-                    <rect key="frame" x="18" y="142" width="190" height="31"/>
+                    <rect key="frame" x="18" y="102" width="190" height="31"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <textFieldCell key="cell" lineBreakMode="clipping" alignment="center" title="Web Server" id="1sC-Om-Lyf">
                         <font key="font" textStyle="largeTitle" name=".SFNS-Regular"/>
@@ -273,12 +342,12 @@
                     </textFieldCell>
                 </textField>
                 <imageView horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Uf1-mp-Yu9">
-                    <rect key="frame" x="20" y="181" width="186" height="139"/>
+                    <rect key="frame" x="20" y="141" width="186" height="139"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="PlaceholderModuleLargeIcon" id="1Wf-CN-3Bg"/>
                 </imageView>
                 <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4om-u8-peZ">
-                    <rect key="frame" x="18" y="96" width="107" height="16"/>
+                    <rect key="frame" x="18" y="61" width="107" height="16"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Service Status" id="RNi-iV-7Wl">
                         <font key="font" metaFont="system"/>
@@ -287,7 +356,7 @@
                     </textFieldCell>
                 </textField>
                 <switch horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" baseWritingDirection="leftToRight" alignment="left" translatesAutoresizingMaskIntoConstraints="NO" id="kbG-Ph-IrI">
-                    <rect key="frame" x="129" y="91" width="42" height="25"/>
+                    <rect key="frame" x="129" y="56" width="42" height="25"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <connections>
                         <action selector="serviceStatusChanged:" target="-2" id="mR9-DX-qnH"/>
@@ -295,7 +364,7 @@
                     </connections>
                 </switch>
                 <progressIndicator fixedFrame="YES" maxValue="100" indeterminate="YES" controlSize="small" style="spinning" translatesAutoresizingMaskIntoConstraints="NO" id="3ya-0p-eHB">
-                    <rect key="frame" x="177" y="96" width="16" height="16"/>
+                    <rect key="frame" x="20" y="20" width="16" height="16"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <connections>
                         <binding destination="-2" name="hidden" keyPath="self.loading" id="0XY-b9-KOr">
@@ -306,25 +375,29 @@
                         <binding destination="-2" name="animate" keyPath="self.loading" id="kPL-dh-FIk"/>
                     </connections>
                 </progressIndicator>
-                <button horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="boh-hY-LBM">
-                    <rect key="frame" x="17" y="16" width="25" height="25"/>
-                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                    <buttonCell key="cell" type="help" bezelStyle="helpButton" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="kpw-4E-Ekd">
-                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                        <font key="font" metaFont="system"/>
-                    </buttonCell>
-                </button>
-                <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="8lb-h7-Ni6">
-                    <rect key="frame" x="523" y="13" width="64" height="32"/>
-                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                    <buttonCell key="cell" type="push" title="Save" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="Xvr-AT-tWh">
-                        <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
-                        <font key="font" metaFont="system"/>
-                    </buttonCell>
-                </button>
             </subviews>
-            <point key="canvasLocation" x="140" y="173.5"/>
+            <point key="canvasLocation" x="140" y="153.5"/>
         </customView>
+        <arrayController objectClassName="WebSiteModel" selectsInsertedObjects="NO" avoidsEmptySelection="NO" id="3VM-QA-XqO" userLabel="Websites">
+            <declaredKeys>
+                <string>domainNAme</string>
+                <string>ipAddress</string>
+                <string>port</string>
+                <string>siteFilesPath</string>
+                <string>permissions</string>
+                <string>enabled</string>
+            </declaredKeys>
+            <classReference key="objectClass" className="WebSiteModel"/>
+            <connections>
+                <binding destination="-2" name="contentArray" keyPath="self.document.combinedConfiguration.web.websites" id="ZMF-0d-xti"/>
+            </connections>
+        </arrayController>
+        <arrayController objectClassName="NSString" id="QUe-wo-4ew" userLabel="IP Addresses">
+            <classReference key="objectClass" className="NSString"/>
+            <connections>
+                <binding destination="-2" name="contentArray" keyPath="self.ipAddressList" id="FPW-N0-ItQ"/>
+            </connections>
+        </arrayController>
         <window title="Add Website" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="" animationBehavior="default" id="WRm-wW-4MT">
             <windowStyleMask key="styleMask" titled="YES" closable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
@@ -342,6 +415,13 @@
                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                         </textFieldCell>
+                        <connections>
+                            <binding destination="-2" name="value" keyPath="self.editingWebsite.domainName" id="yUV-sV-TeN">
+                                <dictionary key="options">
+                                    <bool key="NSContinuouslyUpdatesValue" value="YES"/>
+                                </dictionary>
+                            </binding>
+                        </connections>
                     </textField>
                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="P8T-ar-aDl">
                         <rect key="frame" x="18" y="125" width="144" height="16"/>
@@ -371,7 +451,7 @@
                                 <items>
                                     <menuItem title="Default Location" state="on" id="Xit-ec-1KX"/>
                                     <menuItem isSeparatorItem="YES" id="noL-j2-JsB"/>
-                                    <menuItem title="Other..." id="TQK-dQ-mH3">
+                                    <menuItem title="Other..." enabled="NO" id="TQK-dQ-mH3">
                                         <modifierMask key="keyEquivalentModifierMask"/>
                                     </menuItem>
                                 </items>
@@ -606,6 +686,9 @@ Gw
                                 </items>
                             </menu>
                         </popUpButtonCell>
+                        <connections>
+                            <binding destination="QUe-wo-4ew" name="content" keyPath="arrangedObjects" id="13g-ql-6Dj"/>
+                        </connections>
                     </popUpButton>
                     <textField verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="mQ5-JM-r5F">
                         <rect key="frame" x="398" y="113" width="62" height="21"/>
@@ -635,7 +718,7 @@ Gw
                                 <items>
                                     <menuItem title="Default Location" state="on" id="vw2-ue-vgF"/>
                                     <menuItem isSeparatorItem="YES" id="Kxa-be-6T8"/>
-                                    <menuItem title="Other..." id="Lt0-6l-b9N"/>
+                                    <menuItem title="Other..." enabled="NO" id="Lt0-6l-b9N"/>
                                 </items>
                             </menu>
                         </popUpButtonCell>
@@ -659,9 +742,6 @@ Gw
 DQ
 </string>
                         </buttonCell>
-                        <connections>
-                            <action selector="completeWebsiteEditing:" target="-2" id="zQ8-1q-guh"/>
-                        </connections>
                     </button>
                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="iNX-aB-Hoy">
                         <rect key="frame" x="329" y="13" width="76" height="32"/>
@@ -673,25 +753,11 @@ DQ
 Gw
 </string>
                         </buttonCell>
-                        <connections>
-                            <action selector="cancelWebsiteEditing:" target="-2" id="fOo-RO-uVc"/>
-                        </connections>
                     </button>
                 </subviews>
             </view>
             <point key="canvasLocation" x="140" y="1327"/>
         </window>
-        <arrayController objectClassName="WebSiteModel" id="3VM-QA-XqO" userLabel="Websites">
-            <declaredKeys>
-                <string>domainNAme</string>
-                <string>ipAddress</string>
-                <string>port</string>
-                <string>siteFilesPath</string>
-                <string>permissions</string>
-                <string>enabled</string>
-            </declaredKeys>
-            <classReference key="objectClass" className="WebSiteModel"/>
-        </arrayController>
         <window title="Save Progress" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="" animationBehavior="default" id="edK-XH-ZBN">
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
@@ -725,6 +791,169 @@ Gw
                 </subviews>
             </view>
             <point key="canvasLocation" x="138" y="1581"/>
+        </window>
+        <window title="Edit Website" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="" animationBehavior="default" id="ILV-1S-jmT">
+            <windowStyleMask key="styleMask" titled="YES" closable="YES"/>
+            <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
+            <rect key="contentRect" x="283" y="305" width="488" height="193"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1175"/>
+            <view key="contentView" id="Jme-qQ-yLX">
+                <rect key="frame" x="0.0" y="0.0" width="488" height="193"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="aoo-hn-tXF">
+                        <rect key="frame" x="26" y="155" width="144" height="16"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Domain Name:" id="dma-Ol-gs8">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="YKg-qf-G7c">
+                        <rect key="frame" x="26" y="121" width="144" height="16"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="IP Address:" id="icP-aq-JrQ">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="i83-Pm-GTY">
+                        <rect key="frame" x="346" y="121" width="50" height="16"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Port:" id="Sv3-80-8aW">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <popUpButton verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Kfs-vI-vLz">
+                        <rect key="frame" x="175" y="115" width="173" height="25"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <popUpButtonCell key="cell" type="push" title="Item 1" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" imageScaling="proportionallyDown" inset="2" selectedItem="n8A-zR-fia" id="crE-xC-PTc">
+                            <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="menu"/>
+                            <menu key="menu" id="NyA-Sj-x5P">
+                                <items>
+                                    <menuItem title="Item 1" state="on" id="n8A-zR-fia"/>
+                                    <menuItem title="Item 2" id="v4w-qn-0Fw"/>
+                                    <menuItem title="Item 3" id="aPH-Rh-eVU"/>
+                                </items>
+                            </menu>
+                        </popUpButtonCell>
+                        <connections>
+                            <binding destination="QUe-wo-4ew" name="content" keyPath="arrangedObjects" id="2Qk-y3-jvi"/>
+                            <binding destination="-2" name="selectedValue" keyPath="self.editingWebsite.ipAddress" previousBinding="2Qk-y3-jvi" id="T8u-bz-5ZY"/>
+                        </connections>
+                    </popUpButton>
+                    <textField verticalHuggingPriority="750" fixedFrame="YES" textCompletion="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Lca-GH-ogd">
+                        <rect key="frame" x="406" y="119" width="62" height="21"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" borderStyle="bezel" alignment="right" placeholderString="80" drawsBackground="YES" id="6S2-lv-rRj">
+                            <font key="font" usesAppearanceFont="YES"/>
+                            <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="-2" name="value" keyPath="self.editingWebsite.port" id="qzG-DC-nfh">
+                                <dictionary key="options">
+                                    <bool key="NSContinuouslyUpdatesValue" value="YES"/>
+                                </dictionary>
+                            </binding>
+                        </connections>
+                    </textField>
+                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3L2-6V-ca6">
+                        <rect key="frame" x="26" y="90" width="144" height="16"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Store Site Files in:" id="Lt1-XD-Leh">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <popUpButton verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3sA-Pz-Bka">
+                        <rect key="frame" x="175" y="84" width="297" height="25"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <popUpButtonCell key="cell" type="push" title="Default Location" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" imageScaling="proportionallyDown" inset="2" selectedItem="DvD-hp-zQP" id="q86-Jj-Urt">
+                            <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="menu"/>
+                            <menu key="menu" id="kbO-FX-HO0">
+                                <items>
+                                    <menuItem title="Default Location" state="on" id="DvD-hp-zQP"/>
+                                    <menuItem isSeparatorItem="YES" id="Epr-tJ-U0r"/>
+                                    <menuItem title="Other..." enabled="NO" id="y1h-Hc-yUv"/>
+                                </items>
+                            </menu>
+                        </popUpButtonCell>
+                    </popUpButton>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="8Zu-g7-pCy">
+                        <rect key="frame" x="411" y="13" width="64" height="32"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <buttonCell key="cell" type="push" title="Save" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="WpE-cc-BHV">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                            <string key="keyEquivalent" base64-UTF8="YES">
+DQ
+</string>
+                        </buttonCell>
+                        <connections>
+                            <action selector="completeWebsiteEditing:" target="-2" id="vw9-Gd-Bzp"/>
+                        </connections>
+                    </button>
+                    <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="yhp-uk-u5d">
+                        <rect key="frame" x="337" y="13" width="76" height="32"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <buttonCell key="cell" type="push" title="Cancel" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="OBH-dg-Eee">
+                            <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="system"/>
+                            <string key="keyEquivalent" base64-UTF8="YES">
+Gw
+</string>
+                        </buttonCell>
+                        <connections>
+                            <action selector="cancelWebsiteEditing:" target="-2" id="K7u-va-y2X"/>
+                        </connections>
+                    </button>
+                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="i3p-1T-YyB">
+                        <rect key="frame" x="176" y="155" width="294" height="16"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <textFieldCell key="cell" lineBreakMode="clipping" alignment="left" placeholderString="www.example.com" id="1c4-al-KLK">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                        <connections>
+                            <binding destination="-2" name="value" keyPath="self.editingWebsite.domainName" id="ot6-vO-CJS"/>
+                        </connections>
+                    </textField>
+                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="r5Y-4N-n05">
+                        <rect key="frame" x="18" y="59" width="152" height="16"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Who Can View This Site:" id="UEY-dL-qb7">
+                            <font key="font" metaFont="system"/>
+                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                        </textFieldCell>
+                    </textField>
+                    <popUpButton verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="HsO-ih-2CG">
+                        <rect key="frame" x="175" y="53" width="297" height="25"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                        <popUpButtonCell key="cell" type="push" title="Anyone" bezelStyle="rounded" alignment="left" lineBreakMode="truncatingTail" state="on" borderStyle="borderAndBezel" imageScaling="proportionallyDown" inset="2" selectedItem="fOL-74-pP8" id="8vG-uv-c7H">
+                            <behavior key="behavior" lightByBackground="YES" lightByGray="YES"/>
+                            <font key="font" metaFont="menu"/>
+                            <menu key="menu" id="J40-Vj-ffc">
+                                <items>
+                                    <menuItem title="Anyone" state="on" id="fOL-74-pP8"/>
+                                    <menuItem isSeparatorItem="YES" id="5St-lQ-HIS"/>
+                                    <menuItem title="Customize..." enabled="NO" id="zuT-34-LXb"/>
+                                </items>
+                            </menu>
+                        </popUpButtonCell>
+                    </popUpButton>
+                </subviews>
+            </view>
+            <point key="canvasLocation" x="137" y="1835.5"/>
         </window>
     </objects>
     <resources>

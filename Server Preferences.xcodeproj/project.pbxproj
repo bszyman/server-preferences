@@ -38,6 +38,11 @@
 		A89CD0FB26E5937C00894E7E /* WebViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0FA26E5937C00894E7E /* WebViewModel.m */; };
 		A89CD0FE26E594C900894E7E /* WebActions.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0FD26E594C900894E7E /* WebActions.m */; };
 		A89CD10126E6D4B900894E7E /* CombinedServerSettingsModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD10026E6D4B900894E7E /* CombinedServerSettingsModel.m */; };
+		A89CD10726EC86D000894E7E /* DatabasesViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD10526EC86D000894E7E /* DatabasesViewController.m */; };
+		A89CD10826EC86D000894E7E /* DatabasesViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD10626EC86D000894E7E /* DatabasesViewController.xib */; };
+		A89CD10B26EC86ED00894E7E /* DatabasesViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD10A26EC86ED00894E7E /* DatabasesViewModel.m */; };
+		A89CD10E26EC86FD00894E7E /* DatabasesActions.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD10D26EC86FD00894E7E /* DatabasesActions.m */; };
+		A89CD11126EDB8E800894E7E /* DatabasePasswordResetModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD11026EDB8E800894E7E /* DatabasePasswordResetModel.m */; };
 		A8D3D15A26E4809B00E52E39 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A8D3D15926E4809B00E52E39 /* AppDelegate.m */; };
 		A8D3D15D26E4809B00E52E39 /* Document.m in Sources */ = {isa = PBXBuildFile; fileRef = A8D3D15C26E4809B00E52E39 /* Document.m */; };
 		A8D3D16026E4809B00E52E39 /* Document.xib in Resources */ = {isa = PBXBuildFile; fileRef = A8D3D15E26E4809B00E52E39 /* Document.xib */; };
@@ -97,6 +102,16 @@
 		A89CD0FD26E594C900894E7E /* WebActions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WebActions.m; sourceTree = "<group>"; };
 		A89CD0FF26E6D4B900894E7E /* CombinedServerSettingsModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CombinedServerSettingsModel.h; sourceTree = "<group>"; };
 		A89CD10026E6D4B900894E7E /* CombinedServerSettingsModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CombinedServerSettingsModel.m; sourceTree = "<group>"; };
+		A89CD10426EC86D000894E7E /* DatabasesViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = DatabasesViewController.h; path = "Server Preferences/Databases/DatabasesViewController.h"; sourceTree = SOURCE_ROOT; };
+		A89CD10526EC86D000894E7E /* DatabasesViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = DatabasesViewController.m; path = "Server Preferences/Databases/DatabasesViewController.m"; sourceTree = SOURCE_ROOT; };
+		A89CD10626EC86D000894E7E /* DatabasesViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = DatabasesViewController.xib; path = "Server Preferences/Databases/DatabasesViewController.xib"; sourceTree = SOURCE_ROOT; };
+		A89CD10926EC86ED00894E7E /* DatabasesViewModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DatabasesViewModel.h; sourceTree = "<group>"; };
+		A89CD10A26EC86ED00894E7E /* DatabasesViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DatabasesViewModel.m; sourceTree = "<group>"; };
+		A89CD10C26EC86FD00894E7E /* DatabasesActions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DatabasesActions.h; sourceTree = "<group>"; };
+		A89CD10D26EC86FD00894E7E /* DatabasesActions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DatabasesActions.m; sourceTree = "<group>"; };
+		A89CD10F26EDB8E800894E7E /* DatabasePasswordResetModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DatabasePasswordResetModel.h; sourceTree = "<group>"; };
+		A89CD11026EDB8E800894E7E /* DatabasePasswordResetModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DatabasePasswordResetModel.m; sourceTree = "<group>"; };
+		A89CD11226EE9F6700894E7E /* ModuleViewControllerProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ModuleViewControllerProtocol.h; sourceTree = "<group>"; };
 		A8D3D15526E4809B00E52E39 /* Server Preferences.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Server Preferences.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A8D3D15926E4809B00E52E39 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
 		A8D3D15B26E4809B00E52E39 /* Document.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Document.h; sourceTree = "<group>"; };
@@ -286,6 +301,30 @@
 			path = Models;
 			sourceTree = "<group>";
 		};
+		A89CD10226EC86AE00894E7E /* Databases */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD10326EC86B400894E7E /* Models */,
+				A89CD10426EC86D000894E7E /* DatabasesViewController.h */,
+				A89CD10526EC86D000894E7E /* DatabasesViewController.m */,
+				A89CD10626EC86D000894E7E /* DatabasesViewController.xib */,
+				A89CD10C26EC86FD00894E7E /* DatabasesActions.h */,
+				A89CD10D26EC86FD00894E7E /* DatabasesActions.m */,
+			);
+			path = Databases;
+			sourceTree = "<group>";
+		};
+		A89CD10326EC86B400894E7E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A89CD10926EC86ED00894E7E /* DatabasesViewModel.h */,
+				A89CD10A26EC86ED00894E7E /* DatabasesViewModel.m */,
+				A89CD10F26EDB8E800894E7E /* DatabasePasswordResetModel.h */,
+				A89CD11026EDB8E800894E7E /* DatabasePasswordResetModel.m */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
 		A8D3D14C26E4809B00E52E39 = {
 			isa = PBXGroup;
 			children = (
@@ -307,6 +346,7 @@
 		A8D3D15726E4809B00E52E39 /* Server Preferences */ = {
 			isa = PBXGroup;
 			children = (
+				A89CD10226EC86AE00894E7E /* Databases */,
 				A89CD0EF26E564B000894E7E /* Launcher */,
 				A89CD0B226E5640E00894E7E /* Security */,
 				A89CD0B126E5640800894E7E /* Logs */,
@@ -334,6 +374,7 @@
 				A8D3D16926E4809C00E52E39 /* Server_Preferences.entitlements */,
 				A89CD0FF26E6D4B900894E7E /* CombinedServerSettingsModel.h */,
 				A89CD10026E6D4B900894E7E /* CombinedServerSettingsModel.m */,
+				A89CD11226EE9F6700894E7E /* ModuleViewControllerProtocol.h */,
 			);
 			path = "Server Preferences";
 			sourceTree = "<group>";
@@ -401,6 +442,7 @@
 				A89CD0C626E5644400894E7E /* AddressBookViewController.xib in Resources */,
 				A89CD0E426E5647A00894E7E /* InformationViewController.xib in Resources */,
 				A89CD0EE26E5648E00894E7E /* SecurityViewController.xib in Resources */,
+				A89CD10826EC86D000894E7E /* DatabasesViewController.xib in Resources */,
 				A89CD0D026E5645600894E7E /* ChatViewController.xib in Resources */,
 				A89CD0B726E5642400894E7E /* UsersViewController.xib in Resources */,
 				A89CD0BC26E5642F00894E7E /* GroupsViewController.xib in Resources */,
@@ -471,14 +513,18 @@
 				A89CD0CF26E5645600894E7E /* ChatViewController.m in Sources */,
 				A89CD0FB26E5937C00894E7E /* WebViewModel.m in Sources */,
 				A89CD0B626E5642400894E7E /* UsersViewController.m in Sources */,
+				A89CD11126EDB8E800894E7E /* DatabasePasswordResetModel.m in Sources */,
+				A89CD10726EC86D000894E7E /* DatabasesViewController.m in Sources */,
 				A89CD0E326E5647A00894E7E /* InformationViewController.m in Sources */,
 				A8D3D18C26E480F400E52E39 /* PTSFlippedView.m in Sources */,
 				A89CD0DE26E5647000894E7E /* VpnViewController.m in Sources */,
 				A8D3D16826E4809C00E52E39 /* main.m in Sources */,
 				A89CD0D926E5646700894E7E /* WebViewController.m in Sources */,
 				A89CD10126E6D4B900894E7E /* CombinedServerSettingsModel.m in Sources */,
+				A89CD10E26EC86FD00894E7E /* DatabasesActions.m in Sources */,
 				A89CD0ED26E5648E00894E7E /* SecurityViewController.m in Sources */,
 				A89CD0BB26E5642F00894E7E /* GroupsViewController.m in Sources */,
+				A89CD10B26EC86ED00894E7E /* DatabasesViewModel.m in Sources */,
 				A89CD0F826E5917600894E7E /* WebSiteModel.m in Sources */,
 				A89CD0E826E5648200894E7E /* LogsViewController.m in Sources */,
 				A89CD0C026E5643A00894E7E /* FileSharingViewController.m in Sources */,

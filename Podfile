@@ -8,4 +8,5 @@ target 'Server Preferences' do
 
   # Pods for Server Preferences
   pod "NMSSH"
+  pod "Bolts"
 end

@@ -49,8 +49,9 @@
         self.enableBlogs = [coder decodeBoolForKey:@"enableBlogs"];
         self.enableWebmail = [coder decodeBoolForKey:@"enableWebmail"];
         
-        self.websites = [coder decodeObjectOfClass:[NSMutableArray class]
-                                            forKey:@"websites"];
+        NSArray *decodedWebsites = [coder decodeArrayOfObjectsOfClass:[WebSiteModel class] forKey:@"websites"];
+        
+        self.websites = [[NSMutableArray alloc] initWithArray:decodedWebsites];
     }
     
     return self;

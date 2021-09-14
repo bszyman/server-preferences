@@ -13,14 +13,11 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface WebActions : NSObject
 
-- (BOOL)saveConfiguration: (WebViewModel *)configuration;
-- (void)readConfigurationToViewModel;
-- (BOOL)resetConfigurationFromFile;
+- (void)applyConfiguration: (WebViewModel *)configuration
+     withCompletionHandler: (void (^)(NSString *, NSError *))completionHandler;
 - (void)setServiceStatus: (BOOL)status
    withCompletionHandler:(void (^)(NSString*, NSError*))completionHandler;
-- (BOOL)addSite: (WebSiteModel *)website;
-- (BOOL)updateSite: (WebSiteModel *)website;
-- (BOOL)removeSite: (WebSiteModel *)website;
+- (void)fetchListOfIPAddressesUsingCompletionHandler:(void (^)(NSMutableArray *, NSError *))completionHandler;
 
 @end
 

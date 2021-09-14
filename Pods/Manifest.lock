@@ -1,16 +1,23 @@
 PODS:
+  - Bolts (1.9.1):
+    - Bolts/AppLinks (= 1.9.1)
+    - Bolts/Tasks (= 1.9.1)
+  - Bolts/Tasks (1.9.1)
   - NMSSH (2.3.1)
 
 DEPENDENCIES:
+  - Bolts
   - NMSSH
 
 SPEC REPOS:
   trunk:
+    - Bolts
     - NMSSH
 
 SPEC CHECKSUMS:
+  Bolts: 8c1e8aab2f603387b8b9924f57d1d64f43d3ffdc
   NMSSH: cd689ae535a1581a6dd9fd4600ff71247df510a6
 
-PODFILE CHECKSUM: f6854199112dab6498197a18856250d3c1b6d4a0
+PODFILE CHECKSUM: 06dce23eba41b021b0342b74d0d0c5bd4957b7a9
 
 COCOAPODS: 1.11.0
