@@ -8,6 +8,8 @@
 #import <Foundation/Foundation.h>
 @class  WebViewModel;
 @class DatabasesViewModel;
+@class SecurityViewModel;
+@class InformationViewModel;
 
 NS_ASSUME_NONNULL_BEGIN
 
@@ -15,6 +17,8 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (strong) WebViewModel *web;
 @property (strong) DatabasesViewModel *database;
+@property (strong) SecurityViewModel *security;
+@property (strong) InformationViewModel *information;
 
 @end
 

@@ -8,8 +8,15 @@
 #import "CombinedServerSettingsModel.h"
 #import "WebViewModel.h"
 #import "DatabasesViewModel.h"
+#import "SecurityViewModel.h"
+#import "InformationViewModel.h"
 
 @implementation CombinedServerSettingsModel
+
++ (BOOL)supportsSecureCoding
+{
+    return YES;
+}
 
 - (instancetype)init
 {
@@ -18,14 +25,11 @@
     if (self) {
         self.web = [[WebViewModel alloc] init];
         self.database = [[DatabasesViewModel alloc] init];
+        self.security = [[SecurityViewModel alloc] init];
+        self.information = [[InformationViewModel alloc] init];
     }
     
     return self;
-}
-
-+ (BOOL)supportsSecureCoding
-{
-    return YES;
 }
 
 - (instancetype)initWithCoder:(NSCoder *)coder
@@ -35,6 +39,13 @@
     if (self) {
         self.web = [coder decodeObjectOfClass:[WebViewModel class] forKey:@"web"];
         self.database = [coder decodeObjectOfClass:[DatabasesViewModel class] forKey:@"database"];
+        self.security = [coder decodeObjectOfClass:[SecurityViewModel class] forKey:@"security"];
+        
+        if ([coder containsValueForKey:@"information"]) {
+            self.information = [coder decodeObjectOfClass:[InformationViewModel class] forKey:@"information"];
+        } else {
+            self.information = [[InformationViewModel alloc] init];
+        }
         
     }
     
@@ -45,6 +56,8 @@
 {
     [coder encodeObject:self.web forKey:@"web"];
     [coder encodeObject:self.database forKey:@"database"];
+    [coder encodeObject:self.security forKey:@"security"];
+    [coder encodeObject:self.information forKey:@"information"];
 }
 
 @end

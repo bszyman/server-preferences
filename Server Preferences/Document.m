@@ -320,7 +320,7 @@
 - (void)swapToInformationView
 {
     if (self.informationViewController == nil) {
-        self.informationViewController = [[InformationViewController alloc] initWithNibName:@"InformationViewController" bundle:NSBundle.mainBundle];
+        self.informationViewController = [[InformationViewController alloc] initWithNibName:@"InformationViewController" bundle:NSBundle.mainBundle document:self];
     }
     
     [self setActiveViewController: self.informationViewController];
