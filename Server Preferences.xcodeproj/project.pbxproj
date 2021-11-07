@@ -7,7 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		7E1EA84739CB694F99370D2D /* Pods_Server_Preferences.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A53FC0B0AA25747F25F2BECA /* Pods_Server_Preferences.framework */; };
+		A2C4A5FE8C92B4BC1CB233A4 /* libPods-Server Preferences.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B133BF0133ADB65B2B87E963 /* libPods-Server Preferences.a */; };
+		A803362626FAEA0800113610 /* CalendarViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A803362526FAEA0800113610 /* CalendarViewModel.m */; };
+		A803362926FAF8FE00113610 /* CalendarActions.m in Sources */ = {isa = PBXBuildFile; fileRef = A803362826FAF8FE00113610 /* CalendarActions.m */; };
 		A89CD0B626E5642400894E7E /* UsersViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0B426E5642400894E7E /* UsersViewController.m */; };
 		A89CD0B726E5642400894E7E /* UsersViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0B526E5642400894E7E /* UsersViewController.xib */; };
 		A89CD0BB26E5642F00894E7E /* GroupsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0B926E5642F00894E7E /* GroupsViewController.m */; };
@@ -61,7 +63,10 @@
 
 /* Begin PBXFileReference section */
 		94C85D1DF2685D6074B4DEE2 /* Pods-Server Preferences.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Server Preferences.release.xcconfig"; path = "Target Support Files/Pods-Server Preferences/Pods-Server Preferences.release.xcconfig"; sourceTree = "<group>"; };
-		A53FC0B0AA25747F25F2BECA /* Pods_Server_Preferences.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Server_Preferences.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A803362426FAEA0800113610 /* CalendarViewModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CalendarViewModel.h; sourceTree = "<group>"; };
+		A803362526FAEA0800113610 /* CalendarViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CalendarViewModel.m; sourceTree = "<group>"; };
+		A803362726FAF8FE00113610 /* CalendarActions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CalendarActions.h; sourceTree = "<group>"; };
+		A803362826FAF8FE00113610 /* CalendarActions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CalendarActions.m; sourceTree = "<group>"; };
 		A89CD0B326E5642400894E7E /* UsersViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UsersViewController.h; sourceTree = "<group>"; };
 		A89CD0B426E5642400894E7E /* UsersViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = UsersViewController.m; sourceTree = "<group>"; };
 		A89CD0B526E5642400894E7E /* UsersViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = UsersViewController.xib; sourceTree = "<group>"; };
@@ -129,9 +134,9 @@
 		A8D3D16626E4809C00E52E39 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A8D3D16726E4809C00E52E39 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		A8D3D16926E4809C00E52E39 /* Server_Preferences.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Server_Preferences.entitlements; sourceTree = "<group>"; };
-		A8D3D16F26E480E000E52E39 /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = "../../../Desktop/Server Preferences/AppDelegate.h"; sourceTree = "<group>"; };
 		A8D3D18B26E480F400E52E39 /* PTSFlippedView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PTSFlippedView.m; sourceTree = "<group>"; };
 		A8D3D18D26E4817200E52E39 /* PTSFlippedView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PTSFlippedView.h; sourceTree = "<group>"; };
+		A8D72A5C2710B3A800A530D1 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		A8F4A54C26F066AC007EECF4 /* SecurityViewModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SecurityViewModel.h; sourceTree = "<group>"; };
 		A8F4A54D26F066AC007EECF4 /* SecurityViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SecurityViewModel.m; sourceTree = "<group>"; };
 		A8F4A54F26F067A9007EECF4 /* SecurityService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SecurityService.h; sourceTree = "<group>"; };
@@ -146,6 +151,7 @@
 		A8F4A55D26F63BAA007EECF4 /* InformationAlertsConfiguration.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = InformationAlertsConfiguration.m; sourceTree = "<group>"; };
 		A8F4A55F26F65FB9007EECF4 /* InformationRegistrationConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = InformationRegistrationConfig.h; sourceTree = "<group>"; };
 		A8F4A56026F65FB9007EECF4 /* InformationRegistrationConfig.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = InformationRegistrationConfig.m; sourceTree = "<group>"; };
+		B133BF0133ADB65B2B87E963 /* libPods-Server Preferences.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Server Preferences.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		EA841535A189ABCB8ED9ED2A /* Pods-Server Preferences.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Server Preferences.debug.xcconfig"; path = "Target Support Files/Pods-Server Preferences/Pods-Server Preferences.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -154,7 +160,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7E1EA84739CB694F99370D2D /* Pods_Server_Preferences.framework in Frameworks */,
+				A2C4A5FE8C92B4BC1CB233A4 /* libPods-Server Preferences.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -173,9 +179,18 @@
 		4D2107699D45451F7D7CC62C /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				A53FC0B0AA25747F25F2BECA /* Pods_Server_Preferences.framework */,
+				B133BF0133ADB65B2B87E963 /* libPods-Server Preferences.a */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A803362326FAE9F700113610 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A803362426FAEA0800113610 /* CalendarViewModel.h */,
+				A803362526FAEA0800113610 /* CalendarViewModel.m */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 		A89CD0A726E5639B00894E7E /* Users */ = {
@@ -221,9 +236,12 @@
 		A89CD0AB26E563E000894E7E /* Calendar */ = {
 			isa = PBXGroup;
 			children = (
+				A803362326FAE9F700113610 /* Models */,
 				A89CD0C726E5644E00894E7E /* CalendarViewController.h */,
 				A89CD0C826E5644E00894E7E /* CalendarViewController.m */,
 				A89CD0C926E5644E00894E7E /* CalendarViewController.xib */,
+				A803362726FAF8FE00113610 /* CalendarActions.h */,
+				A803362826FAF8FE00113610 /* CalendarActions.m */,
 			);
 			path = Calendar;
 			sourceTree = "<group>";
@@ -389,7 +407,6 @@
 				A89CD0A726E5639B00894E7E /* Users */,
 				A8D3D18D26E4817200E52E39 /* PTSFlippedView.h */,
 				A8D3D18B26E480F400E52E39 /* PTSFlippedView.m */,
-				A8D3D16F26E480E000E52E39 /* AppDelegate.h */,
 				A8D3D15926E4809B00E52E39 /* AppDelegate.m */,
 				A8D3D15B26E4809B00E52E39 /* Document.h */,
 				A8D3D15C26E4809B00E52E39 /* Document.m */,
@@ -402,6 +419,7 @@
 				A89CD0FF26E6D4B900894E7E /* CombinedServerSettingsModel.h */,
 				A89CD10026E6D4B900894E7E /* CombinedServerSettingsModel.m */,
 				A89CD11226EE9F6700894E7E /* ModuleViewControllerProtocol.h */,
+				A8D72A5C2710B3A800A530D1 /* AppDelegate.h */,
 			);
 			path = "Server Preferences";
 			sourceTree = "<group>";
@@ -441,7 +459,6 @@
 				A8D3D15126E4809B00E52E39 /* Sources */,
 				A8D3D15226E4809B00E52E39 /* Frameworks */,
 				A8D3D15326E4809B00E52E39 /* Resources */,
-				76B7BF2C2F07B8920EF65ED0 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -458,7 +475,7 @@
 		A8D3D14D26E4809B00E52E39 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastUpgradeCheck = 1250;
+				LastUpgradeCheck = 1300;
 				TargetAttributes = {
 					A8D3D15426E4809B00E52E39 = {
 						CreatedOnToolsVersion = 12.5.1;
@@ -511,23 +528,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		76B7BF2C2F07B8920EF65ED0 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Server Preferences/Pods-Server Preferences-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Server Preferences/Pods-Server Preferences-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Server Preferences/Pods-Server Preferences-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
 		B8F7139FC1C0C35B7079B02A /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
@@ -562,6 +562,7 @@
 				A8D3D15D26E4809B00E52E39 /* Document.m in Sources */,
 				A89CD0D426E5645E00894E7E /* MailViewController.m in Sources */,
 				A89CD0CA26E5644E00894E7E /* CalendarViewController.m in Sources */,
+				A803362626FAEA0800113610 /* CalendarViewModel.m in Sources */,
 				A89CD0CF26E5645600894E7E /* ChatViewController.m in Sources */,
 				A89CD0FB26E5937C00894E7E /* WebViewModel.m in Sources */,
 				A89CD0B626E5642400894E7E /* UsersViewController.m in Sources */,
@@ -571,6 +572,7 @@
 				A8D3D18C26E480F400E52E39 /* PTSFlippedView.m in Sources */,
 				A89CD0DE26E5647000894E7E /* VpnViewController.m in Sources */,
 				A8D3D16826E4809C00E52E39 /* main.m in Sources */,
+				A803362926FAF8FE00113610 /* CalendarActions.m in Sources */,
 				A89CD0D926E5646700894E7E /* WebViewController.m in Sources */,
 				A89CD10126E6D4B900894E7E /* CombinedServerSettingsModel.m in Sources */,
 				A8F4A55B26F2FC5A007EECF4 /* InformationActions.m in Sources */,
@@ -732,6 +734,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = "Server Preferences/Server_Preferences.entitlements";
+				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				DEVELOPMENT_TEAM = 275598G98S;
@@ -753,6 +756,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = "Server Preferences/Server_Preferences.entitlements";
+				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				DEVELOPMENT_TEAM = 275598G98S;

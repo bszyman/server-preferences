@@ -4,7 +4,7 @@ platform :macos, "11.3"
 
 target 'Server Preferences' do
   # Comment the next line if you don't want to use dynamic frameworks
-  use_frameworks!
+  # use_frameworks!
 
   # Pods for Server Preferences
   pod "NMSSH"

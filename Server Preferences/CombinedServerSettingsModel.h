@@ -10,6 +10,7 @@
 @class DatabasesViewModel;
 @class SecurityViewModel;
 @class InformationViewModel;
+@class CalendarViewModel;
 
 NS_ASSUME_NONNULL_BEGIN
 
@@ -19,6 +20,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (strong) DatabasesViewModel *database;
 @property (strong) SecurityViewModel *security;
 @property (strong) InformationViewModel *information;
+@property (strong) CalendarViewModel *calendar;
 
 @end
 

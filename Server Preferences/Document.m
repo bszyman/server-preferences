@@ -162,13 +162,13 @@
     
     CGFloat toolbarHeight = [self toolbarHeightForWindow:mainDocWindowController.window];
     
-    CGFloat deltaWidth = NSWidth(newFrame) - currentSize.width;
-    CGFloat deltaHeight = NSHeight(newFrame) + (toolbarHeight * 2.0) - currentSize.height;
+    CGFloat deltaWidth = newFrame.size.width - currentSize.width;
+    CGFloat deltaHeight = newFrame.size.height + (toolbarHeight * 2.0) - currentSize.height;
     
     NSRect windowFrame = mainDocWindowController.window.frame;
     windowFrame.size.height += deltaHeight;
     windowFrame.origin.y -= deltaHeight;
-    windowFrame.size.width -= deltaWidth;
+    windowFrame.size.width += deltaWidth;
     
     [mainDocWindowController.window
      setFrame:windowFrame

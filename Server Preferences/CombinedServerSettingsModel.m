@@ -10,6 +10,7 @@
 #import "DatabasesViewModel.h"
 #import "SecurityViewModel.h"
 #import "InformationViewModel.h"
+#import "Calendar/CalendarViewController.h"
 
 @implementation CombinedServerSettingsModel
 
@@ -47,6 +48,8 @@
             self.information = [[InformationViewModel alloc] init];
         }
         
+        self.calendar = [coder decodeObjectOfClass:[CalendarViewController class] forKey:@"calendar"];
+        
     }
     
     return self;
@@ -58,6 +61,7 @@
     [coder encodeObject:self.database forKey:@"database"];
     [coder encodeObject:self.security forKey:@"security"];
     [coder encodeObject:self.information forKey:@"information"];
+    [coder encodeObject:self.calendar forKey:@"calendar"];
 }
 
 @end

@@ -9,6 +9,11 @@
 
 @implementation InformationAlertsConfiguration
 
++ (BOOL)supportsSecureCoding
+{
+    return YES;
+}
+
 - (instancetype)init
 {
     self = [super init];
@@ -22,11 +27,6 @@
     }
     
     return self;
-}
-
-+ (BOOL)supportsSecureCoding
-{
-    return YES;
 }
 
 - (instancetype)initWithCoder:(NSCoder *)coder

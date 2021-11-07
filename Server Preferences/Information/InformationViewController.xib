@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="18122" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
+<document type="com.apple.InterfaceBuilder3.Cocoa.XIB" version="3.0" toolsVersion="19162" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" customObjectInstantitationMethod="direct">
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="18122"/>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="19162"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <objects>
@@ -16,23 +17,23 @@
         <customObject id="-1" userLabel="First Responder" customClass="FirstResponder"/>
         <customObject id="-3" userLabel="Application" customClass="NSObject"/>
         <customView id="Hz6-mo-xeY">
-            <rect key="frame" x="0.0" y="0.0" width="600" height="380"/>
+            <rect key="frame" x="0.0" y="0.0" width="600" height="510"/>
             <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
             <subviews>
                 <imageView horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="CnN-Nh-1Jk">
-                    <rect key="frame" x="15" y="220" width="196" height="139"/>
+                    <rect key="frame" x="20" y="425" width="65" height="65"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <imageCell key="cell" refusesFirstResponder="YES" alignment="left" imageScaling="proportionallyDown" image="PlaceholderModuleLargeIcon" id="FGr-IW-r2B"/>
                 </imageView>
-                <box fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="I4J-cs-v8E">
-                    <rect key="frame" x="216" y="16" width="372" height="354"/>
+                <box fixedFrame="YES" titlePosition="noTitle" translatesAutoresizingMaskIntoConstraints="NO" id="I4J-cs-v8E">
+                    <rect key="frame" x="216" y="27" width="372" height="356"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <view key="contentView" id="o3s-jy-EFv">
-                        <rect key="frame" x="3" y="3" width="366" height="336"/>
+                        <rect key="frame" x="3" y="3" width="366" height="350"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="S3s-Eg-qpQ">
-                                <rect key="frame" x="10" y="300" width="104" height="16"/>
+                                <rect key="frame" x="10" y="314" width="104" height="16"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="IP Address:" id="aWb-YG-hh7">
                                     <font key="font" metaFont="system"/>
@@ -41,7 +42,7 @@
                                 </textFieldCell>
                             </textField>
                             <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1WI-fE-cl9">
-                                <rect key="frame" x="10" y="261" width="104" height="16"/>
+                                <rect key="frame" x="10" y="275" width="104" height="16"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="DNS Name:" id="Hj5-yU-LhH">
                                     <font key="font" metaFont="system"/>
@@ -50,7 +51,7 @@
                                 </textFieldCell>
                             </textField>
                             <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="cva-NA-0ON">
-                                <rect key="frame" x="7" y="232" width="107" height="16"/>
+                                <rect key="frame" x="7" y="246" width="107" height="16"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Computer Name:" id="atx-Vj-38J">
                                     <font key="font" metaFont="system"/>
@@ -59,7 +60,7 @@
                                 </textFieldCell>
                             </textField>
                             <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="2bo-0d-T70">
-                                <rect key="frame" x="33" y="188" width="81" height="16"/>
+                                <rect key="frame" x="33" y="202" width="81" height="16"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Registration:" id="D1X-Ur-9uj">
                                     <font key="font" metaFont="system"/>
@@ -68,7 +69,7 @@
                                 </textFieldCell>
                             </textField>
                             <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="8nD-Tf-Igy">
-                                <rect key="frame" x="70" y="159" width="44" height="16"/>
+                                <rect key="frame" x="70" y="173" width="44" height="16"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Alerts:" id="tFI-fa-eHc">
                                     <font key="font" metaFont="system"/>
@@ -77,7 +78,7 @@
                                 </textFieldCell>
                             </textField>
                             <textField hidden="YES" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ecQ-rX-x1u">
-                                <rect key="frame" x="15" y="130" width="99" height="16"/>
+                                <rect key="frame" x="15" y="144" width="99" height="16"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="SSL Certificate:" id="vok-qF-q2a">
                                     <font key="font" metaFont="system"/>
@@ -86,7 +87,7 @@
                                 </textFieldCell>
                             </textField>
                             <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="mHJ-1a-7Rc">
-                                <rect key="frame" x="120" y="300" width="235" height="16"/>
+                                <rect key="frame" x="120" y="314" width="235" height="16"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <textFieldCell key="cell" lineBreakMode="clipping" title="fdb2:2c26:f4e4::21c:42ff:feea:ed3e" id="vIh-kJ-HbV">
                                     <font key="font" metaFont="system"/>
@@ -95,7 +96,7 @@
                                 </textFieldCell>
                             </textField>
                             <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="os3-oa-vVj">
-                                <rect key="frame" x="120" y="261" width="235" height="16"/>
+                                <rect key="frame" x="120" y="275" width="235" height="16"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <textFieldCell key="cell" lineBreakMode="clipping" title="snow-leopard-server.shared" id="4I3-6E-iBp">
                                     <font key="font" metaFont="system"/>
@@ -107,7 +108,7 @@
                                 </connections>
                             </textField>
                             <textField verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="lre-YN-kkE">
-                                <rect key="frame" x="122" y="229" width="231" height="21"/>
+                                <rect key="frame" x="122" y="243" width="231" height="21"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <textFieldCell key="cell" scrollable="YES" lineBreakMode="clipping" selectable="YES" editable="YES" sendsActionOnEndEditing="YES" borderStyle="bezel" title="snow-cocos" drawsBackground="YES" id="oCJ-Zi-ixU">
                                     <font key="font" metaFont="system"/>
@@ -115,15 +116,17 @@
                                     <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                 </textFieldCell>
                                 <connections>
-                                    <binding destination="-2" name="value" keyPath="self.document.combinedConfiguration.information.computerName" id="n04-wP-RwF">
+                                    <binding destination="-2" name="hidden" keyPath="self.loading" id="xEF-8r-zcS"/>
+                                    <binding destination="-2" name="value" keyPath="self.document.combinedConfiguration.information.computerName" id="S31-Cc-pEB">
                                         <dictionary key="options">
                                             <bool key="NSContinuouslyUpdatesValue" value="YES"/>
+                                            <string key="NSNullPlaceholder">Not Set</string>
                                         </dictionary>
                                     </binding>
                                 </connections>
                             </textField>
                             <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Qqj-Ub-wj9">
-                                <rect key="frame" x="118" y="188" width="191" height="16"/>
+                                <rect key="frame" x="118" y="202" width="191" height="16"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <textFieldCell key="cell" lineBreakMode="clipping" title="Unlimited-client license" id="IWx-RL-ZRI">
                                     <font key="font" metaFont="system"/>
@@ -139,7 +142,7 @@
                                 </connections>
                             </textField>
                             <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="rcP-Xa-yjr">
-                                <rect key="frame" x="309" y="180" width="50" height="27"/>
+                                <rect key="frame" x="309" y="194" width="50" height="27"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <buttonCell key="cell" type="push" title="Edit" bezelStyle="rounded" alignment="center" controlSize="small" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="gay-je-o4o">
                                     <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -150,7 +153,7 @@
                                 </connections>
                             </button>
                             <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="WxM-Sg-dnH">
-                                <rect key="frame" x="118" y="159" width="191" height="16"/>
+                                <rect key="frame" x="118" y="173" width="191" height="16"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <textFieldCell key="cell" lineBreakMode="clipping" placeholderString="Not Configured" id="Has-fY-axu">
                                     <font key="font" metaFont="system"/>
@@ -166,7 +169,7 @@
                                 </connections>
                             </textField>
                             <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Gyw-Z9-pg7">
-                                <rect key="frame" x="309" y="151" width="50" height="27"/>
+                                <rect key="frame" x="309" y="165" width="50" height="27"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <buttonCell key="cell" type="push" title="Edit" bezelStyle="rounded" alignment="center" controlSize="small" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="aaH-Ig-Dmx">
                                     <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -177,7 +180,7 @@
                                 </connections>
                             </button>
                             <textField hidden="YES" horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Vm1-xz-fH2">
-                                <rect key="frame" x="120" y="130" width="191" height="16"/>
+                                <rect key="frame" x="120" y="144" width="191" height="16"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <textFieldCell key="cell" lineBreakMode="clipping" placeholderString="Not Configured" id="FOq-hv-Lbu">
                                     <font key="font" metaFont="system"/>
@@ -186,7 +189,7 @@
                                 </textFieldCell>
                             </textField>
                             <button horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="TOc-cf-kRS">
-                                <rect key="frame" x="330" y="16" width="25" height="25"/>
+                                <rect key="frame" x="330" y="30" width="25" height="25"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <buttonCell key="cell" type="help" bezelStyle="helpButton" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="GJJ-sa-NPB">
                                     <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -194,7 +197,7 @@
                                 </buttonCell>
                             </button>
                             <button hidden="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="MjM-ZN-qrm">
-                                <rect key="frame" x="309" y="122" width="50" height="27"/>
+                                <rect key="frame" x="309" y="136" width="50" height="27"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                 <buttonCell key="cell" type="push" title="Edit" bezelStyle="rounded" alignment="center" controlSize="small" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="pcA-gI-vBs">
                                     <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -204,17 +207,8 @@
                         </subviews>
                     </view>
                 </box>
-                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="dop-Xb-HgF">
-                    <rect key="frame" x="13" y="176" width="200" height="31"/>
-                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                    <textFieldCell key="cell" lineBreakMode="clipping" alignment="center" title="Information" id="scq-FX-fp3">
-                        <font key="font" textStyle="largeTitle" name=".SFNS-Regular"/>
-                        <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
-                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
-                    </textFieldCell>
-                </textField>
                 <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="uXT-Ef-ipb">
-                    <rect key="frame" x="13" y="122" width="200" height="32"/>
+                    <rect key="frame" x="13" y="252" width="200" height="32"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <textFieldCell key="cell" controlSize="small" selectable="YES" alignment="center" title="Mac OS X Server 10.6.8 (Build 10k549)" id="Ghh-aJ-61X">
                         <font key="font" metaFont="smallSystem"/>
@@ -222,12 +216,12 @@
                         <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                     </textFieldCell>
                     <connections>
-                        <binding destination="-2" name="hidden" keyPath="self.loading" id="o2F-rf-e1W"/>
                         <binding destination="-2" name="value" keyPath="self.formattedOSInformation" id="XSt-qo-mDK"/>
+                        <binding destination="-2" name="hidden" keyPath="self.loading" id="o2F-rf-e1W"/>
                     </connections>
                 </textField>
                 <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Wqn-Lr-FG7">
-                    <rect key="frame" x="13" y="77" width="200" height="37"/>
+                    <rect key="frame" x="13" y="207" width="200" height="37"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <textFieldCell key="cell" controlSize="small" selectable="YES" alignment="center" title="3 GHz 6-Core Intel Core i5" id="VVE-5O-BLL">
                         <font key="font" metaFont="smallSystem"/>
@@ -235,12 +229,12 @@
                         <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                     </textFieldCell>
                     <connections>
-                        <binding destination="-2" name="hidden" keyPath="self.loading" id="OrD-Mh-ed0"/>
                         <binding destination="-2" name="value" keyPath="self.formattedHardwareInformation" id="o8F-ze-hQ2"/>
+                        <binding destination="-2" name="hidden" keyPath="self.loading" id="OrD-Mh-ed0"/>
                     </connections>
                 </textField>
                 <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Xd9-24-KYM">
-                    <rect key="frame" x="13" y="49" width="200" height="20"/>
+                    <rect key="frame" x="13" y="179" width="200" height="20"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <textFieldCell key="cell" controlSize="small" selectable="YES" alignment="center" title="8 GB RAM" id="0WQ-5M-hk2">
                         <font key="font" metaFont="smallSystem"/>
@@ -248,16 +242,16 @@
                         <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                     </textFieldCell>
                     <connections>
-                        <binding destination="-2" name="hidden" keyPath="self.loading" id="dar-OE-S6R"/>
                         <binding destination="-2" name="value" keyPath="self.formattedRamInformation" id="bIQ-Pv-3xL"/>
+                        <binding destination="-2" name="hidden" keyPath="self.loading" id="dar-OE-S6R"/>
                     </connections>
                 </textField>
                 <progressIndicator fixedFrame="YES" maxValue="100" indeterminate="YES" controlSize="small" style="spinning" translatesAutoresizingMaskIntoConstraints="NO" id="xYm-Ez-UaE">
-                    <rect key="frame" x="15" y="20" width="16" height="16"/>
+                    <rect key="frame" x="15" y="150" width="16" height="16"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <connections>
-                        <binding destination="-2" name="animate" keyPath="self.loading" id="ifh-gx-pYt"/>
-                        <binding destination="-2" name="hidden" keyPath="self.loading" id="KZu-C5-obu">
+                        <binding destination="-2" name="animate" keyPath="self.loading" id="koL-Ms-yeG"/>
+                        <binding destination="-2" name="hidden" keyPath="self.loading" id="Fub-1D-OWv">
                             <dictionary key="options">
                                 <string key="NSValueTransformerName">NSNegateBoolean</string>
                             </dictionary>
@@ -265,7 +259,7 @@
                     </connections>
                 </progressIndicator>
                 <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="T6d-4a-roa">
-                    <rect key="frame" x="37" y="21" width="176" height="14"/>
+                    <rect key="frame" x="37" y="151" width="176" height="14"/>
                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                     <textFieldCell key="cell" controlSize="small" lineBreakMode="clipping" title="Reading Configuration..." id="u4j-i2-Wll">
                         <font key="font" metaFont="smallSystem"/>
@@ -273,15 +267,28 @@
                         <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                     </textFieldCell>
                     <connections>
-                        <binding destination="-2" name="hidden" keyPath="self.loading" id="61q-jt-AeA">
+                        <binding destination="-2" name="hidden" keyPath="self.loading" id="Rso-Tx-5zB">
                             <dictionary key="options">
                                 <string key="NSValueTransformerName">NSNegateBoolean</string>
                             </dictionary>
                         </binding>
                     </connections>
                 </textField>
+                <box verticalHuggingPriority="750" fixedFrame="YES" boxType="separator" translatesAutoresizingMaskIntoConstraints="NO" id="IT0-hP-kvA">
+                    <rect key="frame" x="0.0" y="414" width="600" height="5"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                </box>
+                <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="dop-Xb-HgF">
+                    <rect key="frame" x="91" y="459" width="200" height="31"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                    <textFieldCell key="cell" lineBreakMode="clipping" alignment="left" title="Information" id="scq-FX-fp3">
+                        <font key="font" textStyle="largeTitle" name=".SFNS-Regular"/>
+                        <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                        <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                    </textFieldCell>
+                </textField>
             </subviews>
-            <point key="canvasLocation" x="140" y="171"/>
+            <point key="canvasLocation" x="140" y="106"/>
         </customView>
         <window title="Configure Alerts" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="" animationBehavior="default" id="sfA-yR-7tb">
             <windowStyleMask key="styleMask" titled="YES" closable="YES"/>
@@ -334,7 +341,7 @@
                             <font key="font" metaFont="system"/>
                         </buttonCell>
                         <connections>
-                            <binding destination="-2" name="value" keyPath="self.editableAlerts.lowDiskSpace" id="tn8-UJ-u8p"/>
+                            <binding destination="-2" name="value" keyPath="self.editableAlerts.lowDiskSpace" id="Sp0-uh-Znj"/>
                         </connections>
                     </button>
                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="gvu-tp-Uhq">
@@ -345,7 +352,7 @@
                             <font key="font" metaFont="system"/>
                         </buttonCell>
                         <connections>
-                            <binding destination="-2" name="value" keyPath="self.editableAlerts.softwareUpdatesAvailable" id="Odk-V1-06y"/>
+                            <binding destination="-2" name="value" keyPath="self.editableAlerts.softwareUpdatesAvailable" id="VZo-GX-36y"/>
                         </connections>
                     </button>
                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="KHp-72-ww1">
@@ -356,7 +363,7 @@
                             <font key="font" metaFont="system"/>
                         </buttonCell>
                         <connections>
-                            <binding destination="-2" name="value" keyPath="self.editableAlerts.certificateExpirationWarnings" id="cvf-YR-wtO"/>
+                            <binding destination="-2" name="value" keyPath="self.editableAlerts.certificateExpirationWarnings" id="BeF-Db-zai"/>
                         </connections>
                     </button>
                     <button hidden="YES" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Lhi-nl-bcW">
@@ -366,9 +373,6 @@
                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                             <font key="font" metaFont="system"/>
                         </buttonCell>
-                        <connections>
-                            <binding destination="-2" name="value" keyPath="self.editableAlerts.virusDetectedInIncomingEmail" id="xQI-TW-XOs"/>
-                        </connections>
                     </button>
                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="zdk-5F-RrE">
                         <rect key="frame" x="413" y="13" width="54" height="32"/>
@@ -582,6 +586,9 @@ Gw
                         <buttonCell key="cell" type="push" title="Save" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="PdA-A4-Hex">
                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
                             <font key="font" metaFont="system"/>
+                            <string key="keyEquivalent" base64-UTF8="YES">
+DQ
+</string>
                         </buttonCell>
                         <connections>
                             <action selector="completeEditingRegistration:" target="-2" id="rVQ-Y8-9IE"/>
@@ -605,6 +612,7 @@ Gw
             </view>
             <point key="canvasLocation" x="138" y="1132"/>
         </window>
+        <userDefaultsController representsSharedInstance="YES" id="mPu-gD-cE4"/>
     </objects>
     <resources>
         <image name="PlaceholderModuleIcon" width="30" height="30"/>
