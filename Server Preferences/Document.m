@@ -21,6 +21,7 @@
 #import "Vpn/VpnViewController.h"
 #import "Web/WebViewController.h"
 #import "Databases/DatabasesViewController.h"
+#import "ServiceListGroupItem.h"
 
 @interface Document ()
 
@@ -41,6 +42,11 @@
 @property (strong) WebViewController *webViewController;
 @property (strong) DatabasesViewController *databaseViewController;
 
+@property (copy) NSArray *serviceList;
+
+@property (weak) IBOutlet NSView *contentView;
+@property (weak) IBOutlet NSOutlineView *sourceList;
+
 @end
 
 @implementation Document
@@ -50,24 +56,156 @@
     return YES;
 }
 
-- (instancetype)init {
+- (instancetype)init
+{
     self = [super init];
     if (self) {
+        self.serviceList = @[];
+        
+        // Accounts
+        self.usersViewController = [[UsersViewController alloc] initWithNibName:@"UsersViewController"
+                                                                         bundle:NSBundle.mainBundle];
+
+        self.groupsViewController = [[GroupsViewController alloc] initWithNibName:@"GroupsViewController"
+                                                                           bundle:NSBundle.mainBundle];
+
+        NSTreeNode *usersNode = [[NSTreeNode alloc] initWithRepresentedObject:self.usersViewController];
+        NSTreeNode *groupsNode = [[NSTreeNode alloc] initWithRepresentedObject:self.groupsViewController];
+
+        ServiceListGroupItem *accountsItem = [[ServiceListGroupItem alloc] init];
+        accountsItem.moduleTitle = @"Accounts";
+        accountsItem.moduleKey = @"accounts";
+
+        NSTreeNode *accountsNode = [[NSTreeNode alloc] initWithRepresentedObject:accountsItem];
+        [accountsNode.mutableChildNodes addObjectsFromArray:@[usersNode, groupsNode]];
+
+        // Status
+        self.logsViewController = [[LogsViewController alloc] initWithNibName:@"LogsViewController"
+                                                                       bundle:NSBundle.mainBundle];
+
+        NSTreeNode *logsNode = [[NSTreeNode alloc] initWithRepresentedObject:self.logsViewController];
+
+        ServiceListGroupItem *statusItem = [[ServiceListGroupItem alloc] init];
+        statusItem.moduleTitle = @"Status";
+        statusItem.moduleKey = @"status";
+
+        NSTreeNode *statusNode = [[NSTreeNode alloc] initWithRepresentedObject:statusItem];
+        [statusNode.mutableChildNodes addObjectsFromArray:@[logsNode]];
+
+
+        // Services
+
+        self.addressBookViewController = [[AddressBookViewController alloc] initWithNibName:@"AddressBookViewController"
+                                                                                     bundle:NSBundle.mainBundle];
+
+        NSTreeNode *addressBookNode = [[NSTreeNode alloc] initWithRepresentedObject:self.addressBookViewController];
+
+        self.calendarViewController = [[CalendarViewController alloc] initWithNibName:@"CalendarViewController"
+                                                                               bundle:NSBundle.mainBundle
+                                                                             document:self];
+
+        NSTreeNode *calendarNode = [[NSTreeNode alloc] initWithRepresentedObject:self.calendarViewController];
+
+        self.chatViewController = [[ChatViewController alloc] initWithNibName:@"ChatViewController"
+                                                                       bundle:NSBundle.mainBundle];
+
+        NSTreeNode *chatNode = [[NSTreeNode alloc] initWithRepresentedObject:self.chatViewController];
+
+        self.fileSharingViewController = [[FileSharingViewController alloc] initWithNibName:@"FileSharingViewController"
+                                                                                     bundle:NSBundle.mainBundle];
+
+        NSTreeNode *fileSharingNode = [[NSTreeNode alloc] initWithRepresentedObject:self.fileSharingViewController];
+
+        self.mailViewController = [[MailViewController alloc] initWithNibName:@"MailViewController"
+                                                                       bundle:NSBundle.mainBundle];
+
+        NSTreeNode *mailNode = [[NSTreeNode alloc] initWithRepresentedObject:self.mailViewController];
+
+        self.webViewController = [[WebViewController alloc]
+                                  initWithNibName:@"WebViewController"
+                                  bundle:NSBundle.mainBundle
+                                  document:self];
+
+        NSTreeNode *webNode = [[NSTreeNode alloc] initWithRepresentedObject:self.webViewController];
+
+        self.vpnViewController = [[VpnViewController alloc] initWithNibName:@"VpnViewController"
+                                                                     bundle:NSBundle.mainBundle];
+
+        NSTreeNode *vpnNode = [[NSTreeNode alloc] initWithRepresentedObject:self.vpnViewController];
+
+        self.securityViewController = [[SecurityViewController alloc] initWithNibName:@"SecurityViewController"
+                                                                               bundle:NSBundle.mainBundle
+                                                                             document:self];
+
+        NSTreeNode *securityNode = [[NSTreeNode alloc] initWithRepresentedObject:self.securityViewController];
+
+        self.databaseViewController = [[DatabasesViewController alloc] initWithNibName:@"DatabasesViewController"
+                                                                                bundle:NSBundle.mainBundle
+                                                                              document:self];
+
+        NSTreeNode *databaseNode = [[NSTreeNode alloc] initWithRepresentedObject:self.databaseViewController];
+
+        ServiceListGroupItem *servicesItem = [[ServiceListGroupItem alloc] init];
+        servicesItem.moduleTitle = @"Services";
+        servicesItem.moduleKey = @"services";
+
+        NSTreeNode *servicesNode = [[NSTreeNode alloc] initWithRepresentedObject:servicesItem];
+        [servicesNode.mutableChildNodes addObjectsFromArray:@[
+            addressBookNode,
+            calendarNode,
+            chatNode,
+            fileSharingNode,
+            mailNode,
+            webNode,
+            vpnNode,
+            securityNode,
+            databaseNode
+        ]];
+
+
+        // Information
+
+        self.informationViewController = [[InformationViewController alloc] initWithNibName:@"InformationViewController"
+                                                                                     bundle:NSBundle.mainBundle
+                                                                                   document:self];
+
+        NSTreeNode *computerInfoNode = [[NSTreeNode alloc] initWithRepresentedObject:self.informationViewController];
+
+        ServiceListGroupItem *serverItem = [[ServiceListGroupItem alloc] init];
+        serverItem.moduleTitle = @"Server";
+        serverItem.moduleKey = @"server";
+
+        NSTreeNode *serverNode = [[NSTreeNode alloc] initWithRepresentedObject:serverItem];
+        [serverNode.mutableChildNodes addObjectsFromArray:@[computerInfoNode]];
+
+        self.serviceList = @[accountsNode, statusNode, servicesNode, serverNode];
+        
+//        for (NSTreeNode *node in @[accountsNode, statusNode, servicesNode, serverNode]) {
+//            [self.sourceList expandItem:node expandChildren:YES];
+//        }
+        
+        [self.sourceList expandItem:nil expandChildren:YES];
+        
         // Add your subclass-specific initialization here.
         self.combinedConfiguration = [[CombinedServerSettingsModel alloc] init];
-        [self swapToHomeView];
+        //[self swapToHomeView];
+        
+        [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(changedSidebarNavigation:) name:@"changedSidebarNavigation" object:nil];
     }
+    
     return self;
 }
 
-- (NSString *)windowNibName {
+- (NSString *)windowNibName
+{
     // Override returning the nib file name of the document
     // If you need to use a subclass of NSWindowController or if your document supports multiple NSWindowControllers, you should remove this method and override -makeWindowControllers instead.
     return @"Document";
 }
 
 
-- (NSData *)dataOfType:(NSString *)typeName error:(NSError **)outError {
+- (NSData *)dataOfType:(NSString *)typeName error:(NSError **)outError
+{
     // Insert code here to write your document to data of the specified type. If outError != NULL, ensure that you create and set an appropriate error if you return nil.
     // Alternatively, you could remove this method and override -fileWrapperOfType:error:, -writeToURL:ofType:error:, or -writeToURL:ofType:forSaveOperation:originalContentsURL:error: instead.
 //    [NSException raise:@"UnimplementedMethod" format:@"%@ is unimplemented", NSStringFromSelector(_cmd)];
@@ -86,7 +224,8 @@
 }
 
 
-- (BOOL)readFromData:(NSData *)data ofType:(NSString *)typeName error:(NSError **)outError {
+- (BOOL)readFromData:(NSData *)data ofType:(NSString *)typeName error:(NSError **)outError
+{
     // Insert code here to read your document from the given data of the specified type. If outError != NULL, ensure that you create and set an appropriate error if you return NO.
     // Alternatively, you could remove this method and override -readFromFileWrapper:ofType:error: or -readFromURL:ofType:error: instead.
     // If you do, you should also override -isEntireFileLoaded to return NO if the contents are lazily loaded.
@@ -109,9 +248,44 @@
 
 - (void)windowControllerDidLoadNib:(NSWindowController *)windowController
 {
-    [self swapToHomeView];
+    //[self swapToHomeView];
     
     return [super windowControllerDidLoadNib:windowController];
+}
+
+# pragma MARK Navigation
+
+- (void)changedSidebarNavigation:(NSNotification *)notification
+{
+    NSString *moduleKey = [notification.userInfo objectForKey:@"key"];
+    
+    if ([moduleKey isEqualToString:@"users"]) {
+        [self swapToUsersView];
+    } else if ([moduleKey isEqualToString:@"groups"]) {
+        [self swapToGroupsView];
+    } else if ([moduleKey isEqualToString:@"file-sharing"]) {
+        [self swapToFileSharingView];
+    } else if ([moduleKey isEqualToString:@"address-book"]) {
+        [self swapToAddressBookView];
+    } else if ([moduleKey isEqualToString:@"calendar"]) {
+        [self swapToCalendarView];
+    } else if ([moduleKey isEqualToString:@"chat"]) {
+        [self swapToChatView];
+    } else if ([moduleKey isEqualToString:@"mail"]) {
+        [self swapToMailView];
+    } else if ([moduleKey isEqualToString:@"web"]) {
+        [self swapToWebView];
+    } else if ([moduleKey isEqualToString:@"vpn"]) {
+        [self swapToVpnView];
+    } else if ([moduleKey isEqualToString:@"information"]) {
+        [self swapToInformationView];
+    } else if ([moduleKey isEqualToString:@"logs"]) {
+        [self swapToLogsView];
+    } else if ([moduleKey isEqualToString:@"security"]) {
+        [self swapToSecurityView];
+    } else if ([moduleKey isEqualToString:@"databases"]) {
+        [self swapToDatabaseView];
+    }
 }
 
 # pragma MARK Utils
@@ -132,7 +306,7 @@
     NSWindowController *mainDocWindowController = [self documentWindow];
     
     if (mainDocWindowController != nil) {
-        NSArray *subviews = mainDocWindowController.window.contentView.subviews;
+        NSArray *subviews = self.contentView.subviews;
         for (NSView *subview in subviews) {
             [subview removeFromSuperview];
         }
@@ -176,6 +350,28 @@
      animate:YES];
 }
 
+- (void)setLayoutConstraintsForContentPanel:(NSView *)view
+{
+    NSArray *horizontalConstraint = [NSLayoutConstraint constraintsWithVisualFormat:@"H:|[contentView]|"
+                                                                                       options:NSLayoutFormatAlignAllLeft
+                                                                                       metrics:nil
+                                                                                         views:@{
+        @"contentView": view
+    }];
+
+    NSArray *verticalConstraint = [NSLayoutConstraint constraintsWithVisualFormat:@"V:|[contentView]|"
+                                                                                       options:NSLayoutFormatAlignAllLeft
+                                                                                       metrics:nil
+                                                                                         views:@{
+        @"contentView": view
+    }];
+
+    NSArray *constraints = [[NSArray alloc] initWithArray:horizontalConstraint];
+    constraints = [constraints arrayByAddingObjectsFromArray:verticalConstraint];
+
+    [NSLayoutConstraint activateConstraints:constraints];
+}
+
 # pragma MARK Navigation
 
 - (IBAction)navigateToHome:(NSToolbarItem *)sender
@@ -199,176 +395,132 @@
 
 - (void)swapToUsersView
 {
-    if (self.usersViewController == nil) {
-        self.usersViewController = [[UsersViewController alloc] initWithNibName:@"UsersViewController" bundle:NSBundle.mainBundle];
-    }
-    
-    [self setActiveViewController: self.usersViewController];
+    [self setActiveViewController:self.usersViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.usersViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.usersViewController.view];
+    [self.contentView addSubview:self.usersViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.usersViewController.view];
 }
 
 - (void)swapToGroupsView
 {
-    if (self.groupsViewController == nil) {
-        self.groupsViewController = [[GroupsViewController alloc] initWithNibName:@"GroupsViewController" bundle:NSBundle.mainBundle];
-    }
-    
-    [self setActiveViewController: self.groupsViewController];
+    [self setActiveViewController:self.groupsViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.groupsViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.groupsViewController.view];
+    [self.contentView addSubview:self.groupsViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.groupsViewController.view];
 }
 
 - (void)swapToFileSharingView
 {
-    if (self.fileSharingViewController == nil) {
-        self.fileSharingViewController = [[FileSharingViewController alloc] initWithNibName:@"FileSharingViewController" bundle:NSBundle.mainBundle];
-    }
-    
-    [self setActiveViewController: self.fileSharingViewController];
+    [self setActiveViewController:self.fileSharingViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.fileSharingViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.fileSharingViewController.view];
+    [self.contentView addSubview:self.fileSharingViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.fileSharingViewController.view];
 }
 
 - (void)swapToAddressBookView
 {
-    if (self.addressBookViewController == nil) {
-        self.addressBookViewController = [[AddressBookViewController alloc] initWithNibName:@"AddressBookViewController" bundle:NSBundle.mainBundle];
-    }
-    
-    [self setActiveViewController: self.addressBookViewController];
+    [self setActiveViewController:self.addressBookViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.addressBookViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.addressBookViewController.view];
+    [self.contentView addSubview:self.addressBookViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.addressBookViewController.view];
 }
 
 - (void)swapToCalendarView
 {
-    if (self.calendarViewController == nil) {
-        self.calendarViewController = [[CalendarViewController alloc] initWithNibName:@"CalendarViewController" bundle:NSBundle.mainBundle];
-    }
-    
-    [self setActiveViewController: self.calendarViewController];
+    [self setActiveViewController:self.calendarViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.calendarViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.calendarViewController.view];
+    [self.contentView addSubview:self.calendarViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.calendarViewController.view];
 }
 
 - (void)swapToChatView
 {
-    if (self.chatViewController == nil) {
-        self.chatViewController = [[ChatViewController alloc] initWithNibName:@"ChatViewController" bundle:NSBundle.mainBundle];
-    }
-    
-    [self setActiveViewController: self.chatViewController];
+    [self setActiveViewController:self.chatViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.chatViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.chatViewController.view];
+    [self.contentView addSubview:self.chatViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.chatViewController.view];
 }
 
 - (void)swapToMailView
 {
-    if (self.mailViewController == nil) {
-        self.mailViewController = [[MailViewController alloc] initWithNibName:@"MailViewController" bundle:NSBundle.mainBundle];
-    }
-    
-    [self setActiveViewController: self.mailViewController];
+    [self setActiveViewController:self.mailViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.mailViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.mailViewController.view];
+    [self.contentView addSubview:self.mailViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.mailViewController.view];
 }
 
 - (void)swapToWebView
 {
-    if (self.webViewController == nil) {
-        self.webViewController = [[WebViewController alloc]
-                                  initWithNibName:@"WebViewController"
-                                  bundle:NSBundle.mainBundle
-                                  document:self];
-    }
-    
-    [self setActiveViewController: self.webViewController];
+    [self setActiveViewController:self.webViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.webViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.webViewController.view];
+    [self.contentView addSubview:self.webViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.webViewController.view];
 }
 
 - (void)swapToVpnView
 {
-    if (self.vpnViewController == nil) {
-        self.vpnViewController = [[VpnViewController alloc] initWithNibName:@"VpnViewController" bundle:NSBundle.mainBundle];
-    }
-    
-    [self setActiveViewController: self.vpnViewController];
+    [self setActiveViewController:self.vpnViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.vpnViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.vpnViewController.view];
+    [self.contentView addSubview:self.vpnViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.vpnViewController.view];
 }
 
 - (void)swapToInformationView
 {
-    if (self.informationViewController == nil) {
-        self.informationViewController = [[InformationViewController alloc] initWithNibName:@"InformationViewController" bundle:NSBundle.mainBundle document:self];
-    }
-    
-    [self setActiveViewController: self.informationViewController];
+    [self setActiveViewController:self.informationViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.informationViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.informationViewController.view];
+    [self.contentView addSubview:self.informationViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.informationViewController.view];
 }
 
 - (void)swapToLogsView
 {
-    if (self.logsViewController == nil) {
-        self.logsViewController = [[LogsViewController alloc] initWithNibName:@"LogsViewController" bundle:NSBundle.mainBundle];
-    }
-    
-    [self setActiveViewController: self.logsViewController];
+    [self setActiveViewController:self.logsViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.logsViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.logsViewController.view];
+    [self.contentView addSubview:self.logsViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.logsViewController.view];
 }
 
 - (void)swapToSecurityView
 {
-    if (self.securityViewController == nil) {
-        self.securityViewController = [[SecurityViewController alloc] initWithNibName:@"SecurityViewController" bundle:NSBundle.mainBundle];
-    }
-    
-    [self setActiveViewController: self.securityViewController];
+    [self setActiveViewController:self.securityViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.securityViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.securityViewController.view];
+    [self.contentView addSubview:self.securityViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.securityViewController.view];
 }
 
 - (void)swapToDatabaseView
 {
-    if (self.databaseViewController == nil) {
-        self.databaseViewController = [[DatabasesViewController alloc] initWithNibName:@"DatabasesViewController"
-                                                                                bundle:NSBundle.mainBundle
-                                                                              document:self];
-    }
-    
-    [self setActiveViewController: self.databaseViewController];
+    [self setActiveViewController:self.databaseViewController];
     
     [self clearAllSubviews];
-    [self resizeMainWindowToFrame:self.databaseViewController.view.frame];
-    [[[[self documentWindow] window] contentView] addSubview:self.databaseViewController.view];
+    [self.contentView addSubview:self.databaseViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.databaseViewController.view];
 }
 
 - (IBAction)applyConfigurationForCurrentModule:(id)sender

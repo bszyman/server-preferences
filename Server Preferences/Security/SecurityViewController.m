@@ -29,6 +29,10 @@
     self = [super initWithNibName:nibNameOrNil bundle:nibBundleOrNil];
     
     if (self) {
+        self.moduleTitle = @"Security";
+        self.moduleKey = @"security";
+        self.status = 0;
+        
         self.loading = NO;
         self.document = document;
         self.actions = [[SecurityActions alloc] init];

@@ -51,6 +51,10 @@
     if (self) {
         __weak InformationViewController *weakSelf = self;
         
+        self.moduleTitle = @"Information";
+        self.moduleKey = @"information";
+        self.status = 0;
+        
         self.loading = YES;
         self.document = document;
         self.actions = [[InformationActions alloc] init];
@@ -67,24 +71,24 @@
                                                      name:@"configure"
                                                    object:document];
         
-        [self.actions fetchSystemInformation:^(NSDictionary *response, NSError *error) {
-            weakSelf.osVersion = [response objectForKey:@"osVersion"];
-            weakSelf.hwModel = [response objectForKey:@"hwModel"];
-            weakSelf.hwArch = [response objectForKey:@"hwArch"];
-            weakSelf.cpuCount = [response objectForKey:@"cpuCount"];
-            weakSelf.memoryAsKb = [response objectForKey:@"memoryAsKb"];
-            weakSelf.hostname = [response objectForKey:@"hostname"];
-            
-            
-            weakSelf.formattedHardwareInformation = [NSString stringWithFormat:@"%@ (%@-Core)",
-                                                    self.hwModel,
-                                                    self.cpuCount];
-            [weakSelf serverSoftwareDescription];
-            [weakSelf processorDescription];
-            [weakSelf ramDescription];
-            
-            weakSelf.loading = NO;
-        }];
+//        [self.actions fetchSystemInformation:^(NSDictionary *response, NSError *error) {
+//            weakSelf.osVersion = [response objectForKey:@"osVersion"];
+//            weakSelf.hwModel = [response objectForKey:@"hwModel"];
+//            weakSelf.hwArch = [response objectForKey:@"hwArch"];
+//            weakSelf.cpuCount = [response objectForKey:@"cpuCount"];
+//            weakSelf.memoryAsKb = [response objectForKey:@"memoryAsKb"];
+//            weakSelf.hostname = [response objectForKey:@"hostname"];
+//            
+//            
+//            weakSelf.formattedHardwareInformation = [NSString stringWithFormat:@"%@ (%@-Core)",
+//                                                    self.hwModel,
+//                                                    self.cpuCount];
+//            [weakSelf serverSoftwareDescription];
+//            [weakSelf processorDescription];
+//            [weakSelf ramDescription];
+//            
+//            weakSelf.loading = NO;
+//        }];
     }
     
     return self;

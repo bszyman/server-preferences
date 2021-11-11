@@ -13,6 +13,20 @@
 
 @implementation LogsViewController
 
+- (instancetype)initWithNibName:(NSNibName)nibNameOrNil
+                         bundle:(NSBundle *)nibBundleOrNil
+{
+    self = [super initWithNibName:nibNameOrNil bundle:nibBundleOrNil];
+    
+    if (self) {
+        self.moduleTitle = @"Logs";
+        self.moduleKey = @"logs";
+        self.status = 0;
+    }
+    
+    return self;
+}
+
 - (void)viewDidLoad {
     [super viewDidLoad];
     // Do view setup here.

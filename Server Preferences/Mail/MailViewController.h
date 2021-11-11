@@ -11,6 +11,10 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface MailViewController : NSViewController
 
+@property (copy) NSString *moduleTitle;
+@property (copy) NSString *moduleKey;
+@property (assign) NSUInteger status;
+
 @end
 
 NS_ASSUME_NONNULL_END

@@ -43,6 +43,10 @@
         self.loading = YES;
         __weak WebViewController *weakSelf = self;
         
+        self.moduleTitle = @"Web";
+        self.moduleKey = @"web";
+        self.status = 0;
+        
         self.document = document;
         self.editingWebsite = [[WebSiteModel alloc] init];
         self.actions = [[WebActions alloc] init];
@@ -53,10 +57,10 @@
                                                      name:@"configure"
                                                    object:document];
         
-        [self.actions fetchListOfIPAddressesUsingCompletionHandler:^(NSMutableArray *response, NSError *error) {
-            self.ipAddressList = response;
-            weakSelf.loading = NO;
-        }];
+//        [self.actions fetchListOfIPAddressesUsingCompletionHandler:^(NSMutableArray *response, NSError *error) {
+//            self.ipAddressList = response;
+//            weakSelf.loading = NO;
+//        }];
         
         // Enables Auto-Save Functionality
 //        [self addObserver:self

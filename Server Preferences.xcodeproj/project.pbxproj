@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 51;
+	objectVersion = 50;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -45,6 +45,8 @@
 		A89CD10B26EC86ED00894E7E /* DatabasesViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD10A26EC86ED00894E7E /* DatabasesViewModel.m */; };
 		A89CD10E26EC86FD00894E7E /* DatabasesActions.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD10D26EC86FD00894E7E /* DatabasesActions.m */; };
 		A89CD11126EDB8E800894E7E /* DatabasePasswordResetModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD11026EDB8E800894E7E /* DatabasePasswordResetModel.m */; };
+		A8C8A3922737973A00684FDB /* ServiceListDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A8C8A3912737973A00684FDB /* ServiceListDelegate.m */; };
+		A8C8A3952737B5A000684FDB /* ServiceListGroupItem.m in Sources */ = {isa = PBXBuildFile; fileRef = A8C8A3942737B5A000684FDB /* ServiceListGroupItem.m */; };
 		A8D3D15A26E4809B00E52E39 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A8D3D15926E4809B00E52E39 /* AppDelegate.m */; };
 		A8D3D15D26E4809B00E52E39 /* Document.m in Sources */ = {isa = PBXBuildFile; fileRef = A8D3D15C26E4809B00E52E39 /* Document.m */; };
 		A8D3D16026E4809B00E52E39 /* Document.xib in Resources */ = {isa = PBXBuildFile; fileRef = A8D3D15E26E4809B00E52E39 /* Document.xib */; };
@@ -124,6 +126,10 @@
 		A89CD10F26EDB8E800894E7E /* DatabasePasswordResetModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DatabasePasswordResetModel.h; sourceTree = "<group>"; };
 		A89CD11026EDB8E800894E7E /* DatabasePasswordResetModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DatabasePasswordResetModel.m; sourceTree = "<group>"; };
 		A89CD11226EE9F6700894E7E /* ModuleViewControllerProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ModuleViewControllerProtocol.h; sourceTree = "<group>"; };
+		A8C8A3902737973A00684FDB /* ServiceListDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ServiceListDelegate.h; sourceTree = "<group>"; };
+		A8C8A3912737973A00684FDB /* ServiceListDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ServiceListDelegate.m; sourceTree = "<group>"; };
+		A8C8A3932737B5A000684FDB /* ServiceListGroupItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ServiceListGroupItem.h; sourceTree = "<group>"; };
+		A8C8A3942737B5A000684FDB /* ServiceListGroupItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ServiceListGroupItem.m; sourceTree = "<group>"; };
 		A8D3D15526E4809B00E52E39 /* Server Preferences.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Server Preferences.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		A8D3D15926E4809B00E52E39 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
 		A8D3D15B26E4809B00E52E39 /* Document.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Document.h; sourceTree = "<group>"; };
@@ -420,6 +426,10 @@
 				A89CD10026E6D4B900894E7E /* CombinedServerSettingsModel.m */,
 				A89CD11226EE9F6700894E7E /* ModuleViewControllerProtocol.h */,
 				A8D72A5C2710B3A800A530D1 /* AppDelegate.h */,
+				A8C8A3902737973A00684FDB /* ServiceListDelegate.h */,
+				A8C8A3912737973A00684FDB /* ServiceListDelegate.m */,
+				A8C8A3932737B5A000684FDB /* ServiceListGroupItem.h */,
+				A8C8A3942737B5A000684FDB /* ServiceListGroupItem.m */,
 			);
 			path = "Server Preferences";
 			sourceTree = "<group>";
@@ -571,6 +581,7 @@
 				A89CD0E326E5647A00894E7E /* InformationViewController.m in Sources */,
 				A8D3D18C26E480F400E52E39 /* PTSFlippedView.m in Sources */,
 				A89CD0DE26E5647000894E7E /* VpnViewController.m in Sources */,
+				A8C8A3952737B5A000684FDB /* ServiceListGroupItem.m in Sources */,
 				A8D3D16826E4809C00E52E39 /* main.m in Sources */,
 				A803362926FAF8FE00113610 /* CalendarActions.m in Sources */,
 				A89CD0D926E5646700894E7E /* WebViewController.m in Sources */,
@@ -581,6 +592,7 @@
 				A89CD10E26EC86FD00894E7E /* DatabasesActions.m in Sources */,
 				A8F4A55826F2FC48007EECF4 /* InformationViewModel.m in Sources */,
 				A8F4A55126F067A9007EECF4 /* SecurityService.m in Sources */,
+				A8C8A3922737973A00684FDB /* ServiceListDelegate.m in Sources */,
 				A89CD0ED26E5648E00894E7E /* SecurityViewController.m in Sources */,
 				A89CD0BB26E5642F00894E7E /* GroupsViewController.m in Sources */,
 				A89CD10B26EC86ED00894E7E /* DatabasesViewModel.m in Sources */,

@@ -34,6 +34,10 @@
     self = [super initWithNibName:nibNameOrNil bundle:nibBundleOrNil];
     
     if (self) {
+        self.moduleTitle = @"Databases";
+        self.moduleKey = @"databases";
+        self.status = 0;
+        
         self.loading = NO;
         self.document = document;
         self.actions = [[DatabasesActions alloc] init];
