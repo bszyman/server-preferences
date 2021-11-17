@@ -22,6 +22,7 @@
 #import "Web/WebViewController.h"
 #import "Databases/DatabasesViewController.h"
 #import "ServiceListGroupItem.h"
+#import "Certificates/CertificatesViewController.h"
 
 @interface Document ()
 
@@ -41,11 +42,15 @@
 @property (strong) VpnViewController *vpnViewController;
 @property (strong) WebViewController *webViewController;
 @property (strong) DatabasesViewController *databaseViewController;
+@property (strong) CertificatesViewController *certificatesViewController;
 
 @property (copy) NSArray *serviceList;
 
 @property (weak) IBOutlet NSView *contentView;
 @property (weak) IBOutlet NSOutlineView *sourceList;
+
+@property (assign) BOOL loading;
+@property (copy) NSString *loadingMessage;
 
 @end
 
@@ -62,6 +67,9 @@
     if (self) {
         self.serviceList = @[];
         
+        self.loading = NO;
+        self.loadingMessage = @"Reading Configuration...";
+        
         // Accounts
         self.usersViewController = [[UsersViewController alloc] initWithNibName:@"UsersViewController"
                                                                          bundle:NSBundle.mainBundle];
@@ -69,87 +77,83 @@
         self.groupsViewController = [[GroupsViewController alloc] initWithNibName:@"GroupsViewController"
                                                                            bundle:NSBundle.mainBundle];
 
-        NSTreeNode *usersNode = [[NSTreeNode alloc] initWithRepresentedObject:self.usersViewController];
-        NSTreeNode *groupsNode = [[NSTreeNode alloc] initWithRepresentedObject:self.groupsViewController];
-
         ServiceListGroupItem *accountsItem = [[ServiceListGroupItem alloc] init];
         accountsItem.moduleTitle = @"Accounts";
         accountsItem.moduleKey = @"accounts";
 
-        NSTreeNode *accountsNode = [[NSTreeNode alloc] initWithRepresentedObject:accountsItem];
-        [accountsNode.mutableChildNodes addObjectsFromArray:@[usersNode, groupsNode]];
+        NSTreeNode *accountsNode = [NSTreeNode treeNodeWithRepresentedObject:accountsItem];
+        NSTreeNode *usersNode = [NSTreeNode treeNodeWithRepresentedObject:self.usersViewController];
+        NSTreeNode *groupsNode = [NSTreeNode treeNodeWithRepresentedObject:self.groupsViewController];
+        
+        [accountsNode.mutableChildNodes addObjectsFromArray:@[
+            usersNode,
+            groupsNode
+        ]];
 
         // Status
         self.logsViewController = [[LogsViewController alloc] initWithNibName:@"LogsViewController"
                                                                        bundle:NSBundle.mainBundle];
 
-        NSTreeNode *logsNode = [[NSTreeNode alloc] initWithRepresentedObject:self.logsViewController];
-
         ServiceListGroupItem *statusItem = [[ServiceListGroupItem alloc] init];
         statusItem.moduleTitle = @"Status";
         statusItem.moduleKey = @"status";
 
-        NSTreeNode *statusNode = [[NSTreeNode alloc] initWithRepresentedObject:statusItem];
-        [statusNode.mutableChildNodes addObjectsFromArray:@[logsNode]];
-
+        NSTreeNode *statusNode = [NSTreeNode treeNodeWithRepresentedObject:statusItem];
+        NSTreeNode *logsNode = [NSTreeNode treeNodeWithRepresentedObject:self.logsViewController];
+        
+        [statusNode.mutableChildNodes addObjectsFromArray:@[
+            logsNode
+        ]];
 
         // Services
-
         self.addressBookViewController = [[AddressBookViewController alloc] initWithNibName:@"AddressBookViewController"
                                                                                      bundle:NSBundle.mainBundle];
-
-        NSTreeNode *addressBookNode = [[NSTreeNode alloc] initWithRepresentedObject:self.addressBookViewController];
 
         self.calendarViewController = [[CalendarViewController alloc] initWithNibName:@"CalendarViewController"
                                                                                bundle:NSBundle.mainBundle
                                                                              document:self];
 
-        NSTreeNode *calendarNode = [[NSTreeNode alloc] initWithRepresentedObject:self.calendarViewController];
-
         self.chatViewController = [[ChatViewController alloc] initWithNibName:@"ChatViewController"
-                                                                       bundle:NSBundle.mainBundle];
-
-        NSTreeNode *chatNode = [[NSTreeNode alloc] initWithRepresentedObject:self.chatViewController];
+                                                                       bundle:NSBundle.mainBundle
+                                                                     document:self];
 
         self.fileSharingViewController = [[FileSharingViewController alloc] initWithNibName:@"FileSharingViewController"
                                                                                      bundle:NSBundle.mainBundle];
 
-        NSTreeNode *fileSharingNode = [[NSTreeNode alloc] initWithRepresentedObject:self.fileSharingViewController];
-
         self.mailViewController = [[MailViewController alloc] initWithNibName:@"MailViewController"
                                                                        bundle:NSBundle.mainBundle];
-
-        NSTreeNode *mailNode = [[NSTreeNode alloc] initWithRepresentedObject:self.mailViewController];
 
         self.webViewController = [[WebViewController alloc]
                                   initWithNibName:@"WebViewController"
                                   bundle:NSBundle.mainBundle
                                   document:self];
 
-        NSTreeNode *webNode = [[NSTreeNode alloc] initWithRepresentedObject:self.webViewController];
-
         self.vpnViewController = [[VpnViewController alloc] initWithNibName:@"VpnViewController"
                                                                      bundle:NSBundle.mainBundle];
-
-        NSTreeNode *vpnNode = [[NSTreeNode alloc] initWithRepresentedObject:self.vpnViewController];
 
         self.securityViewController = [[SecurityViewController alloc] initWithNibName:@"SecurityViewController"
                                                                                bundle:NSBundle.mainBundle
                                                                              document:self];
 
-        NSTreeNode *securityNode = [[NSTreeNode alloc] initWithRepresentedObject:self.securityViewController];
-
         self.databaseViewController = [[DatabasesViewController alloc] initWithNibName:@"DatabasesViewController"
                                                                                 bundle:NSBundle.mainBundle
                                                                               document:self];
-
-        NSTreeNode *databaseNode = [[NSTreeNode alloc] initWithRepresentedObject:self.databaseViewController];
 
         ServiceListGroupItem *servicesItem = [[ServiceListGroupItem alloc] init];
         servicesItem.moduleTitle = @"Services";
         servicesItem.moduleKey = @"services";
 
-        NSTreeNode *servicesNode = [[NSTreeNode alloc] initWithRepresentedObject:servicesItem];
+        NSTreeNode *servicesNode = [NSTreeNode treeNodeWithRepresentedObject:servicesItem];
+        NSTreeNode *addressBookNode = [NSTreeNode treeNodeWithRepresentedObject:self.addressBookViewController];
+        NSTreeNode *calendarNode = [NSTreeNode treeNodeWithRepresentedObject:self.calendarViewController];
+        NSTreeNode *chatNode = [NSTreeNode treeNodeWithRepresentedObject:self.chatViewController];
+        NSTreeNode *fileSharingNode = [NSTreeNode treeNodeWithRepresentedObject:self.fileSharingViewController];
+        NSTreeNode *mailNode = [NSTreeNode treeNodeWithRepresentedObject:self.mailViewController];
+        NSTreeNode *webNode = [NSTreeNode treeNodeWithRepresentedObject:self.webViewController];
+        NSTreeNode *vpnNode = [NSTreeNode treeNodeWithRepresentedObject:self.vpnViewController];
+        NSTreeNode *securityNode = [NSTreeNode treeNodeWithRepresentedObject:self.securityViewController];
+        NSTreeNode *databaseNode = [NSTreeNode treeNodeWithRepresentedObject:self.databaseViewController];
+        
         [servicesNode.mutableChildNodes addObjectsFromArray:@[
             addressBookNode,
             calendarNode,
@@ -162,29 +166,38 @@
             databaseNode
         ]];
 
-
         // Information
-
         self.informationViewController = [[InformationViewController alloc] initWithNibName:@"InformationViewController"
                                                                                      bundle:NSBundle.mainBundle
                                                                                    document:self];
-
-        NSTreeNode *computerInfoNode = [[NSTreeNode alloc] initWithRepresentedObject:self.informationViewController];
-
+        
+        self.certificatesViewController = [[CertificatesViewController alloc] initWithNibName:@"CertificatesViewController" bundle:NSBundle.mainBundle document:self];
+        
         ServiceListGroupItem *serverItem = [[ServiceListGroupItem alloc] init];
         serverItem.moduleTitle = @"Server";
         serverItem.moduleKey = @"server";
-
-        NSTreeNode *serverNode = [[NSTreeNode alloc] initWithRepresentedObject:serverItem];
-        [serverNode.mutableChildNodes addObjectsFromArray:@[computerInfoNode]];
-
-        self.serviceList = @[accountsNode, statusNode, servicesNode, serverNode];
         
-//        for (NSTreeNode *node in @[accountsNode, statusNode, servicesNode, serverNode]) {
-//            [self.sourceList expandItem:node expandChildren:YES];
-//        }
+        NSTreeNode *serverNode = [NSTreeNode treeNodeWithRepresentedObject:serverItem];
+        NSTreeNode *computerInfoNode = [NSTreeNode treeNodeWithRepresentedObject:self.informationViewController];
+        NSTreeNode *certificatesNode = [NSTreeNode treeNodeWithRepresentedObject:self.certificatesViewController];
         
-        [self.sourceList expandItem:nil expandChildren:YES];
+        [serverNode.mutableChildNodes addObjectsFromArray:@[
+            computerInfoNode,
+            certificatesNode
+        ]];
+
+        NSArray *topLevelNodes = @[
+            serverNode,
+            statusNode,
+            accountsNode,
+            servicesNode
+        ];
+        
+        self.serviceList = topLevelNodes;
+        
+        for (NSTreeNode *node in topLevelNodes) {
+            [self.sourceList expandItem:node];
+        }
         
         // Add your subclass-specific initialization here.
         self.combinedConfiguration = [[CombinedServerSettingsModel alloc] init];
@@ -253,42 +266,7 @@
     return [super windowControllerDidLoadNib:windowController];
 }
 
-# pragma MARK Navigation
-
-- (void)changedSidebarNavigation:(NSNotification *)notification
-{
-    NSString *moduleKey = [notification.userInfo objectForKey:@"key"];
-    
-    if ([moduleKey isEqualToString:@"users"]) {
-        [self swapToUsersView];
-    } else if ([moduleKey isEqualToString:@"groups"]) {
-        [self swapToGroupsView];
-    } else if ([moduleKey isEqualToString:@"file-sharing"]) {
-        [self swapToFileSharingView];
-    } else if ([moduleKey isEqualToString:@"address-book"]) {
-        [self swapToAddressBookView];
-    } else if ([moduleKey isEqualToString:@"calendar"]) {
-        [self swapToCalendarView];
-    } else if ([moduleKey isEqualToString:@"chat"]) {
-        [self swapToChatView];
-    } else if ([moduleKey isEqualToString:@"mail"]) {
-        [self swapToMailView];
-    } else if ([moduleKey isEqualToString:@"web"]) {
-        [self swapToWebView];
-    } else if ([moduleKey isEqualToString:@"vpn"]) {
-        [self swapToVpnView];
-    } else if ([moduleKey isEqualToString:@"information"]) {
-        [self swapToInformationView];
-    } else if ([moduleKey isEqualToString:@"logs"]) {
-        [self swapToLogsView];
-    } else if ([moduleKey isEqualToString:@"security"]) {
-        [self swapToSecurityView];
-    } else if ([moduleKey isEqualToString:@"databases"]) {
-        [self swapToDatabaseView];
-    }
-}
-
-# pragma MARK Utils
+# pragma mark - Utils
 
 - (NSWindowController *)documentWindow
 {
@@ -372,7 +350,42 @@
     [NSLayoutConstraint activateConstraints:constraints];
 }
 
-# pragma MARK Navigation
+# pragma mark - Navigation
+
+- (void)changedSidebarNavigation:(NSNotification *)notification
+{
+    NSString *moduleKey = [notification.userInfo objectForKey:@"key"];
+    
+    if ([moduleKey isEqualToString:@"users"]) {
+        [self swapToUsersView];
+    } else if ([moduleKey isEqualToString:@"groups"]) {
+        [self swapToGroupsView];
+    } else if ([moduleKey isEqualToString:@"file-sharing"]) {
+        [self swapToFileSharingView];
+    } else if ([moduleKey isEqualToString:@"address-book"]) {
+        [self swapToAddressBookView];
+    } else if ([moduleKey isEqualToString:@"calendar"]) {
+        [self swapToCalendarView];
+    } else if ([moduleKey isEqualToString:@"chat"]) {
+        [self swapToChatView];
+    } else if ([moduleKey isEqualToString:@"mail"]) {
+        [self swapToMailView];
+    } else if ([moduleKey isEqualToString:@"web"]) {
+        [self swapToWebView];
+    } else if ([moduleKey isEqualToString:@"vpn"]) {
+        [self swapToVpnView];
+    } else if ([moduleKey isEqualToString:@"information"]) {
+        [self swapToInformationView];
+    } else if ([moduleKey isEqualToString:@"logs"]) {
+        [self swapToLogsView];
+    } else if ([moduleKey isEqualToString:@"security"]) {
+        [self swapToSecurityView];
+    } else if ([moduleKey isEqualToString:@"databases"]) {
+        [self swapToDatabaseView];
+    } else if ([moduleKey isEqualToString:@"certificates"]) {
+        [self swapToCertificatesView];
+    }
+}
 
 - (IBAction)navigateToHome:(NSToolbarItem *)sender
 {
@@ -395,6 +408,12 @@
 
 - (void)swapToUsersView
 {
+    if (self.usersViewController == nil) {
+        UsersViewController *vc = [[UsersViewController alloc] initWithNibName:@"UsersViewController"
+                                                                        bundle:NSBundle.mainBundle];
+        [self setUsersViewController:vc];
+    }
+    
     [self setActiveViewController:self.usersViewController];
     
     [self clearAllSubviews];
@@ -405,6 +424,12 @@
 
 - (void)swapToGroupsView
 {
+    if (self.groupsViewController == nil) {
+        GroupsViewController *vc = [[GroupsViewController alloc] initWithNibName:@"GroupsViewController" bundle:NSBundle.mainBundle];
+        
+        [self setGroupsViewController:vc];
+    }
+    
     [self setActiveViewController:self.groupsViewController];
     
     [self clearAllSubviews];
@@ -415,6 +440,12 @@
 
 - (void)swapToFileSharingView
 {
+    if (self.fileSharingViewController == nil) {
+        FileSharingViewController *vc = [[FileSharingViewController alloc] initWithNibName:@"FileSharingViewController" bundle:NSBundle.mainBundle];
+        
+        [self setFileSharingViewController:vc];
+    }
+    
     [self setActiveViewController:self.fileSharingViewController];
     
     [self clearAllSubviews];
@@ -425,6 +456,12 @@
 
 - (void)swapToAddressBookView
 {
+    if (self.addressBookViewController == nil) {
+        AddressBookViewController *vc = [[AddressBookViewController alloc] initWithNibName:@"AddressBookViewController" bundle:NSBundle.mainBundle];
+        
+        [self setAddressBookViewController:vc];
+    }
+    
     [self setActiveViewController:self.addressBookViewController];
     
     [self clearAllSubviews];
@@ -435,6 +472,12 @@
 
 - (void)swapToCalendarView
 {
+    if (self.calendarViewController == nil) {
+        CalendarViewController *vc = [[CalendarViewController alloc] initWithNibName:@"CalendarViewController" bundle:NSBundle.mainBundle document:self];
+        
+        [self setCalendarViewController:vc];
+    }
+    
     [self setActiveViewController:self.calendarViewController];
     
     [self clearAllSubviews];
@@ -445,6 +488,12 @@
 
 - (void)swapToChatView
 {
+    if (self.chatViewController == nil) {
+        ChatViewController *vc = [[ChatViewController alloc] initWithNibName:@"ChatViewController" bundle:NSBundle.mainBundle document:self];
+        
+        [self setChatViewController:vc];
+    }
+    
     [self setActiveViewController:self.chatViewController];
     
     [self clearAllSubviews];
@@ -455,6 +504,12 @@
 
 - (void)swapToMailView
 {
+    if (self.mailViewController == nil) {
+        MailViewController *vc = [[MailViewController alloc] initWithNibName:@"MailViewController" bundle:NSBundle.mainBundle];
+        
+        [self setMailViewController:vc];
+    }
+    
     [self setActiveViewController:self.mailViewController];
     
     [self clearAllSubviews];
@@ -465,6 +520,12 @@
 
 - (void)swapToWebView
 {
+    if (self.webViewController == nil) {
+        WebViewController *vc = [[WebViewController alloc] initWithNibName:@"WebViewController" bundle:NSBundle.mainBundle document:self];
+        
+        [self setWebViewController:vc];
+    }
+    
     [self setActiveViewController:self.webViewController];
     
     [self clearAllSubviews];
@@ -475,6 +536,12 @@
 
 - (void)swapToVpnView
 {
+    if (self.vpnViewController == nil) {
+        VpnViewController *vc = [[VpnViewController alloc] initWithNibName:@"VpnViewController" bundle:NSBundle.mainBundle];
+        
+        [self setVpnViewController:vc];
+    }
+    
     [self setActiveViewController:self.vpnViewController];
     
     [self clearAllSubviews];
@@ -485,6 +552,12 @@
 
 - (void)swapToInformationView
 {
+    if (self.informationViewController == nil) {
+        InformationViewController *vc = [[InformationViewController alloc] initWithNibName:@"InformationViewController" bundle:NSBundle.mainBundle document:self];
+        
+        [self setInformationViewController:vc];
+    }
+    
     [self setActiveViewController:self.informationViewController];
     
     [self clearAllSubviews];
@@ -495,6 +568,12 @@
 
 - (void)swapToLogsView
 {
+    if (self.logsViewController == nil) {
+        LogsViewController *vc = [[LogsViewController alloc] initWithNibName:@"LogsViewController" bundle:NSBundle.mainBundle];
+        
+        [self setLogsViewController:vc];
+    }
+    
     [self setActiveViewController:self.logsViewController];
     
     [self clearAllSubviews];
@@ -505,6 +584,12 @@
 
 - (void)swapToSecurityView
 {
+    if (self.securityViewController == nil) {
+        SecurityViewController *vc = [[SecurityViewController alloc] initWithNibName:@"SecurityViewController" bundle:NSBundle.mainBundle document:self];
+        
+        [self setSecurityViewController:vc];
+    }
+    
     [self setActiveViewController:self.securityViewController];
     
     [self clearAllSubviews];
@@ -515,6 +600,14 @@
 
 - (void)swapToDatabaseView
 {
+    if (self.databaseViewController == nil) {
+        DatabasesViewController *vc = [[DatabasesViewController alloc] initWithNibName:@"DatabasesViewController"
+                                                                               bundle:NSBundle.mainBundle
+                                                                             document:self];
+        
+        [self setDatabaseViewController:vc];
+    }
+    
     [self setActiveViewController:self.databaseViewController];
     
     [self clearAllSubviews];
@@ -522,6 +615,26 @@
     
     [self setLayoutConstraintsForContentPanel:self.databaseViewController.view];
 }
+
+- (void)swapToCertificatesView
+{
+    if (self.certificatesViewController == nil) {
+        CertificatesViewController *vc = [[CertificatesViewController alloc] initWithNibName:@"CertificatesViewController"
+                                                                                      bundle:NSBundle.mainBundle
+                                                                                    document:self];
+        
+        [self setCertificatesViewController:vc];
+    }
+    
+    [self setActiveViewController:self.certificatesViewController];
+    
+    [self clearAllSubviews];
+    [self.contentView addSubview:self.certificatesViewController.view];
+    
+    [self setLayoutConstraintsForContentPanel:self.certificatesViewController.view];
+}
+
+#pragma mark - Actions
 
 - (IBAction)applyConfigurationForCurrentModule:(id)sender
 {

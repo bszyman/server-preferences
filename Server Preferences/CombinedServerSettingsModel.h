@@ -11,6 +11,8 @@
 @class SecurityViewModel;
 @class InformationViewModel;
 @class CalendarViewModel;
+@class ChatViewModel;
+@class CertificatesViewModel;
 
 NS_ASSUME_NONNULL_BEGIN
 
@@ -21,6 +23,8 @@ NS_ASSUME_NONNULL_BEGIN
 @property (strong) SecurityViewModel *security;
 @property (strong) InformationViewModel *information;
 @property (strong) CalendarViewModel *calendar;
+@property (strong) ChatViewModel *chat;
+@property (strong) CertificatesViewModel *certificates;
 
 @end
 

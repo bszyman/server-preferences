@@ -148,7 +148,7 @@
                         </subviews>
                     </clipView>
                     <scroller key="horizontalScroller" hidden="YES" wantsLayer="YES" verticalHuggingPriority="750" horizontal="YES" id="Ba9-d1-0qy">
-                        <rect key="frame" x="1" y="269" width="530" height="15"/>
+                        <rect key="frame" x="1" y="553" width="513" height="15"/>
                         <autoresizingMask key="autoresizingMask"/>
                     </scroller>
                     <scroller key="verticalScroller" hidden="YES" wantsLayer="YES" verticalHuggingPriority="750" horizontal="NO" id="x6W-ZI-7sv">

@@ -49,7 +49,7 @@
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="iCN-sG-7Qa">
-                                        <rect key="frame" x="15" y="555" width="524" height="26"/>
+                                        <rect key="frame" x="15" y="555" width="479" height="26"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" title="Hardware" id="pXR-KZ-S1d">
                                             <font key="font" textStyle="title1" name=".SFNS-Regular"/>
@@ -67,16 +67,20 @@
                                         </textFieldCell>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="CY3-N2-y4B">
-                                        <rect key="frame" x="173" y="531" width="366" height="16"/>
-                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                                        <textFieldCell key="cell" lineBreakMode="clipping" alignment="left" title="3 GHz 6-Core Intel Core i5" id="7LZ-bx-wYP">
+                                        <rect key="frame" x="173" y="531" width="321" height="16"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
+                                        <textFieldCell key="cell" lineBreakMode="truncatingTail" alignment="left" title="3 GHz 6-Core Intel Core i5" id="7LZ-bx-wYP">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
+                                        <connections>
+                                            <binding destination="-2" name="toolTip" keyPath="self.self.formattedHardwareInformation" id="DK8-eT-6yS"/>
+                                            <binding destination="-2" name="value" keyPath="self.formattedHardwareInformation" id="Tu0-4H-Yor"/>
+                                        </connections>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ogt-gq-Mq3">
-                                        <rect key="frame" x="15" y="507" width="154" height="16"/>
+                                        <rect key="frame" x="15" y="483" width="154" height="16"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Memory" id="5Su-VE-2s4">
                                             <font key="font" textStyle="headline" name=".SFNS-Bold"/>
@@ -85,16 +89,19 @@
                                         </textFieldCell>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="MqL-KR-TIf">
-                                        <rect key="frame" x="173" y="507" width="366" height="16"/>
-                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                        <rect key="frame" x="173" y="483" width="321" height="16"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="left" title="8 GB" id="X8q-ld-P9g">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
+                                        <connections>
+                                            <binding destination="-2" name="value" keyPath="self.formattedRamInformation" id="FWx-W5-MbC"/>
+                                        </connections>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Uzv-0Y-TvG">
-                                        <rect key="frame" x="15" y="483" width="154" height="16"/>
+                                        <rect key="frame" x="15" y="459" width="154" height="16"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Storage" id="nti-I3-9S9">
                                             <font key="font" textStyle="headline" name=".SFNS-Bold"/>
@@ -103,16 +110,37 @@
                                         </textFieldCell>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="GSd-1c-qaW">
-                                        <rect key="frame" x="173" y="483" width="366" height="16"/>
-                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                        <rect key="frame" x="173" y="459" width="321" height="16"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="left" title="40 GB" id="dL7-iK-hUr">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                     </textField>
+                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="hsr-lO-2Ks">
+                                        <rect key="frame" x="15" y="507" width="154" height="16"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                        <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Architecture" id="o9u-um-Nc9">
+                                            <font key="font" textStyle="headline" name=".SFNS-Bold"/>
+                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                        </textFieldCell>
+                                    </textField>
+                                    <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3th-E9-heU">
+                                        <rect key="frame" x="173" y="507" width="321" height="16"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
+                                        <textFieldCell key="cell" lineBreakMode="clipping" alignment="left" title="amd64" id="w8I-bb-rvm">
+                                            <font key="font" metaFont="system"/>
+                                            <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                            <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
+                                        </textFieldCell>
+                                        <connections>
+                                            <binding destination="-2" name="value" keyPath="self.hwArch" id="s1A-j5-0hU"/>
+                                        </connections>
+                                    </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="49H-KL-cnh">
-                                        <rect key="frame" x="15" y="429" width="524" height="26"/>
+                                        <rect key="frame" x="9" y="405" width="479" height="26"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" title="Software" id="pUK-Vd-1SW">
                                             <font key="font" textStyle="title1" name=".SFNS-Regular"/>
@@ -121,7 +149,7 @@
                                         </textFieldCell>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="hag-hT-VOL">
-                                        <rect key="frame" x="15" y="405" width="154" height="16"/>
+                                        <rect key="frame" x="9" y="381" width="154" height="16"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Operating System" id="xcd-dk-vmk">
                                             <font key="font" textStyle="headline" name=".SFNS-Bold"/>
@@ -130,16 +158,19 @@
                                         </textFieldCell>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="arr-c5-pLk">
-                                        <rect key="frame" x="173" y="405" width="366" height="16"/>
-                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                        <rect key="frame" x="167" y="381" width="321" height="16"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="left" title="FreeBSD 12.0" id="rZM-BN-v95">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
+                                        <connections>
+                                            <binding destination="-2" name="value" keyPath="self.formattedOSInformation" id="pNO-vD-CxI"/>
+                                        </connections>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="y0q-Td-Uky">
-                                        <rect key="frame" x="15" y="381" width="154" height="16"/>
+                                        <rect key="frame" x="9" y="357" width="154" height="16"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Running For" id="27Y-Mq-phu">
                                             <font key="font" textStyle="headline" name=".SFNS-Bold"/>
@@ -148,24 +179,27 @@
                                         </textFieldCell>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="rOn-nz-vzp">
-                                        <rect key="frame" x="173" y="381" width="366" height="16"/>
-                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
+                                        <rect key="frame" x="167" y="357" width="321" height="16"/>
+                                        <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="left" title="21 Hours, 19 minutes" id="UKC-qH-JMV">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
+                                        <connections>
+                                            <binding destination="-2" name="value" keyPath="self.uptime" id="OP9-ZD-6Or"/>
+                                        </connections>
                                     </textField>
                                 </subviews>
                             </view>
                         </tabViewItem>
                         <tabViewItem label="Settings" identifier="" id="UQH-o3-ngO">
                             <view key="view" id="5FJ-pK-MHz">
-                                <rect key="frame" x="10" y="33" width="554" height="562"/>
+                                <rect key="frame" x="10" y="33" width="509" height="604"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="uY8-LX-qiy">
-                                        <rect key="frame" x="15" y="513" width="524" height="26"/>
+                                        <rect key="frame" x="15" y="555" width="524" height="26"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" title="Access" id="gYx-a8-59L">
                                             <font key="font" textStyle="title1" name=".SFNS-Regular"/>
@@ -174,7 +208,7 @@
                                         </textFieldCell>
                                     </textField>
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="wV8-yT-EpL">
-                                        <rect key="frame" x="45" y="488" width="204" height="18"/>
+                                        <rect key="frame" x="45" y="530" width="204" height="18"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <buttonCell key="cell" type="check" title="Allow remote login using SSH" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="3T5-M6-xnL">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
@@ -186,11 +220,11 @@
                         </tabViewItem>
                         <tabViewItem label="Network" identifier="" id="9A8-tC-wE9">
                             <view key="view" id="LCu-vg-Mjo">
-                                <rect key="frame" x="10" y="33" width="554" height="562"/>
+                                <rect key="frame" x="10" y="33" width="509" height="604"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="iRL-Qg-AkF">
-                                        <rect key="frame" x="15" y="513" width="524" height="26"/>
+                                        <rect key="frame" x="15" y="555" width="479" height="26"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" title="Names" id="6pe-AL-PYz">
                                             <font key="font" textStyle="title1" name=".SFNS-Regular"/>
@@ -199,7 +233,7 @@
                                         </textFieldCell>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="sD2-Ps-tRG">
-                                        <rect key="frame" x="15" y="489" width="154" height="16"/>
+                                        <rect key="frame" x="15" y="531" width="154" height="16"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Computer Name" id="mXQ-xA-m8p">
                                             <font key="font" textStyle="headline" name=".SFNS-Bold"/>
@@ -208,7 +242,7 @@
                                         </textFieldCell>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="7FJ-yU-bY9">
-                                        <rect key="frame" x="173" y="489" width="310" height="16"/>
+                                        <rect key="frame" x="173" y="531" width="259" height="16"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="left" title="Ben's Mac" id="CMn-RU-W1L">
                                             <font key="font" metaFont="system"/>
@@ -217,7 +251,7 @@
                                         </textFieldCell>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="bWd-2B-4yN">
-                                        <rect key="frame" x="15" y="465" width="154" height="16"/>
+                                        <rect key="frame" x="15" y="507" width="154" height="16"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="right" title="Host Name" id="K93-3h-Kz4">
                                             <font key="font" textStyle="headline" name=".SFNS-Bold"/>
@@ -226,16 +260,19 @@
                                         </textFieldCell>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="SZp-dC-qvR">
-                                        <rect key="frame" x="173" y="465" width="310" height="16"/>
+                                        <rect key="frame" x="173" y="507" width="259" height="16"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" alignment="left" title="Bens-Mac.local" id="y97-vB-zJH">
                                             <font key="font" metaFont="system"/>
                                             <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
+                                        <connections>
+                                            <binding destination="-2" name="value" keyPath="self.hostname" id="LNe-1M-gy6"/>
+                                        </connections>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="scY-Ke-4SU">
-                                        <rect key="frame" x="15" y="411" width="524" height="26"/>
+                                        <rect key="frame" x="15" y="453" width="479" height="26"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
                                         <textFieldCell key="cell" lineBreakMode="clipping" title="Interfaces" id="i9v-Ie-Ilb">
                                             <font key="font" textStyle="title1" name=".SFNS-Regular"/>
@@ -244,7 +281,7 @@
                                         </textFieldCell>
                                     </textField>
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="lBA-Ke-9PM">
-                                        <rect key="frame" x="483" y="482" width="60" height="27"/>
+                                        <rect key="frame" x="438" y="524" width="60" height="27"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
                                         <buttonCell key="cell" type="push" title="Edit..." bezelStyle="rounded" alignment="center" controlSize="small" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="4pD-cy-pX9">
                                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -252,7 +289,7 @@
                                         </buttonCell>
                                     </button>
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="5vJ-iI-JSQ">
-                                        <rect key="frame" x="483" y="456" width="60" height="27"/>
+                                        <rect key="frame" x="438" y="498" width="60" height="27"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
                                         <buttonCell key="cell" type="push" title="Edit..." bezelStyle="rounded" alignment="center" controlSize="small" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="19b-8z-iEM">
                                             <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
@@ -260,14 +297,14 @@
                                         </buttonCell>
                                     </button>
                                     <scrollView fixedFrame="YES" autohidesScrollers="YES" horizontalLineScroll="24" horizontalPageScroll="10" verticalLineScroll="24" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="myh-zJ-VBp">
-                                        <rect key="frame" x="17" y="17" width="520" height="386"/>
+                                        <rect key="frame" x="17" y="17" width="475" height="428"/>
                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                         <clipView key="contentView" id="mN5-30-Ufd">
-                                            <rect key="frame" x="1" y="1" width="518" height="384"/>
+                                            <rect key="frame" x="1" y="1" width="473" height="426"/>
                                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                             <subviews>
                                                 <tableView verticalHuggingPriority="750" allowsExpansionToolTips="YES" columnAutoresizingStyle="lastColumnOnly" multipleSelection="NO" autosaveColumns="NO" rowHeight="24" rowSizeStyle="automatic" headerView="aFf-jm-X1u" viewBased="YES" id="IlU-GQ-uOT">
-                                                    <rect key="frame" x="0.0" y="0.0" width="518" height="356"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="473" height="398"/>
                                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                     <size key="intercellSpacing" width="17" height="0.0"/>
                                                     <color key="backgroundColor" name="controlBackgroundColor" catalog="System" colorSpace="catalog"/>
@@ -337,7 +374,7 @@
                                                                 </tableCellView>
                                                             </prototypeCellViews>
                                                         </tableColumn>
-                                                        <tableColumn width="220" minWidth="10" maxWidth="3.4028234663852886e+38" id="h3c-86-h0S">
+                                                        <tableColumn width="177" minWidth="10" maxWidth="3.4028234663852886e+38" id="h3c-86-h0S">
                                                             <tableHeaderCell key="headerCell" lineBreakMode="truncatingTail" borderStyle="border" alignment="left" title="Network Address">
                                                                 <color key="textColor" name="headerTextColor" catalog="System" colorSpace="catalog"/>
                                                                 <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
@@ -350,11 +387,11 @@
                                                             <tableColumnResizingMask key="resizingMask" resizeWithTable="YES" userResizable="YES"/>
                                                             <prototypeCellViews>
                                                                 <tableCellView id="4fS-Ct-Y5P">
-                                                                    <rect key="frame" x="290" y="0.0" width="217" height="17"/>
+                                                                    <rect key="frame" x="290" y="0.0" width="174" height="17"/>
                                                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                                     <subviews>
                                                                         <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="8wZ-fy-uYX">
-                                                                            <rect key="frame" x="0.0" y="0.0" width="217" height="16"/>
+                                                                            <rect key="frame" x="0.0" y="0.0" width="174" height="16"/>
                                                                             <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
                                                                             <textFieldCell key="cell" lineBreakMode="truncatingTail" sendsActionOnEndEditing="YES" title="Table View Cell" id="0cU-KB-t1A">
                                                                                 <font key="font" usesAppearanceFont="YES"/>
@@ -383,7 +420,7 @@
                                             <autoresizingMask key="autoresizingMask"/>
                                         </scroller>
                                         <tableHeaderView key="headerView" wantsLayer="YES" id="aFf-jm-X1u">
-                                            <rect key="frame" x="0.0" y="0.0" width="518" height="28"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="473" height="28"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                         </tableHeaderView>
                                     </scrollView>
@@ -392,18 +429,18 @@
                         </tabViewItem>
                         <tabViewItem label="Storage" identifier="" id="s9M-SP-YIQ">
                             <view key="view" id="0SN-fq-5sH">
-                                <rect key="frame" x="10" y="33" width="554" height="562"/>
+                                <rect key="frame" x="10" y="33" width="509" height="604"/>
                                 <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                 <subviews>
                                     <scrollView fixedFrame="YES" autohidesScrollers="YES" horizontalLineScroll="24" horizontalPageScroll="10" verticalLineScroll="24" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="43q-gn-ht9">
-                                        <rect key="frame" x="17" y="17" width="520" height="542"/>
+                                        <rect key="frame" x="17" y="17" width="475" height="584"/>
                                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                         <clipView key="contentView" id="hfA-Qf-Cyk">
-                                            <rect key="frame" x="1" y="1" width="518" height="540"/>
+                                            <rect key="frame" x="1" y="1" width="473" height="582"/>
                                             <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                             <subviews>
                                                 <tableView verticalHuggingPriority="750" allowsExpansionToolTips="YES" columnAutoresizingStyle="lastColumnOnly" multipleSelection="NO" autosaveColumns="NO" rowHeight="24" rowSizeStyle="automatic" headerView="ovj-DA-kcY" viewBased="YES" id="tXd-a8-6DI">
-                                                    <rect key="frame" x="0.0" y="0.0" width="518" height="512"/>
+                                                    <rect key="frame" x="0.0" y="0.0" width="473" height="554"/>
                                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                     <size key="intercellSpacing" width="17" height="0.0"/>
                                                     <color key="backgroundColor" name="controlBackgroundColor" catalog="System" colorSpace="catalog"/>
@@ -473,7 +510,7 @@
                                                                 </tableCellView>
                                                             </prototypeCellViews>
                                                         </tableColumn>
-                                                        <tableColumn width="124" minWidth="10" maxWidth="3.4028234663852886e+38" id="QDE-en-Zt1">
+                                                        <tableColumn width="93" minWidth="10" maxWidth="3.4028234663852886e+38" id="QDE-en-Zt1">
                                                             <tableHeaderCell key="headerCell" lineBreakMode="truncatingTail" borderStyle="border" alignment="left" title="Space Available">
                                                                 <color key="textColor" name="headerTextColor" catalog="System" colorSpace="catalog"/>
                                                                 <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
@@ -486,11 +523,11 @@
                                                             <tableColumnResizingMask key="resizingMask" resizeWithTable="YES" userResizable="YES"/>
                                                             <prototypeCellViews>
                                                                 <tableCellView id="jwl-ax-F3J">
-                                                                    <rect key="frame" x="374" y="0.0" width="121" height="17"/>
+                                                                    <rect key="frame" x="374" y="0.0" width="90" height="17"/>
                                                                     <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                                                                     <subviews>
                                                                         <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="b4c-YE-3FE">
-                                                                            <rect key="frame" x="0.0" y="0.0" width="121" height="16"/>
+                                                                            <rect key="frame" x="0.0" y="0.0" width="90" height="16"/>
                                                                             <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
                                                                             <textFieldCell key="cell" lineBreakMode="truncatingTail" sendsActionOnEndEditing="YES" title="Table View Cell" id="zU7-qL-tUG">
                                                                                 <font key="font" usesAppearanceFont="YES"/>
@@ -518,7 +555,7 @@
                                             <autoresizingMask key="autoresizingMask"/>
                                         </scroller>
                                         <tableHeaderView key="headerView" wantsLayer="YES" id="ovj-DA-kcY">
-                                            <rect key="frame" x="0.0" y="0.0" width="518" height="28"/>
+                                            <rect key="frame" x="0.0" y="0.0" width="473" height="28"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                         </tableHeaderView>
                                     </scrollView>
@@ -528,7 +565,7 @@
                     </tabViewItems>
                 </tabView>
             </subviews>
-            <point key="canvasLocation" x="140" y="208"/>
+            <point key="canvasLocation" x="139.5" y="208"/>
         </customView>
         <window title="Configure Alerts" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" visibleAtLaunch="NO" frameAutosaveName="" animationBehavior="default" id="sfA-yR-7tb">
             <windowStyleMask key="styleMask" titled="YES" closable="YES"/>

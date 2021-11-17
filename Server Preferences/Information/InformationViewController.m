@@ -26,6 +26,7 @@
 @property (copy) NSString *cpuCount;
 @property (strong) NSNumber *memoryAsKb;
 @property (copy) NSString *hostname;
+@property (copy) NSString *uptime;
 
 @property (copy) NSString *formattedOSInformation;
 @property (copy) NSString *formattedHardwareInformation;
@@ -59,9 +60,9 @@
         self.document = document;
         self.actions = [[InformationActions alloc] init];
         
-        self.formattedOSInformation = @"Unknown";
-        self.formattedHardwareInformation = @"Unknown";
-        self.formattedRamInformation = @"Unknown";
+        self.formattedOSInformation = @"-";
+        self.formattedHardwareInformation = @"-";
+        self.formattedRamInformation = @"-";
         
         self.editableAlerts = [[InformationAlertsConfiguration alloc] init];
         self.editableRegistration = [[InformationRegistrationConfig alloc] init];
@@ -71,24 +72,24 @@
                                                      name:@"configure"
                                                    object:document];
         
-//        [self.actions fetchSystemInformation:^(NSDictionary *response, NSError *error) {
-//            weakSelf.osVersion = [response objectForKey:@"osVersion"];
-//            weakSelf.hwModel = [response objectForKey:@"hwModel"];
-//            weakSelf.hwArch = [response objectForKey:@"hwArch"];
-//            weakSelf.cpuCount = [response objectForKey:@"cpuCount"];
-//            weakSelf.memoryAsKb = [response objectForKey:@"memoryAsKb"];
-//            weakSelf.hostname = [response objectForKey:@"hostname"];
-//            
-//            
-//            weakSelf.formattedHardwareInformation = [NSString stringWithFormat:@"%@ (%@-Core)",
-//                                                    self.hwModel,
-//                                                    self.cpuCount];
-//            [weakSelf serverSoftwareDescription];
-//            [weakSelf processorDescription];
-//            [weakSelf ramDescription];
-//            
-//            weakSelf.loading = NO;
-//        }];
+        [self.actions fetchSystemInformation:^(NSDictionary *response, NSError *error) {
+            weakSelf.osVersion = [response objectForKey:@"osVersion"];
+            weakSelf.hwModel = [response objectForKey:@"hwModel"];
+            weakSelf.hwArch = [response objectForKey:@"hwArch"];
+            weakSelf.cpuCount = [response objectForKey:@"cpuCount"];
+            weakSelf.memoryAsKb = [response objectForKey:@"memoryAsKb"];
+            weakSelf.hostname = [response objectForKey:@"hostname"];
+            weakSelf.uptime = [response objectForKey:@"uptime"];
+            
+            weakSelf.formattedHardwareInformation = [NSString stringWithFormat:@"%@ (%@-Core)",
+                                                    self.hwModel,
+                                                    self.cpuCount];
+            [weakSelf serverSoftwareDescription];
+            [weakSelf processorDescription];
+            [weakSelf ramDescription];
+            
+            weakSelf.loading = NO;
+        }];
     }
     
     return self;

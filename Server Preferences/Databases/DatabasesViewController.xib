@@ -33,7 +33,7 @@
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="BDa-QY-eB1">
                                         <rect key="frame" x="134" y="572" width="115" height="18"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                                        <buttonCell key="cell" type="check" title="Enable MySQL" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="bMH-hg-CW7">
+                                        <buttonCell key="cell" type="check" title="Enable MySQL" bezelStyle="regularSquare" imagePosition="left" continuous="YES" state="on" inset="2" id="bMH-hg-CW7">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
@@ -53,7 +53,7 @@
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ALV-DA-1Av">
                                         <rect key="frame" x="134" y="539" width="189" height="18"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                                        <buttonCell key="cell" type="check" title="Allow network connections" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="dEc-7Z-yE7">
+                                        <buttonCell key="cell" type="check" title="Allow network connections" bezelStyle="regularSquare" imagePosition="left" continuous="YES" state="on" inset="2" id="dEc-7Z-yE7">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
@@ -172,7 +172,7 @@
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="MIS-3M-rO0">
                                         <rect key="frame" x="134" y="572" width="143" height="18"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                                        <buttonCell key="cell" type="check" title="Enable PostgreSQL" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="4HO-U3-hK5">
+                                        <buttonCell key="cell" type="check" title="Enable PostgreSQL" bezelStyle="regularSquare" imagePosition="left" continuous="YES" state="on" inset="2" id="4HO-U3-hK5">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
@@ -192,7 +192,7 @@
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="qY2-HZ-GGN">
                                         <rect key="frame" x="134" y="539" width="189" height="18"/>
                                         <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMinY="YES"/>
-                                        <buttonCell key="cell" type="check" title="Allow network connections" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="R0e-R2-uOH">
+                                        <buttonCell key="cell" type="check" title="Allow network connections" bezelStyle="regularSquare" imagePosition="left" continuous="YES" state="on" inset="2" id="R0e-R2-uOH">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>

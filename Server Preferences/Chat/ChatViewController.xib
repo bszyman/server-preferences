@@ -102,7 +102,13 @@
                                         <buttonCell key="cell" type="check" title="Enable Message Indexing" bezelStyle="regularSquare" imagePosition="left" state="on" inset="2" id="MjO-sj-gPJ">
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
+                                            <connections>
+                                                <binding destination="-2" name="value" keyPath="self.chatViewModel.enableMessageIndexing" id="8kQ-yy-1dI"/>
+                                            </connections>
                                         </buttonCell>
+                                        <connections>
+                                            <binding destination="foh-3Q-Gwa" name="value" keyPath="values" id="e5i-6r-6M0"/>
+                                        </connections>
                                     </button>
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="m3N-dy-zdn">
                                         <rect key="frame" x="80" y="442" width="212" height="18"/>
@@ -111,6 +117,9 @@
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
+                                        <connections>
+                                            <binding destination="-2" name="value" keyPath="self.chatViewModel.enableRetentionLimits" id="dM3-Hq-5cM"/>
+                                        </connections>
                                     </button>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="UaQ-qF-oMs">
                                         <rect key="frame" x="106" y="417" width="35" height="16"/>
@@ -129,6 +138,9 @@
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
+                                        <connections>
+                                            <binding destination="-2" name="value" keyPath="self.chatViewModel.retentionLimitFrom" id="Xsd-RA-mjj"/>
+                                        </connections>
                                     </textField>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="So0-2o-FWL">
                                         <rect key="frame" x="233" y="417" width="17" height="16"/>
@@ -147,6 +159,9 @@
                                             <color key="textColor" name="controlTextColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
+                                        <connections>
+                                            <binding destination="-2" name="value" keyPath="self.chatViewModel.retentionLimitTo" id="E4B-iP-So0"/>
+                                        </connections>
                                     </textField>
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="CTa-2N-pWi">
                                         <rect key="frame" x="80" y="466" width="212" height="18"/>
@@ -155,6 +170,9 @@
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
+                                        <connections>
+                                            <binding destination="-2" name="value" keyPath="self.chatViewModel.showUserPresence" id="KQK-yn-OoX"/>
+                                        </connections>
                                     </button>
                                 </subviews>
                             </view>
@@ -171,6 +189,9 @@
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
+                                        <connections>
+                                            <binding destination="-2" name="value" keyPath="self.chatViewModel.allowGuestAccess" id="S88-Ry-Lec"/>
+                                        </connections>
                                     </button>
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="u9M-2m-PUC">
                                         <rect key="frame" x="80" y="336" width="134" height="18"/>
@@ -179,6 +200,9 @@
                                             <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
+                                        <connections>
+                                            <binding destination="-2" name="value" keyPath="self.chatViewModel.enhancedPrivacy" id="zcH-dm-LVo"/>
+                                        </connections>
                                     </button>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="fyv-sL-PVE">
                                         <rect key="frame" x="15" y="585" width="344" height="16"/>
@@ -262,6 +286,7 @@
             </subviews>
             <point key="canvasLocation" x="108.5" y="259"/>
         </customView>
+        <userDefaultsController representsSharedInstance="YES" id="foh-3Q-Gwa"/>
     </objects>
     <resources>
         <image name="PlaceholderModuleLargeIcon" width="115" height="115"/>

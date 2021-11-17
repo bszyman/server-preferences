@@ -43,7 +43,7 @@
         
         BFTask *fetchModelInfo = [self fetchHardwareModelUsingSession:session];
         
-        [[[[[[fetchModelInfo continueWithSuccessBlock:^id(BFTask *task) {
+        [[[[[[[fetchModelInfo continueWithSuccessBlock:^id(BFTask *task) {
             NSString *hwModel = (NSString *)task.result;
             [hwInfo setObject:hwModel forKey:@"hwModel"];
             
@@ -72,6 +72,11 @@
         }] continueWithSuccessBlock:^id(BFTask *task) {
             NSString *hostname = (NSString *)task.result;
             [hwInfo setObject:hostname forKey:@"hostname"];
+            
+            return [self fetchUptime:session];
+        }] continueWithBlock:^id(BFTask *task) {
+            NSString *uptime = (NSString *)task.result;
+            [hwInfo setObject:uptime forKey:@"uptime"];
             
             return nil;
         }];
@@ -199,6 +204,31 @@
     }
     
     [taskSource setResult:resultCleaned];
+    return taskSource.task;
+}
+
+- (BFTask *)fetchUptime:(NMSSHSession *)session
+{
+    BFTaskCompletionSource *taskSource = [BFTaskCompletionSource taskCompletionSource];
+    
+    NSString *command = @"uptime";
+    
+    NSError *error = nil;
+    NSString *result = [session.channel execute:command error:&error];
+    NSString *resultCleaned = [result stringByReplacingOccurrencesOfString:@"\n" withString:@""];
+    
+    NSArray *uptimeStrings = [resultCleaned componentsSeparatedByString:@","];
+    NSString *uptimeString = [uptimeStrings firstObject];
+    
+    NSArray *uptimeNumericValues = [uptimeString componentsSeparatedByString:@" up "];
+    NSString *uptimeNumericValue = [uptimeNumericValues objectAtIndex:1];
+    
+    if (error != nil) {
+        [taskSource setError:error];
+        return taskSource.task;
+    }
+    
+    [taskSource setResult:uptimeNumericValue];
     return taskSource.task;
 }
 

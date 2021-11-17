@@ -46,8 +46,8 @@
         self.mysqlPort = [coder decodeObjectForKey:@"mysqlPort"];
         self.mysqlUsername = [coder decodeObjectForKey:@"mysqlUsername"];
 
-        self.enablePgsql = NO;
-        self.enablePgsqlConnections = NO;
+        self.enablePgsql = [coder decodeBoolForKey:@"enablePgsql"];
+        self.enablePgsqlConnections = [coder decodeBoolForKey:@"enablePgsqlConnections"];
         self.pgsqlHost = [coder decodeObjectForKey:@"pgsqlHost"];
         self.pgsqlPort = [coder decodeObjectForKey:@"pgsqlPort"];
         self.pgsqlUsername = [coder decodeObjectForKey:@"pgsqlUsername"];

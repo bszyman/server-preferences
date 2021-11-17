@@ -6,8 +6,15 @@
 //
 
 #import "ChatViewController.h"
+#import "Document.h"
+#import "CombinedServerSettingsModel.h"
+#import "ChatActions.h"
+#import "ChatViewModel.h"
 
 @interface ChatViewController ()
+
+@property (strong) Document *document;
+@property (strong) ChatActions *actions;
 
 @end
 
@@ -15,6 +22,7 @@
 
 - (instancetype)initWithNibName:(NSNibName)nibNameOrNil
                          bundle:(NSBundle *)nibBundleOrNil
+                       document:(Document *)document
 {
     self = [super initWithNibName:nibNameOrNil bundle:nibBundleOrNil];
     
@@ -22,14 +30,41 @@
         self.moduleTitle = @"Chat";
         self.moduleKey = @"chat";
         self.status = 0;
+        
+        self.document = document;
+        self.actions = [[ChatActions alloc] init];
+        
+        [[NSNotificationCenter defaultCenter] addObserver:self
+                                                 selector:@selector(performConfigurationApplication:)
+                                                     name:@"configure"
+                                                   object:document];
     }
     
     return self;
 }
 
+
 - (void)viewDidLoad {
     [super viewDidLoad];
     // Do view setup here.
+}
+
+#pragma mark - Computed Properties
+
+- (ChatViewModel *)chatViewModel
+{
+    return self.document.combinedConfiguration.chat;
+}
+
+- (CertificatesViewModel *)certificatesViewModel
+{
+    return self.document.combinedConfiguration.certificates;
+}
+
+
+- (void)performConfigurationApplication:(NSNotification *)notification
+{
+    
 }
 
 @end

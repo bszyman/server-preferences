@@ -10,6 +10,12 @@
 		A2C4A5FE8C92B4BC1CB233A4 /* libPods-Server Preferences.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B133BF0133ADB65B2B87E963 /* libPods-Server Preferences.a */; };
 		A803362626FAEA0800113610 /* CalendarViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A803362526FAEA0800113610 /* CalendarViewModel.m */; };
 		A803362926FAF8FE00113610 /* CalendarActions.m in Sources */ = {isa = PBXBuildFile; fileRef = A803362826FAF8FE00113610 /* CalendarActions.m */; };
+		A81C1E012740F9AD00922F00 /* ChatActions.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E002740F9AD00922F00 /* ChatActions.m */; };
+		A81C1E052741880E00922F00 /* ChatViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E042741880E00922F00 /* ChatViewModel.m */; };
+		A81C1E0A2742432500922F00 /* CertificatesViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E082742432500922F00 /* CertificatesViewController.m */; };
+		A81C1E0B2742432500922F00 /* CertificatesViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A81C1E092742432500922F00 /* CertificatesViewController.xib */; };
+		A81C1E0F2742466800922F00 /* CertificateModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E0E2742466800922F00 /* CertificateModel.m */; };
+		A81C1E12274247AC00922F00 /* CertificatesViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E11274247AC00922F00 /* CertificatesViewModel.m */; };
 		A89CD0B626E5642400894E7E /* UsersViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0B426E5642400894E7E /* UsersViewController.m */; };
 		A89CD0B726E5642400894E7E /* UsersViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0B526E5642400894E7E /* UsersViewController.xib */; };
 		A89CD0BB26E5642F00894E7E /* GroupsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0B926E5642F00894E7E /* GroupsViewController.m */; };
@@ -69,6 +75,17 @@
 		A803362526FAEA0800113610 /* CalendarViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CalendarViewModel.m; sourceTree = "<group>"; };
 		A803362726FAF8FE00113610 /* CalendarActions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CalendarActions.h; sourceTree = "<group>"; };
 		A803362826FAF8FE00113610 /* CalendarActions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CalendarActions.m; sourceTree = "<group>"; };
+		A81C1DFF2740F9AD00922F00 /* ChatActions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ChatActions.h; sourceTree = "<group>"; };
+		A81C1E002740F9AD00922F00 /* ChatActions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ChatActions.m; sourceTree = "<group>"; };
+		A81C1E032741880E00922F00 /* ChatViewModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ChatViewModel.h; sourceTree = "<group>"; };
+		A81C1E042741880E00922F00 /* ChatViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ChatViewModel.m; sourceTree = "<group>"; };
+		A81C1E072742432500922F00 /* CertificatesViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CertificatesViewController.h; sourceTree = "<group>"; };
+		A81C1E082742432500922F00 /* CertificatesViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CertificatesViewController.m; sourceTree = "<group>"; };
+		A81C1E092742432500922F00 /* CertificatesViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CertificatesViewController.xib; sourceTree = "<group>"; };
+		A81C1E0D2742466800922F00 /* CertificateModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CertificateModel.h; sourceTree = "<group>"; };
+		A81C1E0E2742466800922F00 /* CertificateModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CertificateModel.m; sourceTree = "<group>"; };
+		A81C1E10274247AC00922F00 /* CertificatesViewModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CertificatesViewModel.h; sourceTree = "<group>"; };
+		A81C1E11274247AC00922F00 /* CertificatesViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CertificatesViewModel.m; sourceTree = "<group>"; };
 		A89CD0B326E5642400894E7E /* UsersViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UsersViewController.h; sourceTree = "<group>"; };
 		A89CD0B426E5642400894E7E /* UsersViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = UsersViewController.m; sourceTree = "<group>"; };
 		A89CD0B526E5642400894E7E /* UsersViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = UsersViewController.xib; sourceTree = "<group>"; };
@@ -199,6 +216,37 @@
 			path = Models;
 			sourceTree = "<group>";
 		};
+		A81C1E02274187FC00922F00 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A81C1E032741880E00922F00 /* ChatViewModel.h */,
+				A81C1E042741880E00922F00 /* ChatViewModel.m */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A81C1E062742430800922F00 /* Certificates */ = {
+			isa = PBXGroup;
+			children = (
+				A81C1E0C2742465000922F00 /* Models */,
+				A81C1E072742432500922F00 /* CertificatesViewController.h */,
+				A81C1E082742432500922F00 /* CertificatesViewController.m */,
+				A81C1E092742432500922F00 /* CertificatesViewController.xib */,
+			);
+			path = Certificates;
+			sourceTree = "<group>";
+		};
+		A81C1E0C2742465000922F00 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A81C1E0D2742466800922F00 /* CertificateModel.h */,
+				A81C1E0E2742466800922F00 /* CertificateModel.m */,
+				A81C1E10274247AC00922F00 /* CertificatesViewModel.h */,
+				A81C1E11274247AC00922F00 /* CertificatesViewModel.m */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
 		A89CD0A726E5639B00894E7E /* Users */ = {
 			isa = PBXGroup;
 			children = (
@@ -255,9 +303,12 @@
 		A89CD0AC26E563E700894E7E /* Chat */ = {
 			isa = PBXGroup;
 			children = (
+				A81C1E02274187FC00922F00 /* Models */,
 				A89CD0CC26E5645600894E7E /* ChatViewController.h */,
 				A89CD0CD26E5645600894E7E /* ChatViewController.m */,
 				A89CD0CE26E5645600894E7E /* ChatViewController.xib */,
+				A81C1DFF2740F9AD00922F00 /* ChatActions.h */,
+				A81C1E002740F9AD00922F00 /* ChatActions.m */,
 			);
 			path = Chat;
 			sourceTree = "<group>";
@@ -397,6 +448,7 @@
 		A8D3D15726E4809B00E52E39 /* Server Preferences */ = {
 			isa = PBXGroup;
 			children = (
+				A81C1E062742430800922F00 /* Certificates */,
 				A89CD10226EC86AE00894E7E /* Databases */,
 				A89CD0EF26E564B000894E7E /* Launcher */,
 				A89CD0B226E5640E00894E7E /* Security */,
@@ -515,6 +567,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A81C1E0B2742432500922F00 /* CertificatesViewController.xib in Resources */,
 				A8D3D16226E4809C00E52E39 /* Assets.xcassets in Resources */,
 				A89CD0D526E5645E00894E7E /* MailViewController.xib in Resources */,
 				A89CD0C626E5644400894E7E /* AddressBookViewController.xib in Resources */,
@@ -570,11 +623,13 @@
 				A89CD0F326E564BD00894E7E /* LauncherViewController.m in Sources */,
 				A8F4A55426F06C34007EECF4 /* SecurityActions.m in Sources */,
 				A8D3D15D26E4809B00E52E39 /* Document.m in Sources */,
+				A81C1E12274247AC00922F00 /* CertificatesViewModel.m in Sources */,
 				A89CD0D426E5645E00894E7E /* MailViewController.m in Sources */,
 				A89CD0CA26E5644E00894E7E /* CalendarViewController.m in Sources */,
 				A803362626FAEA0800113610 /* CalendarViewModel.m in Sources */,
 				A89CD0CF26E5645600894E7E /* ChatViewController.m in Sources */,
 				A89CD0FB26E5937C00894E7E /* WebViewModel.m in Sources */,
+				A81C1E052741880E00922F00 /* ChatViewModel.m in Sources */,
 				A89CD0B626E5642400894E7E /* UsersViewController.m in Sources */,
 				A89CD11126EDB8E800894E7E /* DatabasePasswordResetModel.m in Sources */,
 				A89CD10726EC86D000894E7E /* DatabasesViewController.m in Sources */,
@@ -583,6 +638,7 @@
 				A89CD0DE26E5647000894E7E /* VpnViewController.m in Sources */,
 				A8C8A3952737B5A000684FDB /* ServiceListGroupItem.m in Sources */,
 				A8D3D16826E4809C00E52E39 /* main.m in Sources */,
+				A81C1E0F2742466800922F00 /* CertificateModel.m in Sources */,
 				A803362926FAF8FE00113610 /* CalendarActions.m in Sources */,
 				A89CD0D926E5646700894E7E /* WebViewController.m in Sources */,
 				A89CD10126E6D4B900894E7E /* CombinedServerSettingsModel.m in Sources */,
@@ -601,8 +657,10 @@
 				A89CD0C026E5643A00894E7E /* FileSharingViewController.m in Sources */,
 				A8F4A54E26F066AC007EECF4 /* SecurityViewModel.m in Sources */,
 				A89CD0C526E5644400894E7E /* AddressBookViewController.m in Sources */,
+				A81C1E0A2742432500922F00 /* CertificatesViewController.m in Sources */,
 				A89CD0FE26E594C900894E7E /* WebActions.m in Sources */,
 				A8D3D15A26E4809B00E52E39 /* AppDelegate.m in Sources */,
+				A81C1E012740F9AD00922F00 /* ChatActions.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
