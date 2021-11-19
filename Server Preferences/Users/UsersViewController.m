@@ -32,4 +32,10 @@
     // Do view setup here.
 }
 
+- (BOOL)allowsConfiguration
+{
+    return YES;
+}
+
+
 @end

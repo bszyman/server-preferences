@@ -51,10 +51,24 @@
     return self;
 }
 
-- (void)viewDidLoad {
+- (void)viewDidLoad
+{
     [super viewDidLoad];
-    // Do view setup here.
 }
+
+#pragma mark - Computed Properties
+
+- (DatabasesViewModel *)databasesViewModel
+{
+    return self.document.combinedConfiguration.database;
+}
+
+- (BOOL)allowsConfiguration
+{
+    return YES;
+}
+
+#pragma mark - Actions
 
 - (void)performConfigurationApplication:(NSNotification *) notification
 {

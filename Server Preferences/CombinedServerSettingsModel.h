@@ -6,13 +6,14 @@
 //
 
 #import <Foundation/Foundation.h>
-@class  WebViewModel;
+@class WebViewModel;
 @class DatabasesViewModel;
 @class SecurityViewModel;
 @class InformationViewModel;
 @class CalendarViewModel;
 @class ChatViewModel;
 @class CertificatesViewModel;
+@class AddressBookViewModel;
 
 NS_ASSUME_NONNULL_BEGIN
 
@@ -25,6 +26,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (strong) CalendarViewModel *calendar;
 @property (strong) ChatViewModel *chat;
 @property (strong) CertificatesViewModel *certificates;
+@property (strong) AddressBookViewModel *addressBook;
 
 @end
 

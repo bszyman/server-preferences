@@ -27,9 +27,17 @@
     return self;
 }
 
-- (void)viewDidLoad {
+- (void)viewDidLoad
+{
     [super viewDidLoad];
-    // Do view setup here.
 }
+
+#pragma mark - Computed Properties
+
+- (BOOL)allowsConfiguration
+{
+    return YES;
+}
+
 
 @end

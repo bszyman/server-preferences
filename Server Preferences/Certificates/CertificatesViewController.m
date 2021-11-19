@@ -63,6 +63,11 @@
     return self.document.combinedConfiguration.certificates;
 }
 
+- (BOOL)allowsConfiguration
+{
+    return NO;
+}
+
 #pragma mark - Action Methods
 
 - (IBAction)addCertificate:(id)sender

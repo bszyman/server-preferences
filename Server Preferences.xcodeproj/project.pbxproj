@@ -16,6 +16,8 @@
 		A81C1E0B2742432500922F00 /* CertificatesViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A81C1E092742432500922F00 /* CertificatesViewController.xib */; };
 		A81C1E0F2742466800922F00 /* CertificateModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E0E2742466800922F00 /* CertificateModel.m */; };
 		A81C1E12274247AC00922F00 /* CertificatesViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E11274247AC00922F00 /* CertificatesViewModel.m */; };
+		A81C1E1527478D6E00922F00 /* AddressBookActions.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E1427478D6E00922F00 /* AddressBookActions.m */; };
+		A81C1E1927478DA800922F00 /* AddressBookViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E1827478DA700922F00 /* AddressBookViewModel.m */; };
 		A89CD0B626E5642400894E7E /* UsersViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0B426E5642400894E7E /* UsersViewController.m */; };
 		A89CD0B726E5642400894E7E /* UsersViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0B526E5642400894E7E /* UsersViewController.xib */; };
 		A89CD0BB26E5642F00894E7E /* GroupsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0B926E5642F00894E7E /* GroupsViewController.m */; };
@@ -86,6 +88,10 @@
 		A81C1E0E2742466800922F00 /* CertificateModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CertificateModel.m; sourceTree = "<group>"; };
 		A81C1E10274247AC00922F00 /* CertificatesViewModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CertificatesViewModel.h; sourceTree = "<group>"; };
 		A81C1E11274247AC00922F00 /* CertificatesViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CertificatesViewModel.m; sourceTree = "<group>"; };
+		A81C1E1327478D6E00922F00 /* AddressBookActions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AddressBookActions.h; sourceTree = "<group>"; };
+		A81C1E1427478D6E00922F00 /* AddressBookActions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AddressBookActions.m; sourceTree = "<group>"; };
+		A81C1E1727478DA700922F00 /* AddressBookViewModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AddressBookViewModel.h; sourceTree = "<group>"; };
+		A81C1E1827478DA700922F00 /* AddressBookViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AddressBookViewModel.m; sourceTree = "<group>"; };
 		A89CD0B326E5642400894E7E /* UsersViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UsersViewController.h; sourceTree = "<group>"; };
 		A89CD0B426E5642400894E7E /* UsersViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = UsersViewController.m; sourceTree = "<group>"; };
 		A89CD0B526E5642400894E7E /* UsersViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = UsersViewController.xib; sourceTree = "<group>"; };
@@ -247,6 +253,15 @@
 			path = Models;
 			sourceTree = "<group>";
 		};
+		A81C1E1627478D9C00922F00 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A81C1E1727478DA700922F00 /* AddressBookViewModel.h */,
+				A81C1E1827478DA700922F00 /* AddressBookViewModel.m */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
 		A89CD0A726E5639B00894E7E /* Users */ = {
 			isa = PBXGroup;
 			children = (
@@ -280,9 +295,12 @@
 		A89CD0AA26E563C900894E7E /* AddressBook */ = {
 			isa = PBXGroup;
 			children = (
+				A81C1E1627478D9C00922F00 /* Models */,
 				A89CD0C226E5644400894E7E /* AddressBookViewController.h */,
 				A89CD0C326E5644400894E7E /* AddressBookViewController.m */,
 				A89CD0C426E5644400894E7E /* AddressBookViewController.xib */,
+				A81C1E1327478D6E00922F00 /* AddressBookActions.h */,
+				A81C1E1427478D6E00922F00 /* AddressBookActions.m */,
 			);
 			path = AddressBook;
 			sourceTree = "<group>";
@@ -647,6 +665,7 @@
 				A8F4A55E26F63BAA007EECF4 /* InformationAlertsConfiguration.m in Sources */,
 				A89CD10E26EC86FD00894E7E /* DatabasesActions.m in Sources */,
 				A8F4A55826F2FC48007EECF4 /* InformationViewModel.m in Sources */,
+				A81C1E1527478D6E00922F00 /* AddressBookActions.m in Sources */,
 				A8F4A55126F067A9007EECF4 /* SecurityService.m in Sources */,
 				A8C8A3922737973A00684FDB /* ServiceListDelegate.m in Sources */,
 				A89CD0ED26E5648E00894E7E /* SecurityViewController.m in Sources */,
@@ -658,6 +677,7 @@
 				A8F4A54E26F066AC007EECF4 /* SecurityViewModel.m in Sources */,
 				A89CD0C526E5644400894E7E /* AddressBookViewController.m in Sources */,
 				A81C1E0A2742432500922F00 /* CertificatesViewController.m in Sources */,
+				A81C1E1927478DA800922F00 /* AddressBookViewModel.m in Sources */,
 				A89CD0FE26E594C900894E7E /* WebActions.m in Sources */,
 				A8D3D15A26E4809B00E52E39 /* AppDelegate.m in Sources */,
 				A81C1E012740F9AD00922F00 /* ChatActions.m in Sources */,

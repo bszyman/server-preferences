@@ -32,4 +32,11 @@
     // Do view setup here.
 }
 
+#pragma mark - Computed Properties
+
+- (BOOL)allowsConfiguration
+{
+    return YES;
+}
+
 @end

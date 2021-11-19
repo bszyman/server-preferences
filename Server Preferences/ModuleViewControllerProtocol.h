@@ -10,6 +10,7 @@
 
 @protocol ModuleViewController <NSObject>
 
+- (BOOL)allowsConfiguration;
 - (void)performConfigurationApplication:(NSNotification *) notification;
 
 @end

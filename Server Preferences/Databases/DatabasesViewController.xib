@@ -38,7 +38,7 @@
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
                                         <connections>
-                                            <binding destination="-2" name="value" keyPath="self.document.combinedConfiguration.database.enableMysql" id="8SN-bE-U9g"/>
+                                            <binding destination="-2" name="value" keyPath="self.databasesViewModel.enableMysql" id="hCo-GK-3aE"/>
                                         </connections>
                                     </button>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="N4f-Hh-9PP">
@@ -58,7 +58,7 @@
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
                                         <connections>
-                                            <binding destination="-2" name="value" keyPath="self.document.combinedConfiguration.database.enableMysqlConnections" id="V6O-Uj-ugM"/>
+                                            <binding destination="-2" name="value" keyPath="self.databasesViewModel.enableMysqlConnections" id="0Oi-II-wpE"/>
                                         </connections>
                                     </button>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="RQw-Fe-11x">
@@ -177,7 +177,7 @@
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
                                         <connections>
-                                            <binding destination="-2" name="value" keyPath="self.document.combinedConfiguration.database.enablePgsql" id="iQN-0c-NQZ"/>
+                                            <binding destination="-2" name="value" keyPath="self.databasesViewModel.enablePgsql" id="LgL-5y-HN7"/>
                                         </connections>
                                     </button>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="5DL-Dm-tUm">
@@ -197,7 +197,7 @@
                                             <font key="font" metaFont="system"/>
                                         </buttonCell>
                                         <connections>
-                                            <binding destination="-2" name="value" keyPath="self.document.combinedConfiguration.database.enablePgsqlConnections" id="1GC-rP-TsE"/>
+                                            <binding destination="-2" name="value" keyPath="self.databasesViewModel.enablePgsqlConnections" id="n6A-Uc-Tfy"/>
                                         </connections>
                                     </button>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ZTL-bQ-UhP">
@@ -330,7 +330,7 @@
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="196" y="239" width="480" height="133"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1175"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1415"/>
             <view key="contentView" id="wE0-uX-mvx">
                 <rect key="frame" x="0.0" y="0.0" width="480" height="133"/>
                 <autoresizingMask key="autoresizingMask"/>
@@ -422,7 +422,7 @@ Gw
             <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES"/>
             <windowPositionMask key="initialPositionMask" leftStrut="YES" rightStrut="YES" topStrut="YES" bottomStrut="YES"/>
             <rect key="contentRect" x="196" y="239" width="480" height="98"/>
-            <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1175"/>
+            <rect key="screenRect" x="0.0" y="0.0" width="2560" height="1415"/>
             <view key="contentView" id="AAU-Ux-dnP">
                 <rect key="frame" x="0.0" y="0.0" width="480" height="98"/>
                 <autoresizingMask key="autoresizingMask"/>

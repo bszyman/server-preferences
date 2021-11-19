@@ -86,6 +86,14 @@
                                                 </items>
                                             </menu>
                                         </popUpButtonCell>
+                                        <connections>
+                                            <binding destination="G81-1b-HeZ" name="content" keyPath="arrangedObjects.domainName" id="hHm-Yr-Yvv">
+                                                <dictionary key="options">
+                                                    <bool key="NSInsertsNullPlaceholder" value="YES"/>
+                                                </dictionary>
+                                            </binding>
+                                            <binding destination="-2" name="selectedValue" keyPath="self.chatViewModel.webClientAddress" previousBinding="hHm-Yr-Yvv" id="fcq-Qm-GgG"/>
+                                        </connections>
                                     </popUpButton>
                                     <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="jNI-np-13d">
                                         <rect key="frame" x="15" y="513" width="344" height="16"/>
@@ -107,7 +115,7 @@
                                             </connections>
                                         </buttonCell>
                                         <connections>
-                                            <binding destination="foh-3Q-Gwa" name="value" keyPath="values" id="e5i-6r-6M0"/>
+                                            <binding destination="-2" name="value" keyPath="self.chatViewModel.enableMessageIndexing" id="45M-Ut-YdH"/>
                                         </connections>
                                     </button>
                                     <button verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="m3N-dy-zdn">
@@ -129,6 +137,9 @@
                                             <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
+                                        <connections>
+                                            <binding destination="-2" name="enabled" keyPath="self.chatViewModel.enableRetentionLimits" id="aNW-0B-mIo"/>
+                                        </connections>
                                     </textField>
                                     <textField verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="mNU-lx-5gh">
                                         <rect key="frame" x="147" y="414" width="80" height="21"/>
@@ -139,6 +150,7 @@
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                         <connections>
+                                            <binding destination="-2" name="enabled" keyPath="self.chatViewModel.enableRetentionLimits" id="bOz-Sc-x5u"/>
                                             <binding destination="-2" name="value" keyPath="self.chatViewModel.retentionLimitFrom" id="Xsd-RA-mjj"/>
                                         </connections>
                                     </textField>
@@ -150,6 +162,9 @@
                                             <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
+                                        <connections>
+                                            <binding destination="-2" name="enabled" keyPath="self.chatViewModel.enableRetentionLimits" id="t27-Av-cmE"/>
+                                        </connections>
                                     </textField>
                                     <textField verticalHuggingPriority="750" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="eWC-Yp-4at">
                                         <rect key="frame" x="256" y="414" width="80" height="21"/>
@@ -160,6 +175,7 @@
                                             <color key="backgroundColor" name="textBackgroundColor" catalog="System" colorSpace="catalog"/>
                                         </textFieldCell>
                                         <connections>
+                                            <binding destination="-2" name="enabled" keyPath="self.chatViewModel.enableRetentionLimits" id="Wtw-AY-5Yv"/>
                                             <binding destination="-2" name="value" keyPath="self.chatViewModel.retentionLimitTo" id="E4B-iP-So0"/>
                                         </connections>
                                     </textField>
@@ -282,10 +298,22 @@
                 <switch horizontalHuggingPriority="750" verticalHuggingPriority="750" fixedFrame="YES" baseWritingDirection="leftToRight" alignment="left" translatesAutoresizingMaskIntoConstraints="NO" id="Ewf-iZ-A6f">
                     <rect key="frame" x="495" y="708" width="42" height="25"/>
                     <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMinY="YES"/>
+                    <connections>
+                        <binding destination="-2" name="value" keyPath="self.chatViewModel.serviceEnabled" id="uTK-t5-xg6"/>
+                    </connections>
                 </switch>
             </subviews>
             <point key="canvasLocation" x="108.5" y="259"/>
         </customView>
+        <arrayController objectClassName="CertificateModel" editable="NO" selectsInsertedObjects="NO" avoidsEmptySelection="NO" id="G81-1b-HeZ" userLabel="Certificates">
+            <declaredKeys>
+                <string>domainName</string>
+            </declaredKeys>
+            <classReference key="objectClass" className="CertificateModel"/>
+            <connections>
+                <binding destination="-2" name="contentArray" keyPath="self.certificatesViewModel.certificates" id="w8s-4d-5ba"/>
+            </connections>
+        </arrayController>
         <userDefaultsController representsSharedInstance="YES" id="foh-3Q-Gwa"/>
     </objects>
     <resources>

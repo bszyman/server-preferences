@@ -6,11 +6,12 @@
 //
 
 #import <Cocoa/Cocoa.h>
+#import "../ModuleViewControllerProtocol.h"
 @class Document;
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface ChatViewController : NSViewController
+@interface ChatViewController : NSViewController <ModuleViewController>
 
 @property (copy) NSString *moduleTitle;
 @property (copy) NSString *moduleKey;

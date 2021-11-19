@@ -11,8 +11,9 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface WebViewModel : NSObject <NSCoding, NSSecureCoding>
 
+@property (assign) BOOL serviceEnabled;
+
 @property (strong) NSString *name;
-@property (assign) BOOL active;
 @property (strong) NSString *icon;
 @property (strong) NSString *largeIcon;
 

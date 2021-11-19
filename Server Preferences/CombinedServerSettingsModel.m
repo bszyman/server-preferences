@@ -13,6 +13,7 @@
 #import "Calendar/Models/CalendarViewModel.h"
 #import "Chat/Models/ChatViewModel.h"
 #import "Certificates/Models/CertificatesViewModel.h"
+#import "AddressBook/Models/AddressBookViewModel.h"
 
 @implementation CombinedServerSettingsModel
 
@@ -33,6 +34,7 @@
         self.calendar = [[CalendarViewModel alloc] init];
         self.chat = [[ChatViewModel alloc] init];
         self.certificates = [[CertificatesViewModel alloc] init];
+        self.addressBook = [[AddressBookViewModel alloc] init];
     }
     
     return self;
@@ -107,13 +109,25 @@
         }
             
         if ([coder containsValueForKey:@"certificates"]) {
-            self.certificates = [coder decodeObjectOfClass:[CertificatesViewModel class] forKey:@"certificates"];
+            self.certificates = [coder decodeObjectOfClass:[CertificatesViewModel class]
+                                                    forKey:@"certificates"];
             
             if (self.certificates == nil) {
                 self.certificates = [[CertificatesViewModel alloc] init];
             }
         } else {
             self.certificates = [[CertificatesViewModel alloc] init];
+        }
+        
+        if ([coder containsValueForKey:@"addressBook"]) {
+            self.addressBook = [coder decodeObjectOfClass:[AddressBookViewModel class]
+                                                   forKey:@"addressBook"];
+            
+            if (self.addressBook == nil) {
+                self.addressBook = [[AddressBookViewModel alloc] init];
+            }
+        } else {
+            self.addressBook = [[AddressBookViewModel alloc] init];
         }
     }
     
@@ -129,6 +143,7 @@
     [coder encodeObject:self.calendar forKey:@"calendar"];
     [coder encodeObject:self.chat forKey:@"chat"];
     [coder encodeObject:self.certificates forKey:@"certificates"];
+    [coder encodeObject:self.addressBook forKey:@"addressBook"];
 }
 
 @end

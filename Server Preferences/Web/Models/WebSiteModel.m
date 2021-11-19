@@ -14,8 +14,9 @@
     self = [super init];
     
     if (self) {
-        self.domainName = @"";
+        self.domainName = @"www.website.com";
         self.ipAddress = @"";
+        self.certificate = @"";
         self.port = 80;
         self.siteFilesPath = @"";
         self.permissions = @"";
@@ -37,6 +38,7 @@
     if (self) {
         self.domainName = [coder decodeObjectForKey:@"domainName"];
         self.ipAddress = [coder decodeObjectForKey:@"ipAddress"];
+        self.certificate = [coder decodeObjectForKey:@"certificate"];
         self.port = [coder decodeIntegerForKey:@"port"];
         self.siteFilesPath = [coder decodeObjectForKey:@"siteFilesPath"];
         self.permissions = [coder decodeObjectForKey:@"permissions"];
@@ -50,10 +52,17 @@
 {
     [coder encodeObject:self.domainName forKey:@"domainName"];
     [coder encodeObject:self.ipAddress forKey:@"ipAddress"];
+    [coder encodeObject:self.certificate forKey:@"certificate"];
     [coder encodeInteger:self.port forKey:@"port"];
     [coder encodeObject:self.siteFilesPath forKey:@"siteFilesPath"];
     [coder encodeObject:self.permissions forKey:@"permissions"];
     [coder encodeBool:self.enabled forKey:@"enabled"];
 }
+
+- (NSString *)autoPath
+{
+    return [NSString stringWithFormat:@"/usr/local/www/apache24/%@", self.domainName];
+}
+
 
 @end

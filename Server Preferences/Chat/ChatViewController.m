@@ -44,9 +44,9 @@
 }
 
 
-- (void)viewDidLoad {
+- (void)viewDidLoad
+{
     [super viewDidLoad];
-    // Do view setup here.
 }
 
 #pragma mark - Computed Properties
@@ -61,6 +61,12 @@
     return self.document.combinedConfiguration.certificates;
 }
 
+- (BOOL)allowsConfiguration
+{
+    return YES;
+}
+
+#pragma mark - Actions
 
 - (void)performConfigurationApplication:(NSNotification *)notification
 {

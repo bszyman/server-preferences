@@ -13,10 +13,13 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (strong) NSString *domainName;
 @property (strong) NSString *ipAddress;
+@property (strong) NSString *certificate;
 @property (assign) NSInteger port;
 @property (strong) NSString *siteFilesPath;
 @property (strong) NSString *permissions;
 @property (assign) BOOL enabled;
+
+- (NSString *)autoPath;
 
 @end
 

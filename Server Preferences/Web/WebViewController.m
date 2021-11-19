@@ -24,8 +24,6 @@
 @property (strong) WebSiteModel *editingWebsite;
 
 @property (weak) IBOutlet NSWindow *addWebsiteWindow;
-@property (weak) IBOutlet NSWindow *unknownIpAddressWindow;
-@property (weak) IBOutlet NSWindow *addWebsiteAdvancedWindow;
 @property (weak) IBOutlet NSWindow *confirmDeleteWindow;
 @property (weak) IBOutlet NSWindow *editWebsiteWindow;
 
@@ -57,10 +55,10 @@
                                                      name:@"configure"
                                                    object:document];
         
-//        [self.actions fetchListOfIPAddressesUsingCompletionHandler:^(NSMutableArray *response, NSError *error) {
-//            self.ipAddressList = response;
-//            weakSelf.loading = NO;
-//        }];
+        [self.actions fetchListOfIPAddressesUsingCompletionHandler:^(NSMutableArray *response, NSError *error) {
+            self.ipAddressList = response;
+            weakSelf.loading = NO;
+        }];
         
         // Enables Auto-Save Functionality
 //        [self addObserver:self
@@ -88,10 +86,29 @@
     return self;
 }
 
-- (void)viewDidLoad {
+- (void)viewDidLoad
+{
     [super viewDidLoad];
-    // Do view setup here.
 }
+
+#pragma mark - Computed Properties
+
+- (WebViewModel *)websiteViewModel
+{
+    return self.document.combinedConfiguration.web;
+}
+
+- (CertificatesViewModel *)certificatesViewModel
+{
+    return self.document.combinedConfiguration.certificates;
+}
+
+- (BOOL)allowsConfiguration
+{
+    return YES;
+}
+
+#pragma mark - Actions
 
 - (void)observeValueForKeyPath:(NSString *)keyPath
                       ofObject:(id)object
@@ -135,11 +152,10 @@
         
         [[[self.document documentWindow] window] beginSheet:self.addWebsiteWindow
                                           completionHandler:^(NSModalResponse responseCode) {
-            NSLog(@"complete");
             if (responseCode == NSModalResponseOK) {
-                self.editingWebsite.siteFilesPath = [NSString stringWithFormat:@"/usr/local/www/apache24/%@", self.editingWebsite.domainName];
-                
+                self.editingWebsite.siteFilesPath = [self.editingWebsite autoPath];
                 [self.websites addObject:self.editingWebsite];
+                [self.document saveDocument:self];
             }
         }];
     }
@@ -157,24 +173,6 @@
                                            returnCode:NSModalResponseOK];
 }
 
-// Manual Set Up Promt Actions
-
-- (IBAction)addWebsiteManuallyOption:(NSButton *)sender
-{
-    [[[self.document documentWindow] window] endSheet:self.unknownIpAddressWindow
-                                           returnCode:NSModalResponseOK];
-    
-    [self showWebsiteEditingWindow:sender];
-}
-
-- (IBAction)changeDomainNameOption:(NSButton *)sender
-{
-    [[[self.document documentWindow] window] endSheet:self.unknownIpAddressWindow
-                                           returnCode:NSModalResponseOK];
-    
-    [self showAddWebsiteWindow:sender];
-}
-
 // Edit Website
 
 - (IBAction)showWebsiteEditingWindow:(NSButton *)sender
@@ -185,7 +183,7 @@
     if (self.editWebsiteWindow) {
         [[[self.document documentWindow] window]beginSheet:self.editWebsiteWindow
                                          completionHandler:^(NSModalResponse responseCode) {
-            NSLog(@"complete");
+            [self.document saveDocument:self];
         }];
     }
 }
@@ -210,7 +208,9 @@
         [[[self.document documentWindow] window] beginSheet:self.confirmDeleteWindow
                                           completionHandler:^(NSModalResponse responseCode) {
             if (responseCode == NSModalResponseOK) {
-                [self.websites remove:nil];
+                NSIndexSet *indexes = [self.websites selectionIndexes];
+                [self.websites removeSelectionIndexes:indexes];
+                [self.document saveDocument:self];
             }
         }];
     }

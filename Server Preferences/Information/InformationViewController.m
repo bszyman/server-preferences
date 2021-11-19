@@ -96,9 +96,14 @@
 }
 
 
-- (void)viewDidLoad {
+- (void)viewDidLoad
+{
     [super viewDidLoad];
-    // Do view setup here.
+}
+
+- (BOOL)allowsConfiguration
+{
+    return NO;
 }
 
 - (void)performConfigurationApplication:(NSNotification *) notification

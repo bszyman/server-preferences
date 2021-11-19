@@ -14,6 +14,7 @@
     self = [super init];
     
     if (self) {
+        self.serviceEnabled = NO;
         self.webClientAddress = @"";
         self.enableMessageIndexing = NO;
         self.showUserPresence = NO;
@@ -38,6 +39,7 @@
     self = [super init];
     
     if (self) {
+        self.serviceEnabled = [coder decodeBoolForKey:@"serviceEnabled"];
         self.webClientAddress = [coder decodeObjectForKey:@"webClientAddress"];
         self.enableMessageIndexing = [coder decodeBoolForKey:@"enableMessageIndexing"];
         self.showUserPresence = [coder decodeBoolForKey:@"showUserPresence"];
@@ -55,16 +57,26 @@
 
 - (void)encodeWithCoder:(NSCoder *)coder
 {
-    [coder encodeObject:self.webClientAddress forKey:@"webClientAddress"];
-    [coder encodeBool:self.enableMessageIndexing forKey:@"enableMessageIndexing"];
-    [coder encodeBool:self.showUserPresence forKey:@"showUserPresence"];
-    [coder encodeBool:self.enableRetentionLimits forKey:@"enableRetentionLimits"];
+    [coder encodeBool:self.serviceEnabled
+               forKey:@"serviceEnabled"];
+    [coder encodeObject:self.webClientAddress
+                 forKey:@"webClientAddress"];
+    [coder encodeBool:self.enableMessageIndexing
+               forKey:@"enableMessageIndexing"];
+    [coder encodeBool:self.showUserPresence
+               forKey:@"showUserPresence"];
+    [coder encodeBool:self.enableRetentionLimits
+               forKey:@"enableRetentionLimits"];
     
-    [coder encodeObject:self.retentionLimitFrom forKey:@"retentionLimitFrom"];
-    [coder encodeObject:self.retentionLimitTo forKey:@"retentionLimitTo"];
+    [coder encodeObject:self.retentionLimitFrom
+                 forKey:@"retentionLimitFrom"];
+    [coder encodeObject:self.retentionLimitTo
+                 forKey:@"retentionLimitTo"];
     
-    [coder encodeBool:self.allowGuestAccess forKey:@"allowGuestAccess"];
-    [coder encodeBool:self.enhancedPrivacy forKey:@"enhancedPrivacy"];
+    [coder encodeBool:self.allowGuestAccess
+               forKey:@"allowGuestAccess"];
+    [coder encodeBool:self.enhancedPrivacy
+               forKey:@"enhancedPrivacy"];
 }
 
 

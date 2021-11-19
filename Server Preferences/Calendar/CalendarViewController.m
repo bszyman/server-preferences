@@ -6,9 +6,9 @@
 //
 
 #import "CalendarViewController.h"
-#import "Models/CalendarViewModel.h"
 #import "Document.h"
 #import "CombinedServerSettingsModel.h"
+#import "Models/CalendarViewModel.h"
 
 @interface CalendarViewController ()
 
@@ -46,6 +46,26 @@
     [super viewDidLoad];
     // Do view setup here.
 }
+
+#pragma mark - Computed Properties
+
+- (CalendarViewModel *)calendarViewModel
+{
+    return self.document.combinedConfiguration.calendar;
+}
+
+- (CertificatesViewModel *)certificatesViewModel
+{
+    return self.document.combinedConfiguration.certificates;
+}
+
+- (BOOL)allowsConfiguration
+{
+    return YES;
+}
+
+
+#pragma mark - Actions
 
 - (void)performConfigurationApplication:(NSNotification *) notification
 {

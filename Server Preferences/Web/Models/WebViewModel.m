@@ -16,7 +16,7 @@
     
     if (self) {
         self.name = @"Web Server";
-        self.active = NO;
+        self.serviceEnabled = NO;
         self.icon = @"";
         self.largeIcon = @"";
 
@@ -42,7 +42,7 @@
     self = [super init];
     
     if (self) {
-        self.active = [coder decodeBoolForKey:@"active"];
+        self.serviceEnabled = [coder decodeBoolForKey:@"serviceEnabled"];
         self.serverHomePage = [coder decodeObjectForKey:@"serverHomepage"];
         self.enableWikis = [coder decodeBoolForKey:@"enableWikis"];
         self.enableCalendar = [coder decodeBoolForKey:@"enableCalendar"];
@@ -59,7 +59,7 @@
 
 - (void)encodeWithCoder:(NSCoder *)coder
 {
-    [coder encodeBool:self.active forKey:@"active"];
+    [coder encodeBool:self.serviceEnabled forKey:@"serviceEnabled"];
     [coder encodeObject:self.serverHomePage forKey:@"serverHomepage"];
     [coder encodeBool:self.enableWikis forKey:@"enableWikis"];
     [coder encodeBool:self.enableCalendar forKey:@"enableCalendar"];

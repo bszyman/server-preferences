@@ -11,6 +11,8 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface ChatViewModel : NSObject <NSCoding, NSSecureCoding>
 
+@property (assign) BOOL serviceEnabled;
+
 @property (copy) NSString *webClientAddress;
 @property (assign) BOOL enableMessageIndexing;
 @property (assign) BOOL showUserPresence;

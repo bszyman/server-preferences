@@ -106,38 +106,47 @@
         ]];
 
         // Services
-        self.addressBookViewController = [[AddressBookViewController alloc] initWithNibName:@"AddressBookViewController"
-                                                                                     bundle:NSBundle.mainBundle];
+        self.addressBookViewController = [[AddressBookViewController alloc]
+                                          initWithNibName:@"AddressBookViewController"
+                                          bundle:NSBundle.mainBundle
+                                          document:self];
 
-        self.calendarViewController = [[CalendarViewController alloc] initWithNibName:@"CalendarViewController"
-                                                                               bundle:NSBundle.mainBundle
-                                                                             document:self];
+        self.calendarViewController = [[CalendarViewController alloc]
+                                       initWithNibName:@"CalendarViewController"
+                                       bundle:NSBundle.mainBundle
+                                       document:self];
 
-        self.chatViewController = [[ChatViewController alloc] initWithNibName:@"ChatViewController"
-                                                                       bundle:NSBundle.mainBundle
-                                                                     document:self];
+        self.chatViewController = [[ChatViewController alloc]
+                                   initWithNibName:@"ChatViewController"
+                                   bundle:NSBundle.mainBundle
+                                   document:self];
 
-        self.fileSharingViewController = [[FileSharingViewController alloc] initWithNibName:@"FileSharingViewController"
-                                                                                     bundle:NSBundle.mainBundle];
+        self.fileSharingViewController = [[FileSharingViewController alloc]
+                                          initWithNibName:@"FileSharingViewController"
+                                          bundle:NSBundle.mainBundle];
 
-        self.mailViewController = [[MailViewController alloc] initWithNibName:@"MailViewController"
-                                                                       bundle:NSBundle.mainBundle];
+        self.mailViewController = [[MailViewController alloc]
+                                   initWithNibName:@"MailViewController"
+                                   bundle:NSBundle.mainBundle];
 
         self.webViewController = [[WebViewController alloc]
                                   initWithNibName:@"WebViewController"
                                   bundle:NSBundle.mainBundle
                                   document:self];
 
-        self.vpnViewController = [[VpnViewController alloc] initWithNibName:@"VpnViewController"
-                                                                     bundle:NSBundle.mainBundle];
+        self.vpnViewController = [[VpnViewController alloc]
+                                  initWithNibName:@"VpnViewController"
+                                  bundle:NSBundle.mainBundle];
 
-        self.securityViewController = [[SecurityViewController alloc] initWithNibName:@"SecurityViewController"
-                                                                               bundle:NSBundle.mainBundle
-                                                                             document:self];
+        self.securityViewController = [[SecurityViewController alloc]
+                                       initWithNibName:@"SecurityViewController"
+                                       bundle:NSBundle.mainBundle
+                                       document:self];
 
-        self.databaseViewController = [[DatabasesViewController alloc] initWithNibName:@"DatabasesViewController"
-                                                                                bundle:NSBundle.mainBundle
-                                                                              document:self];
+        self.databaseViewController = [[DatabasesViewController alloc]
+                                       initWithNibName:@"DatabasesViewController"
+                                       bundle:NSBundle.mainBundle
+                                       document:self];
 
         ServiceListGroupItem *servicesItem = [[ServiceListGroupItem alloc] init];
         servicesItem.moduleTitle = @"Services";
@@ -457,7 +466,11 @@
 - (void)swapToAddressBookView
 {
     if (self.addressBookViewController == nil) {
-        AddressBookViewController *vc = [[AddressBookViewController alloc] initWithNibName:@"AddressBookViewController" bundle:NSBundle.mainBundle];
+        AddressBookViewController *vc = [[AddressBookViewController alloc]
+                                         initWithNibName:@"AddressBookViewController"
+                                         bundle:NSBundle.mainBundle
+                                         document:self
+        ];
         
         [self setAddressBookViewController:vc];
     }
@@ -521,7 +534,9 @@
 - (void)swapToWebView
 {
     if (self.webViewController == nil) {
-        WebViewController *vc = [[WebViewController alloc] initWithNibName:@"WebViewController" bundle:NSBundle.mainBundle document:self];
+        WebViewController *vc = [[WebViewController alloc] initWithNibName:@"WebViewController"
+                                                                    bundle:NSBundle.mainBundle
+                                                                  document:self];
         
         [self setWebViewController:vc];
     }
