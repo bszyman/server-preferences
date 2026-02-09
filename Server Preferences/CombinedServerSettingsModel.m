@@ -58,7 +58,7 @@
         if ([coder containsValueForKey:@"database"]) {
             self.database = [coder decodeObjectOfClass:[DatabasesViewModel class] forKey:@"database"];
             
-            if (self.database) {
+            if (self.database == nil) {
                 self.database = [[DatabasesViewModel alloc] init];
             }
         } else {

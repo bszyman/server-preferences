@@ -3,11 +3,10 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A2C4A5FE8C92B4BC1CB233A4 /* libPods-Server Preferences.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B133BF0133ADB65B2B87E963 /* libPods-Server Preferences.a */; };
 		A803362626FAEA0800113610 /* CalendarViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A803362526FAEA0800113610 /* CalendarViewModel.m */; };
 		A803362926FAF8FE00113610 /* CalendarActions.m in Sources */ = {isa = PBXBuildFile; fileRef = A803362826FAF8FE00113610 /* CalendarActions.m */; };
 		A81C1E012740F9AD00922F00 /* ChatActions.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E002740F9AD00922F00 /* ChatActions.m */; };
@@ -18,6 +17,7 @@
 		A81C1E12274247AC00922F00 /* CertificatesViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E11274247AC00922F00 /* CertificatesViewModel.m */; };
 		A81C1E1527478D6E00922F00 /* AddressBookActions.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E1427478D6E00922F00 /* AddressBookActions.m */; };
 		A81C1E1927478DA800922F00 /* AddressBookViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A81C1E1827478DA700922F00 /* AddressBookViewModel.m */; };
+		A849BE86274F756D001F51C2 /* VolumeModel.m in Sources */ = {isa = PBXBuildFile; fileRef = A849BE85274F756D001F51C2 /* VolumeModel.m */; };
 		A89CD0B626E5642400894E7E /* UsersViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0B426E5642400894E7E /* UsersViewController.m */; };
 		A89CD0B726E5642400894E7E /* UsersViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = A89CD0B526E5642400894E7E /* UsersViewController.xib */; };
 		A89CD0BB26E5642F00894E7E /* GroupsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A89CD0B926E5642F00894E7E /* GroupsViewController.m */; };
@@ -72,7 +72,6 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		94C85D1DF2685D6074B4DEE2 /* Pods-Server Preferences.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Server Preferences.release.xcconfig"; path = "Target Support Files/Pods-Server Preferences/Pods-Server Preferences.release.xcconfig"; sourceTree = "<group>"; };
 		A803362426FAEA0800113610 /* CalendarViewModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CalendarViewModel.h; sourceTree = "<group>"; };
 		A803362526FAEA0800113610 /* CalendarViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CalendarViewModel.m; sourceTree = "<group>"; };
 		A803362726FAF8FE00113610 /* CalendarActions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CalendarActions.h; sourceTree = "<group>"; };
@@ -92,6 +91,8 @@
 		A81C1E1427478D6E00922F00 /* AddressBookActions.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AddressBookActions.m; sourceTree = "<group>"; };
 		A81C1E1727478DA700922F00 /* AddressBookViewModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AddressBookViewModel.h; sourceTree = "<group>"; };
 		A81C1E1827478DA700922F00 /* AddressBookViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AddressBookViewModel.m; sourceTree = "<group>"; };
+		A849BE84274F756D001F51C2 /* VolumeModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = VolumeModel.h; sourceTree = "<group>"; };
+		A849BE85274F756D001F51C2 /* VolumeModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = VolumeModel.m; sourceTree = "<group>"; };
 		A89CD0B326E5642400894E7E /* UsersViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UsersViewController.h; sourceTree = "<group>"; };
 		A89CD0B426E5642400894E7E /* UsersViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = UsersViewController.m; sourceTree = "<group>"; };
 		A89CD0B526E5642400894E7E /* UsersViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = UsersViewController.xib; sourceTree = "<group>"; };
@@ -180,8 +181,6 @@
 		A8F4A55D26F63BAA007EECF4 /* InformationAlertsConfiguration.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = InformationAlertsConfiguration.m; sourceTree = "<group>"; };
 		A8F4A55F26F65FB9007EECF4 /* InformationRegistrationConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = InformationRegistrationConfig.h; sourceTree = "<group>"; };
 		A8F4A56026F65FB9007EECF4 /* InformationRegistrationConfig.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = InformationRegistrationConfig.m; sourceTree = "<group>"; };
-		B133BF0133ADB65B2B87E963 /* libPods-Server Preferences.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Server Preferences.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		EA841535A189ABCB8ED9ED2A /* Pods-Server Preferences.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Server Preferences.debug.xcconfig"; path = "Target Support Files/Pods-Server Preferences/Pods-Server Preferences.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -189,30 +188,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A2C4A5FE8C92B4BC1CB233A4 /* libPods-Server Preferences.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		1254270417DF5D6ECEAE5275 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				EA841535A189ABCB8ED9ED2A /* Pods-Server Preferences.debug.xcconfig */,
-				94C85D1DF2685D6074B4DEE2 /* Pods-Server Preferences.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
-		4D2107699D45451F7D7CC62C /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				B133BF0133ADB65B2B87E963 /* libPods-Server Preferences.a */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 		A803362326FAE9F700113610 /* Models */ = {
 			isa = PBXGroup;
 			children = (
@@ -450,8 +431,6 @@
 			children = (
 				A8D3D15726E4809B00E52E39 /* Server Preferences */,
 				A8D3D15626E4809B00E52E39 /* Products */,
-				1254270417DF5D6ECEAE5275 /* Pods */,
-				4D2107699D45451F7D7CC62C /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -524,6 +503,8 @@
 				A8F4A55D26F63BAA007EECF4 /* InformationAlertsConfiguration.m */,
 				A8F4A55F26F65FB9007EECF4 /* InformationRegistrationConfig.h */,
 				A8F4A56026F65FB9007EECF4 /* InformationRegistrationConfig.m */,
+				A849BE84274F756D001F51C2 /* VolumeModel.h */,
+				A849BE85274F756D001F51C2 /* VolumeModel.m */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -535,7 +516,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = A8D3D16C26E4809C00E52E39 /* Build configuration list for PBXNativeTarget "Server Preferences" */;
 			buildPhases = (
-				B8F7139FC1C0C35B7079B02A /* [CP] Check Pods Manifest.lock */,
 				A8D3D15126E4809B00E52E39 /* Sources */,
 				A8D3D15226E4809B00E52E39 /* Frameworks */,
 				A8D3D15326E4809B00E52E39 /* Resources */,
@@ -555,7 +535,8 @@
 		A8D3D14D26E4809B00E52E39 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastUpgradeCheck = 1300;
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2620;
 				TargetAttributes = {
 					A8D3D15426E4809B00E52E39 = {
 						CreatedOnToolsVersion = 12.5.1;
@@ -608,31 +589,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		B8F7139FC1C0C35B7079B02A /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Server Preferences-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		A8D3D15126E4809B00E52E39 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -671,6 +627,7 @@
 				A89CD0ED26E5648E00894E7E /* SecurityViewController.m in Sources */,
 				A89CD0BB26E5642F00894E7E /* GroupsViewController.m in Sources */,
 				A89CD10B26EC86ED00894E7E /* DatabasesViewModel.m in Sources */,
+				A849BE86274F756D001F51C2 /* VolumeModel.m in Sources */,
 				A89CD0F826E5917600894E7E /* WebSiteModel.m in Sources */,
 				A89CD0E826E5648200894E7E /* LogsViewController.m in Sources */,
 				A89CD0C026E5643A00894E7E /* FileSharingViewController.m in Sources */,
@@ -710,6 +667,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -740,9 +698,12 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 275598G98S;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -762,6 +723,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 			};
 			name = Debug;
 		};
@@ -769,6 +731,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -799,9 +762,12 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 275598G98S;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -814,12 +780,12 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 			};
 			name = Release;
 		};
 		A8D3D16D26E4809C00E52E39 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = EA841535A189ABCB8ED9ED2A /* Pods-Server Preferences.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -827,21 +793,25 @@
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEVELOPMENT_TEAM = 275598G98S;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
 				INFOPLIST_FILE = "Server Preferences/Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.protype.Server-Preferences";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.hyperfastinteractive.Server-Preferences";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Debug;
 		};
 		A8D3D16E26E4809C00E52E39 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 94C85D1DF2685D6074B4DEE2 /* Pods-Server Preferences.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -849,14 +819,19 @@
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				DEVELOPMENT_TEAM = 275598G98S;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readwrite;
 				INFOPLIST_FILE = "Server Preferences/Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "com.protype.Server-Preferences";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.hyperfastinteractive.Server-Preferences";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Release;

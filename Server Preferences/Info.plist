@@ -15,7 +15,7 @@
 			<string>Default</string>
 			<key>LSItemContentTypes</key>
 			<array>
-				<string>com.protype.serverpreferences</string>
+				<string>com.hyperfastinteractive.serverpreferences</string>
 			</array>
 			<key>NSDocumentClass</key>
 			<string>Document</string>
@@ -63,7 +63,7 @@
 			<key>UTTypeIcons</key>
 			<dict/>
 			<key>UTTypeIdentifier</key>
-			<string>com.protype.serverpreferences</string>
+			<string>com.hyperfastinteractive.serverpreferences</string>
 			<key>UTTypeTagSpecification</key>
 			<dict>
 				<key>public.filename-extension</key>
@@ -85,7 +85,7 @@
 			<key>UTTypeIcons</key>
 			<dict/>
 			<key>UTTypeIdentifier</key>
-			<string>com.protype.serverpreferences</string>
+			<string>com.hyperfastinteractive.serverpreferences</string>
 			<key>UTTypeTagSpecification</key>
 			<dict>
 				<key>public.filename-extension</key>
