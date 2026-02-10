@@ -1,0 +1,48 @@
+name: Codex Issue Implement
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  implement:
+    if: github.event.label.name == 'ai-implement'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run Codex
+        uses: openai/codex-action@v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          sandbox: workspace-write
+          prompt: |
+            You are an AI coding assistant working in this repository.
+            Implement the requirements from the GitHub issue below.
+            If tests are straightforward to add, include minimal tests.
+            Keep changes focused and avoid unrelated refactors.
+
+            Issue title:
+            ${{ github.event.issue.title }}
+
+            Issue body:
+            ${{ github.event.issue.body }}
+
+      - name: Create draft PR
+        uses: peter-evans/create-pull-request@v6
+        with:
+          base: main
+          branch: codex/issue-${{ github.event.issue.number }}
+          title: "[Codex] ${{ github.event.issue.title }}"
+          body: |
+            Implements #${{ github.event.issue.number }} via Codex.
+
+            Issue:
+            ${{ github.event.issue.html_url }}
+          draft: true
+          commit-message: "Codex: implement #${{ github.event.issue.number }}"
